@@ -1,13 +1,5 @@
 # Navegación semántica en Isaac Sim con ROS 2
 
-<!-- RESEARCH_SNAPSHOT_2026 -->
-
-## Semantic Indoor Navigation — CLIPSeg and VLMaps
-
-**Developer:** Juan Francisco Sánchez Maldonado
-
-**Institution:** ESPOL — CTI
-
 ## Project overview
 
 Research platform for semantic indoor navigation using
