@@ -1,0 +1,40 @@
+scenario: cargo_vehicle_O80
+query: yellow forklift
+frame: odom
+postprocess: upstream_post
+positive_voxels: 0
+component_count: 0
+instance_count: 0
+instance_merge_distance_m: null
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 80305
+indexing: init_categories([query]) + index_map(with_init_cat=True) = [query, other]
+upstream:
+  obstacle_map: generate_obstacle_map() defaults (0-1.5 m)
+  crop_cells:
+  - 0
+  - 617
+  - 0
+  - 439
+  area_thres_cells: 10
+  islands: []
+episodes: {}
+instances: {}
+timings_s:
+  map_load_s: 0.286
+  clip_init_s: 3.022
+  index_map_s: 0.584
+  get_pos_s: 0.121
+  total_s: 4.017
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize_upstream.py (fork get_pos / get_nearest_pos,
+    unchanged)
+  postprocess: upstream_post
+  protocol: A
+  query: yellow forklift
+  query_same_as_protocol_a: true
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/upstream_post/sparse24/frames/cargo_vehicle_O80_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-12-02T21:01:15'

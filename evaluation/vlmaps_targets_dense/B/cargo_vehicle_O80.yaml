@@ -1,0 +1,211 @@
+scenario: cargo_vehicle_O80
+query: forklift
+frame: odom
+positive_voxels: 101
+component_count: 2
+instance_count: 1
+instance_merge_distance_m: 2.0
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 416217
+indexing: with_init_cat=False ([query, other])
+episodes:
+  P1:
+    start:
+      x: 4.067704049859344e-05
+      y: 2.0865175898165944e-06
+    selected_instance: 0
+    target:
+      x: 4.566883812365778
+      y: -11.760528433685227
+      z: 0.5364754455642886
+    distance_to_target_m: 12.616106148066827
+    goal:
+      x: 4.277295688630781
+      y: -11.01478134613366
+      yaw: -1.2003997373853643
+      qz: -0.5648074208662871
+      qw: 0.8252227440723946
+    nearest_point:
+      x: 3.767
+      y: -11.311
+    distance_to_nearest_point_m: 11.921776324945741
+    goal_nearest:
+      x: 3.51422160723131
+      y: -10.551985451951493
+      yaw: -1.2493143168714202
+      qz: -0.584819206695171
+      qw: 0.8111636675051657
+  P2:
+    start:
+      x: 3.223073064227515
+      y: 5.543620305342058
+    selected_instance: 0
+    target:
+      x: 4.566883812365778
+      y: -11.760528433685227
+      z: 0.5364754455642886
+    distance_to_target_m: 17.35624933299794
+    goal:
+      x: 4.504943667471299
+      y: -10.962929901558663
+      yaw: -1.4932935799976221
+      qz: -0.679181426012925
+      qw: 0.7339704289404646
+    nearest_point:
+      x: 3.767
+      y: -11.311
+    distance_to_nearest_point_m: 16.863394739752366
+    goal_nearest:
+      x: 3.741196088312383
+      y: -10.511416259456448
+      yaw: -1.5385358416862618
+      qz: -0.6956094846932721
+      qw: 0.7184201032855083
+  P3:
+    start:
+      x: 25.389329631330376
+      y: -5.776631820695862
+    selected_instance: 0
+    target:
+      x: 4.566883812365778
+      y: -11.760528433685227
+      z: 0.5364754455642886
+    distance_to_target_m: 21.665208712557142
+    goal:
+      x: 5.335764319181147
+      y: -11.539569690388335
+      yaw: -2.8617562401423653
+      qz: -0.9902274065888125
+      qw: 0.13946212116698423
+    nearest_point:
+      x: 5.217
+      y: -11.611
+    distance_to_nearest_point_m: 20.999112714748836
+    goal_nearest:
+      x: 5.985502170747899
+      y: -11.388728963749736
+      yaw: -2.860049062542662
+      qz: -0.9901080025519626
+      qw: 0.1403073172808989
+  P4:
+    start:
+      x: 9.100203118510581
+      y: -8.004384293029824
+    selected_instance: 0
+    target:
+      x: 4.566883812365778
+      y: -11.760528433685227
+      z: 0.5364754455642886
+    distance_to_target_m: 5.88724067257702
+    goal:
+      x: 5.182903378511415
+      y: -11.250116938785531
+      yaw: -2.449675811638252
+      qz: -0.9407508856445593
+      qw: 0.3390984682344898
+    nearest_point:
+      x: 5.217
+      y: -11.611
+    distance_to_nearest_point_m: 5.299711625869307
+    goal_nearest:
+      x: 5.803175760893197
+      y: -11.066575554056138
+      yaw: -2.39310616888145
+      qz: -0.9307845349801683
+      qw: 0.3655682555170127
+instances:
+  0:
+    center:
+    - 4.566883812365778
+    - -11.760528433685227
+    - 0.5364754455642886
+    voxels: 101
+    cells_xy: 35
+    points_xy:
+    - - 3.767
+      - -11.311
+    - - 3.767
+      - -11.361
+    - - 4.867
+      - -11.711
+    - - 5.067
+      - -11.661
+    - - 5.167
+      - -11.661
+    - - 3.917
+      - -11.961
+    - - 3.967
+      - -11.961
+    - - 4.117
+      - -11.911
+    - - 4.167
+      - -11.861
+    - - 4.067
+      - -11.911
+    - - 4.017
+      - -11.911
+    - - 4.267
+      - -11.861
+    - - 4.217
+      - -11.861
+    - - 4.367
+      - -11.811
+    - - 4.367
+      - -11.861
+    - - 4.517
+      - -11.811
+    - - 4.617
+      - -11.761
+    - - 4.317
+      - -11.861
+    - - 4.417
+      - -11.811
+    - - 4.667
+      - -11.761
+    - - 4.567
+      - -11.811
+    - - 4.467
+      - -11.811
+    - - 4.567
+      - -11.761
+    - - 4.917
+      - -11.711
+    - - 4.817
+      - -11.711
+    - - 4.967
+      - -11.711
+    - - 3.967
+      - -11.911
+    - - 5.217
+      - -11.611
+    - - 5.117
+      - -11.661
+    - - 4.717
+      - -11.761
+    - - 4.767
+      - -11.761
+    - - 4.167
+      - -11.911
+    - - 5.017
+      - -11.661
+    - - 5.217
+      - -11.661
+    - - 4.767
+      - -11.711
+timings_s:
+  map_load_s: 0.559
+  clip_init_s: 3.102
+  index_map_s: 0.699
+  clustering_s: 0.001
+  total_s: 4.368
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize.py (fork functions of tools/localize_vlmaps_target.py,
+    unchanged)
+  protocol: B
+  query: forklift
+  query_same_as_protocol_a: false
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/dense/frames/cargo_vehicle_O80_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-11-30T06:47:46'

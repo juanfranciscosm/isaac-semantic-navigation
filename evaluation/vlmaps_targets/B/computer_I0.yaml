@@ -1,0 +1,28 @@
+scenario: computer_I0
+query: computer monitor
+frame: odom
+positive_voxels: 0
+component_count: 0
+instance_count: 0
+instance_merge_distance_m: 2.0
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 79776
+indexing: with_init_cat=False ([query, other])
+episodes: {}
+instances: {}
+timings_s:
+  map_load_s: 0.209
+  clip_init_s: 3.0
+  index_map_s: 0.551
+  total_s: 3.76
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize.py (fork functions of tools/localize_vlmaps_target.py,
+    unchanged)
+  protocol: B
+  query: computer monitor
+  query_same_as_protocol_a: false
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/frames/computer_I0_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-11-28T00:12:04'

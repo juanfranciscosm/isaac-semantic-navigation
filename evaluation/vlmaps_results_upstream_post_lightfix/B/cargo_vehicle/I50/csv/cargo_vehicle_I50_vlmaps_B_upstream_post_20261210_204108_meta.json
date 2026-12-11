@@ -1,0 +1,27 @@
+{
+ "scene": "cargo_vehicle_I50",
+ "method": "vlmaps",
+ "protocol": "B",
+ "run_tag": "lightfix",
+ "label": "cargo_vehicle_I50_vlmaps_B_upstream_post",
+ "stamp": "20261210_204108",
+ "mapping_protocol": "sparse24",
+ "postprocess": "upstream_post",
+ "prompt": "forklift",
+ "threshold": null,
+ "max_rate_hz": null,
+ "usd": "~/indoor/evaluation/automation/runtime_usd/lightfix/cargo_vehicle_I50/warehouse_cargo_vehicle_I50.usd",
+ "usd_md5": "d14739ada015cd59b78d73bbbd147e46",
+ "usd_runtime_kind": "lightfix",
+ "usd_original": "~/indoor/src/isaac_indoor/isaac_description/isaac_description/warehouse_cargo_vehicle_I50.usd",
+ "usd_original_md5": "da1af19895a07b94ae11b6ad67a8dcfd",
+ "git_commit": "134ff61f6dc96b0af9b9037146bb45f7a481c640",
+ "git_dirty_files": [
+  "M tools/orchestrator/night_queue.py",
+  " M tools/orchestrator/steps.py"
+ ],
+ "nvidia_driver": "580.196.07",
+ "isaac_sim": "5.1.0-rc.19+release.26219.9c81211b.gl",
+ "overlay_dir": null,
+ "runner_csv": "~/indoor/evaluation/vlmaps_results_upstream_post_lightfix/B/cargo_vehicle/I50/csv/cargo_vehicle_I50_vlmaps_B_upstream_post_20261210_114138.csv"
+}

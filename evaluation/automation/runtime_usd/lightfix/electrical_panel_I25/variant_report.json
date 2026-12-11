@@ -1,0 +1,24 @@
+{
+ "src": "~/indoor/evaluation/benchmark_clipseg_results/electrical_panel/I25/scene/warehouse_electrical_panel_I25.usd",
+ "dst": "~/indoor/evaluation/automation/runtime_usd/lightfix/electrical_panel_I25/warehouse_electrical_panel_I25.usd",
+ "changes": [
+  {
+   "attr": "/World/Warehouse_Empty_small_realtime/RectLight.inputs:intensity",
+   "before": null,
+   "after": 3750.0
+  }
+ ],
+ "dst_vs_src_differences": [
+  "/World/Warehouse_Empty_small_realtime/RectLight",
+  "/World/Warehouse_Empty_small_realtime/RectLight.inputs:intensity"
+ ],
+ "unexpected_differences": [],
+ "readback_ok": true,
+ "relative_assets_src": [
+  "./rover/graphs_diff_drive.usd"
+ ],
+ "relative_assets_dst": [
+  "./rover/graphs_diff_drive.usd"
+ ],
+ "ok": true
+}

@@ -1,0 +1,13 @@
+instance,label,voxels,percent
+0,wall,357,41.5
+0,rest,124,14.4
+0,GT SM_Chair,85,9.9
+0,floor,82,9.5
+0,SM_Computer_02b,70,8.1
+0,SM_DoorA_Door,54,6.3
+0,GT SM_Chair_01,35,4.1
+0,SM_DrinksMachine_01,30,3.5
+0,SM_DoorA_Door_01,15,1.7
+0,SM_MedicalBag_01a_01,5,0.6
+0,SM_Chair_01,3,0.3
+1,wall,5,100.0

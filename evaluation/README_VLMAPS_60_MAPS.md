@@ -804,6 +804,13 @@ porque eliminaría los otros mapas ya terminados.
 
 # Checklist de los 60 mapas
 
+Estado al 2026-12-04: **59 de 60 mapas construidos**, en los dos mapeos
+(`sparse24`, 24 imágenes, en `~/vlmaps_data_benchmark/`; `dense`, 696
+imágenes, en `~/vlmaps_data_benchmark_dense/`). Falta solo
+`extinguisher_O20`, porque no existe su USD ni en el snapshot ni en `src/`.
+La evaluación de estos mapas está en
+[README_VLMAPS_EVALUACION.md](README_VLMAPS_EVALUACION.md).
+
 ## boxes
 
 ```text
@@ -832,7 +839,7 @@ porque eliminaría los otros mapas ya terminados.
 [x] chair_I0
 [x] chair_I25
 [x] chair_I50
-[X] chair_O20
+[x] chair_O20
 [x] chair_O50
 [x] chair_O80
 ```
@@ -845,7 +852,7 @@ porque eliminaría los otros mapas ya terminados.
 [x] computer_I50
 [x] computer_O20
 [x] computer_O50
-[ ] computer_O80
+[x] computer_O80
 ```
 
 ## cylindrical_container
@@ -854,9 +861,9 @@ porque eliminaría los otros mapas ya terminados.
 [x] cylindrical_container_I0
 [x] cylindrical_container_I25
 [x] cylindrical_container_I50
-[ ] cylindrical_container_O20
-[ ] cylindrical_container_O50
-[ ] cylindrical_container_O80
+[x] cylindrical_container_O20
+[x] cylindrical_container_O50
+[x] cylindrical_container_O80
 ```
 
 ## door
@@ -865,9 +872,9 @@ porque eliminaría los otros mapas ya terminados.
 [x] door_I0
 [x] door_I25
 [x] door_I50
-[ ] door_O20
-[ ] door_O50
-[ ] door_O80
+[x] door_O20
+[x] door_O50
+[x] door_O80
 ```
 
 ## drinks_machine
@@ -876,9 +883,9 @@ porque eliminaría los otros mapas ya terminados.
 [x] drinks_machine_I0
 [x] drinks_machine_I25
 [x] drinks_machine_I50
-[ ] drinks_machine_O20
-[ ] drinks_machine_O50
-[ ] drinks_machine_O80
+[x] drinks_machine_O20
+[x] drinks_machine_O50
+[x] drinks_machine_O80
 ```
 
 ## electrical_panel
@@ -887,9 +894,9 @@ porque eliminaría los otros mapas ya terminados.
 [x] electrical_panel_I0
 [x] electrical_panel_I25
 [x] electrical_panel_I50
-[ ] electrical_panel_O20
-[ ] electrical_panel_O50
-[ ] electrical_panel_O80
+[x] electrical_panel_O20
+[x] electrical_panel_O50
+[x] electrical_panel_O80
 ```
 
 ## extinguisher
@@ -898,9 +905,9 @@ porque eliminaría los otros mapas ya terminados.
 [x] extinguisher_I0
 [x] extinguisher_I25
 [x] extinguisher_I50
-[ ] extinguisher_O20
-[ ] extinguisher_O50
-[ ] extinguisher_O80
+[ ] extinguisher_O20  (sin USD: escena no disponible)
+[x] extinguisher_O50
+[x] extinguisher_O80
 ```
 
 ## medical_bag
@@ -909,9 +916,9 @@ porque eliminaría los otros mapas ya terminados.
 [x] medical_bag_I0
 [x] medical_bag_I25
 [x] medical_bag_I50
-[ ] medical_bag_O20
-[ ] medical_bag_O50
-[ ] medical_bag_O80
+[x] medical_bag_O20
+[x] medical_bag_O50
+[x] medical_bag_O80
 ```
 
 ---

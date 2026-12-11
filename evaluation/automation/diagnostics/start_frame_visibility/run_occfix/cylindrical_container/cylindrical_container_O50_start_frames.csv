@@ -1,0 +1,5 @@
+object,condition,position_id,expected_instance,seg_stamp_s,image_px,px_SM_BarelPlastic_A_01,px_SM_BarelPlastic_A_03,px_expected,px_any
+cylindrical_container,O50,P1,SM_BarelPlastic_A_03,4.533,921600,4771,4227,4227,8998
+cylindrical_container,O50,P2,SM_BarelPlastic_A_03,7.667,921600,2873,4225,4225,7098
+cylindrical_container,O50,P3,SM_BarelPlastic_A_03,10.8,921600,2014,6685,6685,8699
+cylindrical_container,O50,P4,SM_BarelPlastic_A_01,13.933,921600,2492,2624,2492,5116

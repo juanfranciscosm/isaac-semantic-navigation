@@ -1,0 +1,63 @@
+# Fixed vocabulary for the VLMaps indexing diagnostic (2026-11-27).
+# mp3dcat[1:-1] (the list the published VLMaps passes to init_categories in
+# application/index_map.py and object_goal_navigation.py) followed by the
+# protocol-B names of the 10 benchmark objects that are not already in it
+# ("chair" and "door" already are). Same list for every scene; "other" is
+# appended by get_lseg_score(add_other=True).
+source: vlmaps/utils/matterport3d_categories.py mp3dcat[1:-1] + protocol B (evaluation/config/vlmaps_protocols.yaml)
+added_from_protocol_B:
+- box
+- forklift
+- computer monitor
+- cylindrical container
+- vending machine
+- electrical panel
+- extinguisher
+- medical bag
+categories:
+- wall
+- floor
+- chair
+- door
+- table
+- picture
+- cabinet
+- cushion
+- window
+- sofa
+- bed
+- curtain
+- chest_of_drawers
+- plant
+- sink
+- stairs
+- ceiling
+- toilet
+- stool
+- towel
+- mirror
+- tv_monitor
+- shower
+- column
+- bathtub
+- counter
+- fireplace
+- lighting
+- beam
+- railing
+- shelving
+- blinds
+- gym_equipment
+- seating
+- board_panel
+- furniture
+- appliances
+- clothes
+- box
+- forklift
+- computer monitor
+- cylindrical container
+- vending machine
+- electrical panel
+- extinguisher
+- medical bag

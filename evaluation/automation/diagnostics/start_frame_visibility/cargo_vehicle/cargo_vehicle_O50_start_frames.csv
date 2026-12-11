@@ -1,0 +1,5 @@
+object,condition,position_id,expected_instance,seg_stamp_s,image_px,px_Forklift,px_Forklift_01,px_expected,px_any
+cargo_vehicle,O50,P1,Forklift,4.733,921600,8580,5080,8580,13660
+cargo_vehicle,O50,P2,Forklift,7.783,921600,17669,4909,17669,22578
+cargo_vehicle,O50,P3,Forklift_01,10.833,921600,3841,18206,18206,22047
+cargo_vehicle,O50,P4,Forklift_01,13.883,921600,9042,11936,11936,20978

@@ -1,0 +1,52 @@
+object: electrical_panel
+frame: odom (mapping session)
+source_file: ~/indoor/evaluation/config/electrical_panel_positions.yaml
+world_from_odom_mapping:
+  x: -3.0124219833724046
+  y: 10.889743125245019
+  z: 0.06350068967887046
+  yaw: 1.6580741381163815
+note: P1-P4 of <object>_positions.yaml (Isaac World) expressed in the mapping odom
+  frame of the VLMap, so that localize_vlmaps_target.py selects the nearest instance
+  and orients the goal in the same frame as the map.
+positions:
+  P1:
+    x: -0.0004369134965145349
+    y: -0.0009967684494172069
+    z: -4.71585870465141e-07
+    qx: 0.0
+    qy: 0.0
+    qz: -1.344856519480682e-07
+    qw: 0.999999999999991
+    world_x: -3.011390924454
+    world_y: 10.889394760132
+  P2:
+    x: -0.5618198039055518
+    y: -4.358407404289757
+    z: -4.71585870465141e-07
+    qx: 0.0
+    qy: 0.0
+    qz: 0.23391959797911765
+    qw: 0.9722559445337878
+    world_x: 1.378368227668
+    world_y: 10.709971279674
+  P3:
+    x: -2.0876537614501203
+    y: 2.076243751988072
+    z: -4.71585870465141e-07
+    qx: 0.0
+    qy: 0.0
+    qz: -0.2338909103388494
+    qw: 0.9722628461793983
+    world_x: -4.898788331077
+    world_y: 8.629055542315
+  P4:
+    x: 0.9796261475996957
+    y: -5.767774420593058
+    z: -3.151228704645348e-07
+    qx: 0.0
+    qy: 0.0
+    qz: 0.24560984660976465
+    qw: 0.9693687653562642
+    world_x: 2.648007489197
+    world_y: 12.368400401958

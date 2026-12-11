@@ -1,0 +1,187 @@
+layer: evaluation/benchmark_clipseg_results/chair/I0/scene/warehouse_chair_I0.usd
+prims:
+- path: /World/Warehouse_Empty_small_realtime/Camera
+  world:
+  - -8.436
+  - 10.576
+  - 0.982
+- path: /World/Warehouse_Empty_small_realtime
+  world:
+  - 0.0
+  - 0.0
+  - 0.0
+- path: /World/GroundPlane/collisionPlane
+  world:
+  - 0.0
+  - 0.0
+  - 0.0
+- path: /World/GroundPlane
+  world:
+  - 0.0
+  - 0.0
+  - 0.0
+- path: /World/Forklift
+  world:
+  - 3.64
+  - -1.992
+  - 0.0
+- path: /World/SM_BarelPlastic_A_01
+  world:
+  - -9.135
+  - 4.857
+  - 1.3
+- path: /World/SM_BarelPlastic_A_03
+  world:
+  - -9.067
+  - 5.578
+  - 1.304
+- path: /World/SM_CardBoxC_01
+  world:
+  - -9.109
+  - 6.457
+  - 1.302
+- path: /World/SM_CardBoxD_02
+  world:
+  - -9.061
+  - 6.975
+  - 1.305
+- path: /World/Forklift_01
+  world:
+  - -7.844
+  - -2.841
+  - 0.0
+- path: /World/jackal_basic/base_link/Camera
+  world:
+  - 3.176
+  - 14.13
+  - 0.226
+- path: /World/jackal_basic/base_link
+  world:
+  - 2.926
+  - 14.13
+  - 0.01
+- path: /World/jackal_basic/front_left_wheel_link
+  world:
+  - -0.284
+  - 25.134
+  - 0.008
+- path: /World/jackal_basic/front_right_wheel_link
+  world:
+  - 0.09
+  - 25.166
+  - 0.008
+- path: /World/jackal_basic/rear_left_wheel_link
+  world:
+  - -0.261
+  - 24.873
+  - 0.008
+- path: /World/jackal_basic/rear_right_wheel_link
+  world:
+  - 0.113
+  - 24.905
+  - 0.008
+- path: /World/jackal_basic
+  world:
+  - 2.926
+  - 14.13
+  - 0.01
+- path: /World/SM_Chair/SM_Chair
+  world:
+  - 7.408
+  - 10.682
+  - 0.0
+- path: /World/SM_Chair
+  world:
+  - 7.228
+  - 11.207
+  - 0.0
+- path: /World/SM_Chair_01/SM_Chair
+  world:
+  - 6.784
+  - 7.17
+  - 0.0
+- path: /World/SM_Chair_01
+  world:
+  - 2.687
+  - 6.787
+  - 0.0
+- path: /World/SM_Computer_02b/SM_Computer_02b
+  world:
+  - 6.767
+  - 10.046
+  - 0.0
+- path: /World/SM_Computer_02b
+  world:
+  - 6.745
+  - 10.057
+  - 0.0
+- path: /World/SM_Computer_02b_01/SM_Computer_02b
+  world:
+  - 6.061
+  - 5.928
+  - 0.0
+- path: /World/SM_Computer_02b_01
+  world:
+  - 6.73
+  - 5.569
+  - 0.0
+- path: /World/SM_DrinksMachine_01/SM_DrinksMachine/Section1
+  world:
+  - 7.573
+  - 8.569
+  - 0.0
+- path: /World/SM_DrinksMachine_01
+  world:
+  - 7.573
+  - 8.569
+  - 0.0
+- path: /World/SM_MedicalBag_01a
+  world:
+  - 7.028
+  - 4.198
+  - 0.0
+- path: /World/SM_MedicalBag_01a_01
+  world:
+  - 7.028
+  - 12.966
+  - 0.0
+- path: /World/SM_DoorA_Door
+  world:
+  - 7.295
+  - 5.77
+  - 0.0
+- path: /World/SM_DoorA_Door_01
+  world:
+  - 7.295
+  - 12.592
+  - 0.0
+- path: /NavMesh/NavMeshVolume
+  world:
+  - 0.0
+  - 0.564
+  - 0.0
+- path: /NavMesh/NavMeshVolume_01
+  world:
+  - 10.929
+  - 0.691
+  - 0.0
+- path: /NavMesh/NavMeshVolume_02
+  world:
+  - -11.744
+  - 0.691
+  - 0.0
+- path: /NavMesh/NavMeshVolume_03
+  world:
+  - -0.328
+  - -15.044
+  - 0.0
+- path: /NavMesh/NavMeshVolume_04
+  world:
+  - -9.751
+  - 4.303
+  - 0.0
+- path: /Graph/graphs_diff_drive
+  world:
+  - 0.0
+  - 0.0
+  - 0.0

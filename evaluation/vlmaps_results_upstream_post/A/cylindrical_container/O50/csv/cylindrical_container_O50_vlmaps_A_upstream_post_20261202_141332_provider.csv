@@ -1,0 +1,5 @@
+wall_time,sim_time_s,scenario,query,position_id,status,goal_mode,instance,world_odom_eval_x,world_odom_eval_y,world_odom_eval_yaw_deg,world_odom_map_x,world_odom_map_y,world_odom_map_yaw_deg,robot_odom_x,robot_odom_y,robot_odom_yaw_deg,target_odom_x,target_odom_y,target_odom_z,approach_odom_x,approach_odom_y,robot_to_approach_m,goal_odom_x,goal_odom_y,goal_odom_yaw_deg
+2026-12-02T14:13:41,10.7,cylindrical_container_O50,cylindrical container,P1,NO_TARGET,nearest_point,,,,,-0.4474,-2.0318,127.2413,,,,,,,,,,,,
+2026-12-02T14:14:52,54.15,cylindrical_container_O50,cylindrical container,P2,NO_TARGET,nearest_point,,,,,-0.4474,-2.0318,127.2413,,,,,,,,,,,,
+2026-12-02T14:16:02,97.55,cylindrical_container_O50,cylindrical container,P3,NO_TARGET,nearest_point,,,,,-0.4474,-2.0318,127.2413,,,,,,,,,,,,
+2026-12-02T14:17:12,140.95,cylindrical_container_O50,cylindrical container,P4,NO_TARGET,nearest_point,,,,,-0.4474,-2.0318,127.2413,,,,,,,,,,,,

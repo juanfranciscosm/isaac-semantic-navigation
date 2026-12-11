@@ -1,0 +1,7 @@
+# Runtime scratch and per-step logs stay on disk only (about 1.5 MB per scene).
+runtime/
+logs/
+# Queue control/status files (2026-12-11)
+PAUSE
+PROGRESS.txt
+PROGRESS.tmp

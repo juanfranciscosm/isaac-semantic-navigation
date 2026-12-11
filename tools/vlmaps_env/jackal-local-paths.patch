@@ -1,0 +1,61 @@
+From 46737a2bbb794aad2501d6a71c32b3db276c0be8 Mon Sep 17 00:00:00 2001
+From: Juan Saeteros <jumasaet@g.skku.edu>
+Date: Thu, 26 Nov 2026 10:18:02 +0900
+Subject: [PATCH] chore: replace author-specific absolute paths for local
+ machine
+
+- data_paths: use ${oc.env:HOME} instead of /home/robotica-cidis
+- build_vlmaps_scene_map.sh: locate conda base instead of ~/anaconda3
+---
+ config/data_paths/jackal_benchmark_build.yaml |  2 +-
+ config/data_paths/jackal_test.yaml            |  2 +-
+ tools/build_vlmaps_scene_map.sh               | 17 ++++++++++++++++-
+ 3 files changed, 18 insertions(+), 3 deletions(-)
+
+diff --git a/config/data_paths/jackal_benchmark_build.yaml b/config/data_paths/jackal_benchmark_build.yaml
+index f715755..4eaa23a 100644
+--- a/config/data_paths/jackal_benchmark_build.yaml
++++ b/config/data_paths/jackal_benchmark_build.yaml
+@@ -1 +1 @@
+-vlmaps_data_dir: "/home/robotica-cidis/vlmaps_build_root"
++vlmaps_data_dir: "${oc.env:HOME}/vlmaps_build_root"
+diff --git a/config/data_paths/jackal_test.yaml b/config/data_paths/jackal_test.yaml
+index f497781..2e13586 100644
+--- a/config/data_paths/jackal_test.yaml
++++ b/config/data_paths/jackal_test.yaml
+@@ -1,2 +1,2 @@
+ habitat_scene_dir: ""
+-vlmaps_data_dir: "/home/robotica-cidis/vlmaps_data"
++vlmaps_data_dir: "${oc.env:HOME}/vlmaps_data"
+diff --git a/tools/build_vlmaps_scene_map.sh b/tools/build_vlmaps_scene_map.sh
+index 7e33bfd..3a7d018 100755
+--- a/tools/build_vlmaps_scene_map.sh
++++ b/tools/build_vlmaps_scene_map.sh
+@@ -50,8 +50,23 @@ fi
+ 
+ ln -s "$DATA" "$BUILD_ROOT/scene"
+ 
+-source "$HOME/anaconda3/etc/profile.d/conda.sh"
++# Locate conda: the author used ~/anaconda3; other machines may use
++# miniconda or a different prefix.
++if command -v conda >/dev/null 2>&1; then
++    CONDA_BASE="$(conda info --base)"
++elif [ -f "$HOME/anaconda3/etc/profile.d/conda.sh" ]; then
++    CONDA_BASE="$HOME/anaconda3"
++elif [ -f "$HOME/miniconda3/etc/profile.d/conda.sh" ]; then
++    CONDA_BASE="$HOME/miniconda3"
++else
++    echo "ERROR: conda no encontrado"
++    exit 1
++fi
++
++set +u
++source "$CONDA_BASE/etc/profile.d/conda.sh"
+ conda activate vlmaps
++set -u
+ 
+ export PYTHONPATH="$REPO:${PYTHONPATH:-}"
+ 
+-- 
+2.34.1
+

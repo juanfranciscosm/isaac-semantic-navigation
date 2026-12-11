@@ -29,7 +29,7 @@ Es recomendable utilizar un "espacio de trabajo" (workspace) de ROS 2 para mante
 ```bash
 mkdir -p ~/rover_ws/src
 cd ~/rover_ws/src
-git clone [https://github.com/jumasaet/isaac_indoor.git](https://github.com/jumasaet/isaac_indoor.git)
+git clone https://github.com/juanfranciscosm/isaac-semantic-navigation.git
 ```
 
 2. Compila el proyecto:

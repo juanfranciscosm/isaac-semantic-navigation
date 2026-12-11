@@ -1,0 +1,5 @@
+wall_time,sim_time_s,scenario,query,position_id,status,goal_mode,instance,world_odom_eval_x,world_odom_eval_y,world_odom_eval_yaw_deg,world_odom_map_x,world_odom_map_y,world_odom_map_yaw_deg,robot_odom_x,robot_odom_y,robot_odom_yaw_deg,target_odom_x,target_odom_y,target_odom_z,approach_odom_x,approach_odom_y,robot_to_approach_m,goal_odom_x,goal_odom_y,goal_odom_yaw_deg
+2026-11-29T20:40:02,10.85,electrical_panel_O20,electrical panel,P1,NO_TARGET,nearest_point,,,,,-3.0114,10.8894,95.0006,,,,,,,,,,,,
+2026-11-29T20:41:11,54.25,electrical_panel_O20,electrical panel,P2,NO_TARGET,nearest_point,,,,,-3.0114,10.8894,95.0006,,,,,,,,,,,,
+2026-11-29T20:42:20,97.7,electrical_panel_O20,electrical panel,P3,NO_TARGET,nearest_point,,,,,-3.0114,10.8894,95.0006,,,,,,,,,,,,
+2026-11-29T20:43:28,141.1,electrical_panel_O20,electrical panel,P4,NO_TARGET,nearest_point,,,,,-3.0114,10.8894,95.0006,,,,,,,,,,,,

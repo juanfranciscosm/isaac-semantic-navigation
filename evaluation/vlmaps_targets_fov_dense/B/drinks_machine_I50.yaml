@@ -1,0 +1,303 @@
+scenario: drinks_machine_I50
+query: vending machine
+frame: odom
+postprocess: fov
+positive_voxels: 63
+component_count: 1
+instance_count: 1
+instance_merge_distance_m: null
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 441921
+indexing: init_categories([query]) + index_map(with_init_cat=True) = [query, other]
+fov_rules:
+  depth_tolerance_m: 0.3
+  min_z_cam_m: 0.1
+  pixel: floor(u), floor(v)
+  voxel_point: centre pcd_min + grid * cs
+  area_thres_cells: 10
+  protocol: evaluation/automation/upstream_post/FOV_PROTOCOL.md
+per_episode:
+  P1:
+    voxels_in_image: 14
+    voxels_visible: 12
+    islands: 1
+    islands_kept: 1
+  P2:
+    voxels_in_image: 26
+    voxels_visible: 15
+    islands: 1
+    islands_kept: 1
+  P3:
+    voxels_in_image: 13
+    voxels_visible: 9
+    islands: 0
+    islands_kept: 0
+  P4:
+    voxels_in_image: 26
+    voxels_visible: 18
+    islands: 1
+    islands_kept: 1
+episodes:
+  P1:
+    start:
+      x: 2.793818816737486
+      y: -7.611027644914393
+    selected_instance: 1000
+    target:
+      x: 6.619847529135573
+      y: -1.9631360733796264
+      z: 1.236473030264219
+    distance_to_target_m: 6.821816100710134
+    goal:
+      x: 6.171165986752769
+      y: -2.6254689757217853
+      yaw: 0.9753818822505206
+      qz: 0.46858727683404655
+      qw: 0.8834172083388757
+    nearest_point:
+      x: 6.644847529135575
+      y: -2.063136073379628
+    goal_nearest:
+      x: 6.188664653709273
+      y: -2.7203249230779405
+      yaw: 0.9640122292315646
+      qz: 0.4635576586127784
+      qw: 0.8860667565942415
+  P2:
+    start:
+      x: 6.250770829049381
+      y: -9.313885308286292
+    selected_instance: 2000
+    target:
+      x: 7.719847529135574
+      y: -0.3881360733796271
+      z: 2.8364730302642194
+    distance_to_target_m: 9.045838034984545
+    goal:
+      x: 7.589924645758306
+      y: -1.1775156046413242
+      yaw: 1.407670216770388
+      qz: 0.6471461951438853
+      qw: 0.7623659240225735
+    nearest_point:
+      x: 7.694847529135572
+      y: -0.5631360733796278
+    goal_nearest:
+      x: 7.564590670609921
+      y: -1.3524605635653997
+      yaw: 1.407247116380621
+      qz: 0.646984902004265
+      qw: 0.7625028108659874
+  P4:
+    start:
+      x: -0.30075093584628565
+      y: -5.3537978456769615
+    selected_instance: 4000
+    target:
+      x: 7.719847529135574
+      y: -0.3881360733796271
+      z: 2.8364730302642194
+    distance_to_target_m: 9.43333432956367
+    goal:
+      x: 7.039655504998731
+      y: -0.8092522216102829
+      yaw: 0.554355212224494
+      qz: 0.273642074459453
+      qw: 0.9618315939318729
+    nearest_point:
+      x: 7.644847529135575
+      y: -0.5131360733796271
+    goal_nearest:
+      x: 6.961649531571007
+      y: -0.9293577644575489
+      yaw: 0.5471754088678453
+      qz: 0.2701874377578373
+      qw: 0.9628077422195227
+instances:
+  1000:
+    center:
+    - 6.619847529135573
+    - -1.9631360733796264
+    - 1.236473030264219
+    voxels: 10
+    cells_xy: 12
+    points_xy:
+    - - 6.545
+      - -1.963
+    - - 6.545
+      - -1.913
+    - - 6.595
+      - -2.013
+    - - 6.595
+      - -1.963
+    - - 6.595
+      - -1.913
+    - - 6.595
+      - -1.863
+    - - 6.645
+      - -2.063
+    - - 6.645
+      - -2.013
+    - - 6.645
+      - -1.963
+    - - 6.645
+      - -1.913
+    - - 6.695
+      - -2.013
+    - - 6.695
+      - -1.963
+  2000:
+    center:
+    - 7.719847529135574
+    - -0.3881360733796271
+    - 2.8364730302642194
+    voxels: 9
+    cells_xy: 31
+    points_xy:
+    - - 7.595
+      - -0.413
+    - - 7.595
+      - -0.363
+    - - 7.645
+      - -0.513
+    - - 7.645
+      - -0.463
+    - - 7.645
+      - -0.413
+    - - 7.645
+      - -0.363
+    - - 7.645
+      - -0.313
+    - - 7.695
+      - -0.563
+    - - 7.695
+      - -0.513
+    - - 7.695
+      - -0.463
+    - - 7.695
+      - -0.413
+    - - 7.695
+      - -0.363
+    - - 7.695
+      - -0.313
+    - - 7.695
+      - -0.263
+    - - 7.745
+      - -0.563
+    - - 7.745
+      - -0.513
+    - - 7.745
+      - -0.463
+    - - 7.745
+      - -0.413
+    - - 7.745
+      - -0.363
+    - - 7.745
+      - -0.313
+    - - 7.745
+      - -0.263
+    - - 7.745
+      - -0.213
+    - - 7.795
+      - -0.513
+    - - 7.795
+      - -0.413
+    - - 7.795
+      - -0.363
+    - - 7.795
+      - -0.313
+    - - 7.795
+      - -0.263
+    - - 7.795
+      - -0.213
+    - - 7.845
+      - -0.363
+    - - 7.845
+      - -0.313
+    - - 7.845
+      - -0.263
+  4000:
+    center:
+    - 7.719847529135574
+    - -0.3881360733796271
+    - 2.8364730302642194
+    voxels: 9
+    cells_xy: 31
+    points_xy:
+    - - 7.595
+      - -0.413
+    - - 7.595
+      - -0.363
+    - - 7.645
+      - -0.513
+    - - 7.645
+      - -0.463
+    - - 7.645
+      - -0.413
+    - - 7.645
+      - -0.363
+    - - 7.645
+      - -0.313
+    - - 7.695
+      - -0.563
+    - - 7.695
+      - -0.513
+    - - 7.695
+      - -0.463
+    - - 7.695
+      - -0.413
+    - - 7.695
+      - -0.363
+    - - 7.695
+      - -0.313
+    - - 7.695
+      - -0.263
+    - - 7.745
+      - -0.563
+    - - 7.745
+      - -0.513
+    - - 7.745
+      - -0.463
+    - - 7.745
+      - -0.413
+    - - 7.745
+      - -0.363
+    - - 7.745
+      - -0.313
+    - - 7.745
+      - -0.263
+    - - 7.745
+      - -0.213
+    - - 7.795
+      - -0.513
+    - - 7.795
+      - -0.413
+    - - 7.795
+      - -0.363
+    - - 7.795
+      - -0.313
+    - - 7.795
+      - -0.263
+    - - 7.795
+      - -0.213
+    - - 7.845
+      - -0.363
+    - - 7.845
+      - -0.313
+    - - 7.845
+      - -0.263
+timings_s:
+  index_map_s: 4.365
+  total_s: 8.232
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize_fov.py (fork get_pos / get_nearest_pos,
+    unchanged)
+  postprocess: fov
+  protocol: B
+  query: vending machine
+  query_same_as_protocol_a: false
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/fov/dense/frames/drinks_machine_I50_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-12-03T17:41:54'

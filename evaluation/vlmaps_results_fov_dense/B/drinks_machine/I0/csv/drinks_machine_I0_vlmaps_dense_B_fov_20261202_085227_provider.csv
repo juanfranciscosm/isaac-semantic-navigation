@@ -1,0 +1,5 @@
+wall_time,sim_time_s,scenario,query,position_id,status,goal_mode,instance,world_odom_eval_x,world_odom_eval_y,world_odom_eval_yaw_deg,world_odom_map_x,world_odom_map_y,world_odom_map_yaw_deg,robot_odom_x,robot_odom_y,robot_odom_yaw_deg,target_odom_x,target_odom_y,target_odom_z,approach_odom_x,approach_odom_y,robot_to_approach_m,goal_odom_x,goal_odom_y,goal_odom_yaw_deg
+2026-12-02T08:52:35,9.9,drinks_machine_I0,vending machine,P1,PUBLISHED,nearest_point,1000,2.9289,14.1306,-31.8038,2.9259,14.1303,-31.8044,2.7913,-7.6129,36.7315,6.6424,-1.965,1.2365,6.6426,-2.0649,6.7537,6.1864,-2.7221,55.2328
+2026-12-02T08:53:37,47.75,drinks_machine_I0,vending machine,P2,NO_TARGET,nearest_point,,,,,2.9259,14.1303,-31.8044,,,,,,,,,,,,
+2026-12-02T08:54:47,91.15,drinks_machine_I0,vending machine,P3,NO_TARGET,nearest_point,,,,,2.9259,14.1303,-31.8044,,,,,,,,,,,,
+2026-12-02T08:55:56,134.55,drinks_machine_I0,vending machine,P4,NO_TARGET,nearest_point,,,,,2.9259,14.1303,-31.8044,,,,,,,,,,,,

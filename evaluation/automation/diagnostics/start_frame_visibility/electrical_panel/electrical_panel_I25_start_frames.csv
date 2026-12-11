@@ -1,0 +1,5 @@
+object,condition,position_id,expected_instance,seg_stamp_s,image_px,px_SM_FuseBox_24,px_expected,px_any
+electrical_panel,I25,P1,SM_FuseBox_24,5.167,921600,10896,10896,10896
+electrical_panel,I25,P2,SM_FuseBox_24,8.233,921600,6817,6817,6817
+electrical_panel,I25,P3,SM_FuseBox_24,11.283,921600,7134,7134,7134
+electrical_panel,I25,P4,SM_FuseBox_24,14.333,921600,8249,8249,8249

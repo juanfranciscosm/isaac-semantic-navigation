@@ -1,0 +1,207 @@
+scenario: door_O20
+query: wood door
+frame: odom
+postprocess: upstream_post
+positive_voxels: 476
+component_count: 2
+instance_count: 2
+instance_merge_distance_m: null
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 80028
+indexing: init_categories([query]) + index_map(with_init_cat=True) = [query, other]
+upstream:
+  obstacle_map: generate_obstacle_map() defaults (0-1.5 m)
+  crop_cells:
+  - 0
+  - 465
+  - 0
+  - 623
+  area_thres_cells: 10
+  islands:
+  - index: 0
+    kept: true
+    bbox_cells:
+    - 443
+    - 457
+    - 434
+    - 460
+    bbox_area_cells: 364
+    region_cells: 107
+    positive_voxels: 402
+    center:
+    - 10.97186545161254
+    - -5.551701663814747
+    - 1.936497597857889
+  - index: 1
+    kept: true
+    bbox_cells:
+    - 398
+    - 402
+    - 446
+    - 451
+    bbox_area_cells: 20
+    region_cells: 17
+    positive_voxels: 48
+    center: &id001
+    - 8.47186545161254
+    - -5.476701663814747
+    - 1.5864975978578895
+episodes:
+  P1:
+    start:
+      x: 2.793818744606965
+      y: -7.611027632432285
+    selected_instance: 1
+    target:
+      x: 8.47186545161254
+      y: -5.476701663814747
+      z: 1.5864975978578895
+    distance_to_target_m: 6.065934532061161
+    goal:
+      x: 7.723021668087403
+      y: -5.7581852119587875
+      yaw: 0.3595514861617963
+      qz: 0.17880893517044807
+      qw: 0.9838838166690265
+    nearest_point:
+      x: 8.371865451612543
+      y: -5.401701663814748
+    goal_nearest:
+      x: 7.628081740651525
+      y: -5.696295946361198
+      yaw: 0.3771183570525369
+      qz: 0.18744380664445573
+      qw: 0.9822753276707279
+  P2:
+    start:
+      x: 6.2507706877644855
+      y: -9.313885436193686
+    selected_instance: 1
+    target:
+      x: 8.47186545161254
+      y: -5.476701663814747
+      z: 1.5864975978578895
+    distance_to_target_m: 4.433648751649313
+    goal:
+      x: 8.0710949100992
+      y: -6.169076542803799
+      yaw: 1.0460850127865005
+      qz: 0.4995181794030745
+      qw: 0.8663034043831513
+    nearest_point:
+      x: 8.521865451612541
+      y: -5.601701663814747
+    goal_nearest:
+      x: 8.104365792304694
+      y: -6.284119449689231
+      yaw: 1.0217492818895066
+      qz: 0.48894039813927825
+      qw: 0.8723171940684215
+  P3:
+    start:
+      x: -0.026235512933391547
+      y: 2.994177005888332e-06
+    selected_instance: 1
+    target:
+      x: 8.47186545161254
+      y: -5.476701663814747
+      z: 1.5864975978578895
+    distance_to_target_m: 10.10999574255524
+    goal:
+      x: 7.799414053535248
+      y: -5.043332171090704
+      yaw: -0.5724723436580409
+      qz: -0.2823435428723176
+      qw: 0.9593133605857409
+    nearest_point:
+      x: 8.371865451612543
+      y: -5.401701663814748
+    goal_nearest:
+      x: 7.699029305720122
+      y: -4.968929759943167
+      yaw: -0.5715839256899483
+      qz: -0.28191737941680167
+      qw: 0.9594386854733152
+  P4:
+    start:
+      x: -0.30075091630894946
+      y: -5.353797707521975
+    selected_instance: 1
+    target:
+      x: 8.47186545161254
+      y: -5.476701663814747
+      z: 1.5864975978578895
+    distance_to_target_m: 8.773477265098283
+    goal:
+      x: 7.671943951587023
+      y: -5.465494799983761
+      yaw: -0.014009038003866792
+      qz: -0.007004461724620202
+      qw: 0.9999754684570759
+    nearest_point:
+      x: 8.371865451612543
+      y: -5.401701663814748
+    goal_nearest:
+      x: 7.571877655341313
+      y: -5.397282861137268
+      yaw: -0.005523531433412042
+      qz: -0.0027617622058817948
+      qw: 0.999996186327487
+instances:
+  1:
+    center: *id001
+    voxels: 48
+    cells_xy: 17
+    points_xy:
+    - - 8.372
+      - -5.402
+    - - 8.422
+      - -5.502
+    - - 8.422
+      - -5.452
+    - - 8.422
+      - -5.402
+    - - 8.422
+      - -5.352
+    - - 8.472
+      - -5.552
+    - - 8.472
+      - -5.502
+    - - 8.472
+      - -5.452
+    - - 8.472
+      - -5.402
+    - - 8.472
+      - -5.352
+    - - 8.522
+      - -5.602
+    - - 8.522
+      - -5.552
+    - - 8.522
+      - -5.502
+    - - 8.522
+      - -5.452
+    - - 8.522
+      - -5.402
+    - - 8.572
+      - -5.552
+    - - 8.572
+      - -5.502
+timings_s:
+  map_load_s: 0.291
+  clip_init_s: 3.0
+  index_map_s: 0.565
+  get_pos_s: 0.123
+  total_s: 3.988
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize_upstream.py (fork get_pos / get_nearest_pos,
+    unchanged)
+  postprocess: upstream_post
+  protocol: A
+  query: wood door
+  query_same_as_protocol_a: true
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/upstream_post/sparse24/frames/door_O20_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-12-02T21:03:35'

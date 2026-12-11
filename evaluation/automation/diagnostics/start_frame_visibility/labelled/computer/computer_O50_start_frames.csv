@@ -1,0 +1,5 @@
+object,condition,position_id,expected_instance,seg_stamp_s,image_px,px_SM_Computer_02b,px_SM_Computer_02b_01,px_expected,px_any
+computer,O50,P1,SM_Computer_02b_01,4.883,921600,1231,9957,9957,11188
+computer,O50,P2,SM_Computer_02b_01,7.95,921600,3364,13126,13126,16490
+computer,O50,P3,SM_Computer_02b,11.0,921600,7936,365,7936,8301
+computer,O50,P4,SM_Computer_02b,14.05,921600,7036,4955,7036,11991

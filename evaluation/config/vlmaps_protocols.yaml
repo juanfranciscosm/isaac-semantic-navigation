@@ -1,0 +1,25 @@
+# VLMaps query protocols. Both run on the same map of each scene and are
+# reported separately. Fixed a priori (2026-11-26); not tuned per object.
+#
+#   A  exact CLIPSeg prompt (benchmark_prompts.txt / benchmark_prompts.yaml)
+#   B  short category name: head noun of the CLIPSeg prompt, without
+#      colour, material or location. Objects whose CLIPSeg prompt is already
+#      a bare category keep it unchanged (same_as_a: true).
+
+protocols:
+  A:
+    description: "Prompt exacto de CLIPSeg"
+    source: evaluation/config/benchmark_prompts.yaml
+  B:
+    description: "Nombre de categoría corto (sustantivo núcleo del prompt de CLIPSeg)"
+    queries:
+      boxes:                 {query: "box",                   same_as_a: false}
+      cargo_vehicle:         {query: "forklift",              same_as_a: false}
+      door:                  {query: "door",                  same_as_a: false}
+      drinks_machine:        {query: "vending machine",       same_as_a: false}
+      computer:              {query: "computer monitor",      same_as_a: false}
+      cylindrical_container: {query: "cylindrical container", same_as_a: true}
+      electrical_panel:      {query: "electrical panel",      same_as_a: true}
+      extinguisher:          {query: "extinguisher",          same_as_a: true}
+      medical_bag:           {query: "medical bag",           same_as_a: true}
+      chair:                 {query: "chair",                 same_as_a: true}
