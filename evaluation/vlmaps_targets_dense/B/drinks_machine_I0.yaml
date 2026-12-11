@@ -1,0 +1,219 @@
+scenario: drinks_machine_I0
+query: vending machine
+frame: odom
+positive_voxels: 60
+component_count: 15
+instance_count: 2
+instance_merge_distance_m: 2.0
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 441779
+indexing: with_init_cat=False ([query, other])
+episodes:
+  P1:
+    start:
+      x: 2.793818816737486
+      y: -7.611027644914393
+    selected_instance: 1
+    target:
+      x: 6.594887560747823
+      y: -1.963073945542515
+      z: 1.2364738913498292
+    distance_to_target_m: 6.8079001598834274
+    goal:
+      x: 6.148221933492159
+      y: -2.6267680146950907
+      yaw: 0.9784224140306553
+      qz: 0.4699297638639307
+      qw: 0.8827038104793647
+    nearest_point:
+      x: 5.845
+      y: -2.313
+    distance_to_nearest_point_m: 6.113820698987858
+    goal_nearest:
+      x: 5.445749667550095
+      y: -3.0062526033406876
+      yaw: 1.048279265531731
+      qz: 0.5004683228924781
+      qw: 0.8657548485461634
+  P2:
+    start:
+      x: 6.250770829049381
+      y: -9.313885308286292
+    selected_instance: 1
+    target:
+      x: 6.594887560747823
+      y: -1.963073945542515
+      z: 1.2364738913498292
+    distance_to_target_m: 7.358861597806948
+    goal:
+      x: 6.557477781843869
+      y: -2.7621987846273464
+      yaw: 1.5240170438372143
+      qz: 0.6903759035373619
+      qw: 0.723450835796719
+    nearest_point:
+      x: 6.145
+      y: -2.413
+    distance_to_nearest_point_m: 6.901695842791058
+    goal_nearest:
+      x: 6.157260271267661
+      y: -3.2129060480759244
+      yaw: 1.5861222658431129
+      qz: 0.712504504927715
+      qw: 0.7016675355591933
+  P3:
+    start:
+      x: -0.02623574989273081
+      y: 2.8671702967386636e-06
+    selected_instance: 0
+    target:
+      x: -6.6551124392521785
+      y: 0.43692605445748356
+      z: 2.4364738913498294
+    distance_to_target_m: 6.6432603467215
+    goal:
+      x: -5.8568445595198
+      y: 0.3843105416540076
+      yaw: 3.0757757545651208
+      qz: 0.999458565840894
+      qw: 0.03290251004503124
+    nearest_point:
+      x: -5.555
+      y: 1.087
+    distance_to_nearest_point_m: 5.634607075923235
+    goal_nearest:
+      x: -4.770027535995293
+      y: 0.9326684388908736
+      yaw: 2.947461123732778
+      qz: 0.995292816211863
+      qw: 0.09691341494890453
+  P4:
+    start:
+      x: -0.30075093584628565
+      y: -5.3537978456769615
+    selected_instance: 1
+    target:
+      x: 6.594887560747823
+      y: -1.963073945542515
+      z: 1.2364738913498292
+    distance_to_target_m: 7.684194091943124
+    goal:
+      x: 5.876983935296802
+      y: -2.3160815723217105
+      yaw: 0.4570017581558993
+      qz: 0.22651762424392435
+      qw: 0.9740070666616789
+    nearest_point:
+      x: 5.845
+      y: -2.313
+    distance_to_nearest_point_m: 6.856872909988134
+    goal_nearest:
+      x: 5.127967496522327
+      y: -2.667773715143246
+      yaw: 0.4594633136728042
+      qz: 0.22771623860949056
+      qw: 0.9737275361586246
+instances:
+  0:
+    center:
+    - -6.6551124392521785
+    - 0.43692605445748356
+    - 2.4364738913498294
+    voxels: 31
+    cells_xy: 25
+    points_xy:
+    - - -7.805
+      - -0.313
+    - - -7.855
+      - -0.313
+    - - -7.905
+      - -0.363
+    - - -7.805
+      - -0.263
+    - - -7.955
+      - -0.413
+    - - -7.705
+      - -0.263
+    - - -7.655
+      - -0.213
+    - - -7.655
+      - -0.163
+    - - -7.705
+      - -0.213
+    - - -7.555
+      - -0.163
+    - - -7.505
+      - -0.113
+    - - -7.505
+      - -0.063
+    - - -7.405
+      - -0.063
+    - - -6.755
+      - 0.387
+    - - -6.655
+      - 0.437
+    - - -6.605
+      - 0.437
+    - - -6.505
+      - 0.537
+    - - -6.355
+      - 0.637
+    - - -6.355
+      - 0.587
+    - - -6.205
+      - 0.687
+    - - -5.955
+      - 0.887
+    - - -5.955
+      - 0.837
+    - - -5.855
+      - 0.937
+    - - -5.555
+      - 1.137
+    - - -5.555
+      - 1.087
+  1:
+    center:
+    - 6.594887560747823
+    - -1.963073945542515
+    - 1.2364738913498292
+    voxels: 29
+    cells_xy: 10
+    points_xy:
+    - - 5.845
+      - -2.313
+    - - 6.145
+      - -2.413
+    - - 6.645
+      - -2.013
+    - - 6.595
+      - -1.963
+    - - 6.695
+      - -2.063
+    - - 6.645
+      - -1.963
+    - - 6.595
+      - -1.913
+    - - 6.745
+      - -2.113
+    - - 6.545
+      - -1.913
+    - - 6.695
+      - -2.013
+timings_s:
+  map_load_s: 0.566
+  clip_init_s: 3.012
+  index_map_s: 0.626
+  clustering_s: 0.002
+  total_s: 4.214
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize.py (fork functions of tools/localize_vlmaps_target.py,
+    unchanged)
+  protocol: B
+  query: vending machine
+  query_same_as_protocol_a: false
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/dense/frames/drinks_machine_I0_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-11-28T08:54:14'

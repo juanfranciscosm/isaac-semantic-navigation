@@ -1,0 +1,5 @@
+object,condition,position_id,expected_instance,seg_stamp_s,image_px,px_SM_Chair,px_SM_Chair_01,px_expected,px_any
+chair,I25,P1,SM_Chair_01,5.067,921600,0,0,0,0
+chair,I25,P2,SM_Chair_01,8.233,921600,0,0,0,0
+chair,I25,P3,SM_Chair,11.383,921600,0,0,0,0
+chair,I25,P4,SM_Chair,14.55,921600,0,0,0,0

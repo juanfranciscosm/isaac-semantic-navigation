@@ -1,0 +1,117 @@
+scene,object,position_id,query,positive_voxels,instance_count,detected,selected_instance,instance_voxels,expected_instance,nearest_gt_instance,inside_expected_bbox_margin,dist_expected_bbox_3d_m,dist_expected_bbox_2d_m,target_world_x,target_world_y,target_world_z,target_margin_m
+boxes_I0,boxes,P1,box,834,1,1,0,834,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.491,10.264,0.8,0.2
+boxes_I0,boxes,P2,box,834,1,1,0,834,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.491,10.264,0.8,0.2
+boxes_I0,boxes,P3,box,834,1,1,0,834,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.491,10.264,0.8,0.2
+boxes_I0,boxes,P4,box,834,1,1,0,834,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.491,10.264,0.8,0.2
+boxes_I25,boxes,P1,box,694,1,1,0,694,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.453,10.383,0.8,0.2
+boxes_I25,boxes,P2,box,694,1,1,0,694,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.453,10.383,0.8,0.2
+boxes_I25,boxes,P3,box,694,1,1,0,694,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.453,10.383,0.8,0.2
+boxes_I25,boxes,P4,box,694,1,1,0,694,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.453,10.383,0.8,0.2
+boxes_I50,boxes,P1,box,447,2,1,1,4,BottomShelfPinkCrates,BottomShelfPinkCrates,0,1.724,1.719,-10.32,7.118,1.0,0.2
+boxes_I50,boxes,P2,box,447,2,1,0,443,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.411,10.685,0.7,0.2
+boxes_I50,boxes,P3,box,447,2,1,1,4,BottomShelfPinkCrates,BottomShelfPinkCrates,0,1.724,1.719,-10.32,7.118,1.0,0.2
+boxes_I50,boxes,P4,box,447,2,1,0,443,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.411,10.685,0.7,0.2
+boxes_O20,boxes,P1,box,1004,1,1,0,1004,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.546,10.254,0.85,0.2
+boxes_O20,boxes,P2,box,1004,1,1,0,1004,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.546,10.254,0.85,0.2
+boxes_O20,boxes,P3,box,1004,1,1,0,1004,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.546,10.254,0.85,0.2
+boxes_O20,boxes,P4,box,1004,1,1,0,1004,BottomShelfPinkCrates,BottomShelfPinkCrates,1,0.0,0.0,-9.546,10.254,0.85,0.2
+boxes_O50,boxes,P1,box,309,1,1,0,309,BottomShelfPinkCrates,BottomShelfPinkCrates,0,0.33,0.0,-9.645,9.605,1.2,0.2
+boxes_O50,boxes,P2,box,309,1,1,0,309,BottomShelfPinkCrates,BottomShelfPinkCrates,0,0.33,0.0,-9.645,9.605,1.2,0.2
+boxes_O50,boxes,P3,box,309,1,1,0,309,BottomShelfPinkCrates,BottomShelfPinkCrates,0,0.33,0.0,-9.645,9.605,1.2,0.2
+boxes_O50,boxes,P4,box,309,1,1,0,309,BottomShelfPinkCrates,BottomShelfPinkCrates,0,0.33,0.0,-9.645,9.605,1.2,0.2
+boxes_O80,boxes,P1,box,92,1,1,0,92,BottomShelfPinkCrates,BottomShelfPinkCrates,0,1.88,0.0,-9.129,9.915,2.75,0.2
+boxes_O80,boxes,P2,box,92,1,1,0,92,BottomShelfPinkCrates,BottomShelfPinkCrates,0,1.88,0.0,-9.129,9.915,2.75,0.2
+boxes_O80,boxes,P3,box,92,1,1,0,92,BottomShelfPinkCrates,BottomShelfPinkCrates,0,1.88,0.0,-9.129,9.915,2.75,0.2
+boxes_O80,boxes,P4,box,92,1,1,0,92,BottomShelfPinkCrates,BottomShelfPinkCrates,0,1.88,0.0,-9.129,9.915,2.75,0.2
+cargo_vehicle_I0,cargo_vehicle,P1,forklift,0,0,0,,,Forklift,,,,,,,,
+cargo_vehicle_I0,cargo_vehicle,P2,forklift,0,0,0,,,Forklift,,,,,,,,
+cargo_vehicle_I0,cargo_vehicle,P3,forklift,0,0,0,,,Forklift_01,,,,,,,,
+cargo_vehicle_I0,cargo_vehicle,P4,forklift,0,0,0,,,Forklift_01,,,,,,,,
+cargo_vehicle_I25,cargo_vehicle,P1,forklift,0,0,0,,,Forklift,,,,,,,,
+cargo_vehicle_I25,cargo_vehicle,P2,forklift,0,0,0,,,Forklift,,,,,,,,
+cargo_vehicle_I25,cargo_vehicle,P3,forklift,0,0,0,,,Forklift_01,,,,,,,,
+cargo_vehicle_I25,cargo_vehicle,P4,forklift,0,0,0,,,Forklift_01,,,,,,,,
+cargo_vehicle_I50,cargo_vehicle,P1,forklift,0,0,0,,,Forklift,,,,,,,,
+cargo_vehicle_I50,cargo_vehicle,P2,forklift,0,0,0,,,Forklift,,,,,,,,
+cargo_vehicle_I50,cargo_vehicle,P3,forklift,0,0,0,,,Forklift_01,,,,,,,,
+cargo_vehicle_I50,cargo_vehicle,P4,forklift,0,0,0,,,Forklift_01,,,,,,,,
+cargo_vehicle_O20,cargo_vehicle,P1,forklift,0,0,0,,,Forklift,,,,,,,,
+cargo_vehicle_O20,cargo_vehicle,P2,forklift,0,0,0,,,Forklift,,,,,,,,
+cargo_vehicle_O20,cargo_vehicle,P3,forklift,0,0,0,,,Forklift_01,,,,,,,,
+cargo_vehicle_O20,cargo_vehicle,P4,forklift,0,0,0,,,Forklift_01,,,,,,,,
+cargo_vehicle_O50,cargo_vehicle,P1,forklift,0,0,0,,,Forklift,,,,,,,,
+cargo_vehicle_O50,cargo_vehicle,P2,forklift,0,0,0,,,Forklift,,,,,,,,
+cargo_vehicle_O50,cargo_vehicle,P3,forklift,0,0,0,,,Forklift_01,,,,,,,,
+cargo_vehicle_O50,cargo_vehicle,P4,forklift,0,0,0,,,Forklift_01,,,,,,,,
+cargo_vehicle_O80,cargo_vehicle,P1,forklift,0,0,0,,,Forklift,,,,,,,,
+cargo_vehicle_O80,cargo_vehicle,P2,forklift,0,0,0,,,Forklift,,,,,,,,
+cargo_vehicle_O80,cargo_vehicle,P3,forklift,0,0,0,,,Forklift_01,,,,,,,,
+cargo_vehicle_O80,cargo_vehicle,P4,forklift,0,0,0,,,Forklift_01,,,,,,,,
+cylindrical_container_I0,cylindrical_container,P1,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_I0,cylindrical_container,P2,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_I0,cylindrical_container,P3,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_I0,cylindrical_container,P4,cylindrical container,0,0,0,,,SM_BarelPlastic_A_01,,,,,,,,
+cylindrical_container_I25,cylindrical_container,P1,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_I25,cylindrical_container,P2,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_I25,cylindrical_container,P3,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_I25,cylindrical_container,P4,cylindrical container,0,0,0,,,SM_BarelPlastic_A_01,,,,,,,,
+cylindrical_container_I50,cylindrical_container,P1,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_I50,cylindrical_container,P2,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_I50,cylindrical_container,P3,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_I50,cylindrical_container,P4,cylindrical container,0,0,0,,,SM_BarelPlastic_A_01,,,,,,,,
+cylindrical_container_O20,cylindrical_container,P1,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_O20,cylindrical_container,P2,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_O20,cylindrical_container,P3,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_O20,cylindrical_container,P4,cylindrical container,0,0,0,,,SM_BarelPlastic_A_01,,,,,,,,
+cylindrical_container_O50,cylindrical_container,P1,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_O50,cylindrical_container,P2,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_O50,cylindrical_container,P3,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_O50,cylindrical_container,P4,cylindrical container,0,0,0,,,SM_BarelPlastic_A_01,,,,,,,,
+cylindrical_container_O80,cylindrical_container,P1,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_O80,cylindrical_container,P2,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_O80,cylindrical_container,P3,cylindrical container,0,0,0,,,SM_BarelPlastic_A_03,,,,,,,,
+cylindrical_container_O80,cylindrical_container,P4,cylindrical container,0,0,0,,,SM_BarelPlastic_A_01,,,,,,,,
+electrical_panel_I0,electrical_panel,P1,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_I0,electrical_panel,P2,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_I0,electrical_panel,P3,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_I0,electrical_panel,P4,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_I25,electrical_panel,P1,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_I25,electrical_panel,P2,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_I25,electrical_panel,P3,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_I25,electrical_panel,P4,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_I50,electrical_panel,P1,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_I50,electrical_panel,P2,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_I50,electrical_panel,P3,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_I50,electrical_panel,P4,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_O20,electrical_panel,P1,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_O20,electrical_panel,P2,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_O20,electrical_panel,P3,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_O20,electrical_panel,P4,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_O50,electrical_panel,P1,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_O50,electrical_panel,P2,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_O50,electrical_panel,P3,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_O50,electrical_panel,P4,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_O80,electrical_panel,P1,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_O80,electrical_panel,P2,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_O80,electrical_panel,P3,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+electrical_panel_O80,electrical_panel,P4,electrical panel,0,0,0,,,SM_FuseBox_24,,,,,,,,
+extinguisher_I0,extinguisher,P1,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_I0,extinguisher,P2,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_I0,extinguisher,P3,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_I0,extinguisher,P4,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_I25,extinguisher,P1,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_I25,extinguisher,P2,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_I25,extinguisher,P3,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_I25,extinguisher,P4,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_I50,extinguisher,P1,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_I50,extinguisher,P2,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_I50,extinguisher,P3,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_I50,extinguisher,P4,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_O50,extinguisher,P1,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_O50,extinguisher,P2,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_O50,extinguisher,P3,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_O50,extinguisher,P4,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_O80,extinguisher,P1,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_O80,extinguisher,P2,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_O80,extinguisher,P3,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,
+extinguisher_O80,extinguisher,P4,extinguisher,0,0,0,,,SM_FireExtinguisher_24,,,,,,,,

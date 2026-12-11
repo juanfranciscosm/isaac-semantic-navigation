@@ -1,0 +1,665 @@
+global_frame: odom
+base_link_to_camera:
+  x: 0.24942219257354736
+  y: 1.4150363369935803e-07
+  z: 0.21584919095039368
+  yaw: -1.5707963863995413
+baselink:
+  world_from_frame_median: &id001
+    x: 0.5485700555052371
+    y: 5.393104036903667
+    z: 0.06350019602411963
+    yaw: 2.8376980350510665
+  max_deviation_xy_m: 0.00727690570870809
+  max_deviation_yaw_deg: 0.05459111486976037
+  consistent: true
+camera:
+  world_from_frame_median:
+    x: 0.5485694987427134
+    y: 5.3931037845555325
+    z: 0.06350015239628878
+    yaw: 2.837698004286332
+  max_deviation_xy_m: 0.007277755195870973
+  max_deviation_yaw_deg: 0.054596326584903744
+  consistent: true
+world_from_odom: *id001
+consistent: true
+tolerance_xy_m: 0.05
+tolerance_yaw_deg: 1.0
+method: nominal Mxxx World pose (vlmaps_mapping_positions.yaml) combined with (i)
+  TF <global_frame>->base_link at the frame TF stamp and (ii) the camera pose stored
+  in poses.txt + TF base_link->Camera
+frames:
+- frame: '000000'
+  mapping_pose: M001
+  tf_stamp:
+    sec: 7
+    nanosec: 966667082
+  world_from_frame_baselink:
+    x: 0.5476598736128512
+    y: 5.393101214248245
+    z: 0.06349997194998179
+    yaw: 2.8376982755631035
+  world_from_frame_camera:
+    x: 0.5476597772813345
+    y: 5.393101057705794
+    z: 0.06349985288655091
+    yaw: 2.8376980369164793
+  tilt_deg_baselink: 1.8646697895850028e-05
+  tilt_deg_camera: 2.470048462016993e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0009101862691838446
+  deviation_yaw_deg_baselink: 1.3780324639505852e-05
+  deviation_xy_m_camera: 0.0009097255481753149
+  deviation_yaw_deg_camera: 1.86956973508668e-06
+- frame: '000001'
+  mapping_pose: M002
+  tf_stamp:
+    sec: 10
+    nanosec: 483333880
+  world_from_frame_baselink:
+    x: 0.5475607273745723
+    y: 5.392230260310968
+    z: 0.06349625905005457
+    yaw: 2.8376980474390843
+  world_from_frame_camera:
+    x: 0.5475606421788657
+    y: 5.392229778704143
+    z: 0.06349574829173185
+    yaw: 2.8376980471157336
+  tilt_deg_baselink: 7.022774796690346e-05
+  tilt_deg_camera: 7.527262802380484e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0013350014267032985
+  deviation_yaw_deg_baselink: 7.097811320463822e-07
+  deviation_xy_m_camera: 0.001334795038453932
+  deviation_yaw_deg_camera: 2.4539439623756387e-06
+- frame: '000002'
+  mapping_pose: M003
+  tf_stamp:
+    sec: 13
+    nanosec: 678
+  world_from_frame_baselink:
+    x: 0.5486274572188092
+    y: 5.394248597288307
+    z: 0.063501654321996
+    yaw: 2.83769831191974
+  world_from_frame_camera:
+    x: 0.5486280202783669
+    y: 5.3942476544050235
+    z: 0.06350214104785831
+    yaw: 2.837698103097949
+  tilt_deg_baselink: 2.64945098046653e-05
+  tilt_deg_camera: 3.3121576136195755e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0011459988790607166
+  deviation_yaw_deg_baselink: 1.5863406460692114e-05
+  deviation_xy_m_camera: 0.0011453658815897187
+  deviation_yaw_deg_camera: 5.661488627310555e-06
+- frame: '000003'
+  mapping_pose: M004
+  tf_stamp:
+    sec: 15
+    nanosec: 550000810
+  world_from_frame_baselink:
+    x: 0.5474376716961933
+    y: 5.392300464349898
+    z: 0.06349640794991215
+    yaw: 2.837687127712583
+  world_from_frame_camera:
+    x: 0.5474370999409137
+    y: 5.392300542915757
+    z: 0.0634946220664192
+    yaw: 2.8376870668131136
+  tilt_deg_baselink: 4.456011436170258e-05
+  tilt_deg_camera: 5.9003110094515004e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0013885322971237052
+  deviation_yaw_deg_baselink: 0.0006249444608265163
+  deviation_xy_m_camera: 0.0013883530452252287
+  deviation_yaw_deg_camera: 0.0006266710539420074
+- frame: '000004'
+  mapping_pose: M005
+  tf_stamp:
+    sec: 18
+    nanosec: 66667608
+  world_from_frame_baselink:
+    x: 0.5491245800814111
+    y: 5.390512083836857
+    z: 0.06350434650218362
+    yaw: 2.837697921181232
+  world_from_frame_camera:
+    x: 0.5491255486603932
+    y: 5.390511690321033
+    z: 0.06350431923785232
+    yaw: 2.837698041560931
+  tilt_deg_baselink: 6.438494948188844e-05
+  tilt_deg_camera: 7.045055393949272e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.002650607139152743
+  deviation_yaw_deg_baselink: 6.524260927866882e-06
+  deviation_xy_m_camera: 0.0026510646977159747
+  deviation_yaw_deg_camera: 2.1356772290651254e-06
+- frame: '000005'
+  mapping_pose: M006
+  tf_stamp:
+    sec: 20
+    nanosec: 600001074
+  world_from_frame_baselink:
+    x: 0.5483087740588273
+    y: 5.39085517894673
+    z: 0.0635022803324417
+    yaw: 2.8376974825215533
+  world_from_frame_camera:
+    x: 0.5483095962131701
+    y: 5.390853886547726
+    z: 0.06350339936097213
+    yaw: 2.8376976616787983
+  tilt_deg_baselink: 3.400120718897416e-05
+  tilt_deg_camera: 4.377619781593418e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.002263985447108308
+  deviation_yaw_deg_baselink: 3.1657609165847504e-05
+  deviation_xy_m_camera: 0.002264859900831772
+  deviation_yaw_deg_camera: 1.962996569632987e-05
+- frame: '000006'
+  mapping_pose: M007
+  tf_stamp:
+    sec: 23
+    nanosec: 133334539
+  world_from_frame_baselink:
+    x: 0.5508801524344058
+    y: 5.394093739319775
+    z: 0.06349843245953067
+    yaw: 2.8376982921249545
+  world_from_frame_camera:
+    x: 0.5508822718107353
+    y: 5.394092395315045
+    z: 0.06349812449205705
+    yaw: 2.837698173663367
+  tilt_deg_baselink: 2.016786123962658e-05
+  tilt_deg_camera: 1.4463842815886967e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.002513177012190931
+  deviation_yaw_deg_baselink: 1.4729248802830048e-05
+  deviation_xy_m_camera: 0.002515207843895177
+  deviation_yaw_deg_camera: 9.704589255614828e-06
+- frame: '000007'
+  mapping_pose: M008
+  tf_stamp:
+    sec: 25
+    nanosec: 733334675
+  world_from_frame_baselink:
+    x: 0.5506510119471759
+    y: 5.390707609957164
+    z: 0.06350079838595574
+    yaw: 2.837697067105975
+  world_from_frame_camera:
+    x: 0.5506510312704842
+    y: 5.3907086330907585
+    z: 0.06350076947338706
+    yaw: 2.837697186369675
+  tilt_deg_baselink: 1.0560596771592162e-05
+  tilt_deg_camera: 1.0629396175241108e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0031738370820149167
+  deviation_yaw_deg_baselink: 5.545916855105759e-05
+  deviation_xy_m_camera: 0.0031732519917864565
+  deviation_yaw_deg_camera: 4.686317241810835e-05
+- frame: 000008
+  mapping_pose: M009
+  tf_stamp:
+    sec: 28
+    nanosec: 283334808
+  world_from_frame_baselink:
+    x: 0.547642981415651
+    y: 5.393106859559088
+    z: 0.0634999474565477
+    yaw: 2.8376972316639963
+  world_from_frame_camera:
+    x: 0.5476428585552016
+    y: 5.393106511405271
+    z: 0.06349981787506545
+    yaw: 2.8376970545669447
+  tilt_deg_baselink: 1.891836025044376e-05
+  tilt_deg_camera: 2.2443044409623265e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0009270783866348087
+  deviation_yaw_deg_baselink: 4.6030688438005846e-05
+  deviation_xy_m_camera: 0.0009266441996913047
+  deviation_yaw_deg_camera: 5.4414912604488396e-05
+- frame: 000009
+  mapping_pose: M010
+  tf_stamp:
+    sec: 30
+    nanosec: 783334938
+  world_from_frame_baselink:
+    x: 0.5482558668034785
+    y: 5.3909997890059875
+    z: 0.0635005961029417
+    yaw: 2.8376982298903246
+  world_from_frame_camera:
+    x: 0.5482558399458854
+    y: 5.391000055030449
+    z: 0.06350060294158627
+    yaw: 2.8376982301473164
+  tilt_deg_baselink: 1.679570459689203e-05
+  tilt_deg_camera: 1.6817390473705895e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0021275746180101024
+  deviation_yaw_deg_baselink: 1.1163467170347162e-05
+  deviation_xy_m_camera: 0.0021269837224429248
+  deviation_yaw_deg_camera: 1.2940881173204873e-05
+- frame: '000010'
+  mapping_pose: M011
+  tf_stamp:
+    sec: 33
+    nanosec: 300001736
+  world_from_frame_baselink:
+    x: 0.5487558851907961
+    y: 5.390649460794679
+    z: 0.06350289217873982
+    yaw: 2.837698908094341
+  world_from_frame_camera:
+    x: 0.5487570557804142
+    y: 5.390650860795798
+    z: 0.06350246424726144
+    yaw: 2.8376990874222665
+  tilt_deg_baselink: 7.871404088081626e-06
+  tilt_deg_camera: 1.0731768324341125e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.002461600403568958
+  deviation_yaw_deg_baselink: 5.002169496473794e-05
+  deviation_xy_m_camera: 0.0024600838630950274
+  deviation_yaw_deg_camera: 6.205911769845688e-05
+- frame: '000011'
+  mapping_pose: M012
+  tf_stamp:
+    sec: 35
+    nanosec: 766668532
+  world_from_frame_baselink:
+    x: 0.5483860354597392
+    y: 5.394078507178564
+    z: 0.06350014176320774
+    yaw: 2.837698090325682
+  world_from_frame_camera:
+    x: 0.5483868000937132
+    y: 5.394078393973148
+    z: 0.06350011023216087
+    yaw: 2.8376979716561848
+  tilt_deg_baselink: 2.0401438912201045e-05
+  tilt_deg_camera: 2.0437136995341064e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.000991693346657046
+  deviation_yaw_deg_baselink: 3.167002185299176e-06
+  deviation_xy_m_camera: 0.000991585756881836
+  deviation_yaw_deg_camera: 1.8695697096422424e-06
+- frame: '000012'
+  mapping_pose: M013
+  tf_stamp:
+    sec: 38
+    nanosec: 316668665
+  world_from_frame_baselink:
+    x: 0.549409262375367
+    y: 5.394540965534435
+    z: 0.06350128177087999
+    yaw: 2.837696667561825
+  world_from_frame_camera:
+    x: 0.5494080911177162
+    y: 5.394540815425332
+    z: 0.06350069800020558
+    yaw: 2.8376964876164363
+  tilt_deg_baselink: 2.623183925019106e-05
+  tilt_deg_camera: 2.5811654485461626e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0016640408831496956
+  deviation_yaw_deg_baselink: 7.835136206173859e-05
+  deviation_xy_m_camera: 0.0016638193688525273
+  deviation_yaw_deg_camera: 8.689878392392608e-05
+- frame: '000013'
+  mapping_pose: M014
+  tf_stamp:
+    sec: 40
+    nanosec: 833335462
+  world_from_frame_baselink:
+    x: 0.5485126537916648
+    y: 5.3942237414512775
+    z: 0.06349220673641569
+    yaw: 2.8376980226630493
+  world_from_frame_camera:
+    x: 0.54851097720706
+    y: 5.3942238774719
+    z: 0.06349166973653161
+    yaw: 2.837697724066443
+  tilt_deg_baselink: 0.00011010039314704947
+  tilt_deg_camera: 0.00011425265158507515
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0011211749331218647
+  deviation_yaw_deg_baselink: 7.097811066019447e-07
+  deviation_xy_m_camera: 0.0011216206628942731
+  deviation_yaw_deg_camera: 1.6055416953923063e-05
+- frame: '000014'
+  mapping_pose: M015
+  tf_stamp:
+    sec: 43
+    nanosec: 400002263
+  world_from_frame_baselink:
+    x: 0.5503680049349882
+    y: 5.394418467941682
+    z: 0.06350897890369726
+    yaw: 2.8376966727196153
+  world_from_frame_camera:
+    x: 0.5503676737115235
+    y: 5.3944179156628245
+    z: 0.06350878933881612
+    yaw: 2.8376965530944585
+  tilt_deg_baselink: 7.263100130307922e-05
+  tilt_deg_camera: 7.576489511898999e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0022271845692800416
+  deviation_yaw_deg_baselink: 7.80558424519544e-05
+  deviation_xy_m_camera: 0.00222718966089722
+  deviation_yaw_deg_camera: 8.314716960584778e-05
+- frame: '000015'
+  mapping_pose: M016
+  tf_stamp:
+    sec: 45
+    nanosec: 983335731
+  world_from_frame_baselink:
+    x: 0.5484593929506953
+    y: 5.394224434802678
+    z: 0.06350237545161887
+    yaw: 2.837699296134291
+  world_from_frame_camera:
+    x: 0.5484584451857271
+    y: 5.394224755481876
+    z: 0.0635017426913608
+    yaw: 2.837699176335589
+  tilt_deg_baselink: 1.7245382313122805e-05
+  tilt_deg_camera: 1.0526028440638427e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0011258497471179948
+  deviation_yaw_deg_baselink: 7.225474637934463e-05
+  deviation_xy_m_camera: 0.0011264584813591048
+  deviation_yaw_deg_camera: 6.715347581918394e-05
+- frame: '000016'
+  mapping_pose: M017
+  tf_stamp:
+    sec: 48
+    nanosec: 416669191
+  world_from_frame_baselink:
+    x: 0.5484308168941232
+    y: 5.394070860702728
+    z: 0.06349823516089538
+    yaw: 2.837697759924258
+  world_from_frame_camera:
+    x: 0.548435660548309
+    y: 5.394069884179185
+    z: 0.06350011622592122
+    yaw: 2.8376974321754918
+  tilt_deg_baselink: 2.3645060366573138e-05
+  tilt_deg_camera: 2.468572484316022e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0009767986738605063
+  deviation_yaw_deg_baselink: 1.5763604954897718e-05
+  deviation_xy_m_camera: 0.0009753261736992814
+  deviation_yaw_deg_camera: 3.277953654773741e-05
+- frame: '000017'
+  mapping_pose: M018
+  tf_stamp:
+    sec: 50
+    nanosec: 850002652
+  world_from_frame_baselink:
+    x: 0.5495645829888058
+    y: 5.394398161687594
+    z: 0.06350258844094597
+    yaw: 2.8376881011324278
+  world_from_frame_camera:
+    x: 0.5495647941701272
+    y: 5.394398139178689
+    z: 0.06350263339255915
+    yaw: 2.8376880999709835
+  tilt_deg_baselink: 5.201717098894783e-05
+  tilt_deg_camera: 5.198212606750772e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0016321286321694744
+  deviation_yaw_deg_baselink: 0.0005691716120292211
+  deviation_xy_m_camera: 0.0016327788822485295
+  deviation_yaw_deg_camera: 0.0005674754684246951
+- frame: 000018
+  mapping_pose: M019
+  tf_stamp:
+    sec: 53
+    nanosec: 400002785
+  world_from_frame_baselink:
+    x: 0.5475038032563764
+    y: 5.392617237239964
+    z: 0.06348604897546586
+    yaw: 2.8376989092009173
+  world_from_frame_camera:
+    x: 0.5475049622958998
+    y: 5.39261709610676
+    z: 0.06348577659918073
+    yaw: 2.8376987900981994
+  tilt_deg_baselink: 6.572393670280584e-05
+  tilt_deg_camera: 6.638055783856793e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.001172121056368179
+  deviation_yaw_deg_baselink: 5.008509710864685e-05
+  deviation_xy_m_camera: 0.0011705142001542717
+  deviation_yaw_deg_camera: 4.5023703503415915e-05
+- frame: 000019
+  mapping_pose: M020
+  tf_stamp:
+    sec: 55
+    nanosec: 950002918
+  world_from_frame_baselink:
+    x: 0.5476304896848379
+    y: 5.3918512338701445
+    z: 0.06349532003226455
+    yaw: 2.8376973677598865
+  world_from_frame_camera:
+    x: 0.5476300077330087
+    y: 5.3918512979279605
+    z: 0.06349527860064094
+    yaw: 2.8376974265157053
+  tilt_deg_baselink: 2.9427337181133195e-05
+  tilt_deg_camera: 2.7213825715218644e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0015659819193289987
+  deviation_yaw_deg_baselink: 3.823296832544915e-05
+  deviation_xy_m_camera: 0.0015656839111272583
+  deviation_yaw_deg_camera: 3.3103818422394815e-05
+- frame: '000020'
+  mapping_pose: M021
+  tf_stamp:
+    sec: 58
+    nanosec: 550003053
+  world_from_frame_baselink:
+    x: 0.5516987882663751
+    y: 5.392675446553154
+    z: 0.06350025028503153
+    yaw: 2.837700211949674
+  world_from_frame_camera:
+    x: 0.5516986629687018
+    y: 5.392675841320293
+    z: 0.06350017087215964
+    yaw: 2.8377001515503766
+  tilt_deg_baselink: 3.212731058884023e-05
+  tilt_deg_camera: 3.236466597837084e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.003157951611277625
+  deviation_yaw_deg_baselink: 0.00012472710264324925
+  deviation_xy_m_camera: 0.0031582913364338076
+  deviation_yaw_deg_camera: 0.00012302916726688223
+- frame: '000021'
+  mapping_pose: M022
+  tf_stamp:
+    sec: 61
+    nanosec: 83336519
+  world_from_frame_baselink:
+    x: 0.5510727430252933
+    y: 5.393851779430722
+    z: 0.05681463239535862
+    yaw: 2.8377081107069673
+  world_from_frame_camera:
+    x: 0.5510730702942324
+    y: 5.393852294107976
+    z: 0.0568140593633252
+    yaw: 2.837707961245831
+  tilt_deg_baselink: 7.104812710627429e-05
+  tilt_deg_camera: 7.960266084448017e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0026120037729322754
+  deviation_yaw_deg_baselink: 0.0005772925589373917
+  deviation_xy_m_camera: 0.002613070428380013
+  deviation_yaw_deg_camera: 0.0005704917560825252
+- frame: '000022'
+  mapping_pose: M023
+  tf_stamp:
+    sec: 63
+    nanosec: 633336652
+  world_from_frame_baselink:
+    x: 0.55134039349571
+    y: 5.391410044795748
+    z: 0.06351072258779421
+    yaw: 2.8376980214592296
+  world_from_frame_camera:
+    x: 0.5513400354551576
+    y: 5.391409975191722
+    z: 0.06351136203518509
+    yaw: 2.8376979616335176
+  tilt_deg_baselink: 6.916620495862866e-05
+  tilt_deg_camera: 7.256071484034195e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.0032472113948969743
+  deviation_yaw_deg_baselink: 7.787548953129745e-07
+  deviation_xy_m_camera: 0.0032472856104648466
+  deviation_yaw_deg_camera: 2.4438262362673415e-06
+- frame: '000023'
+  mapping_pose: M024
+  tf_stamp:
+    sec: 66
+    nanosec: 233336787
+  world_from_frame_baselink:
+    x: 0.5558466533787819
+    y: 5.39317097030453
+    z: 0.06349988054257144
+    yaw: 2.8386508297478783
+  world_from_frame_camera:
+    x: 0.5558469427114995
+    y: 5.393171089623741
+    z: 0.06350013392041792
+    yaw: 2.8386508899447325
+  tilt_deg_baselink: 2.423875260530551e-05
+  tilt_deg_camera: 2.0040961077443264e-05
+  tf_world_to_odom_published:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0.0
+  deviation_xy_m_baselink: 0.00727690570870809
+  deviation_yaw_deg_baselink: 0.05459111486976037
+  deviation_xy_m_camera: 0.007277755195870973
+  deviation_yaw_deg_camera: 0.054596326584903744
+scene: boxes_O50
+dataset_dir: ~/vlmaps_data_benchmark/boxes_O50
+capture_wall_s: 78.16946934093721
+validation:
+  rgb: 24
+  depth: 24
+  poses: 24
+  timestamps: 24
+  max_rgb_depth_dt_s: 0.033333335

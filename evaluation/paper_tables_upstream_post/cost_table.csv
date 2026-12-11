@@ -1,0 +1,17 @@
+measure,unit,CLIPSeg,VLMaps-S24,VLMaps-Dense
+Captura (paso completo),min,–,"2,7 (3,0)","39,3 (39,5)"
+Build del mapa,min,–,"0,6 (2,1)","9,4 (9,7)"
+Dataset en disco,GB,–,"0,11 (0,11)","3,19 (3,20)"
+Mapa en disco,GB,–,"0,25 (0,26)","1,03 (1,06)"
+VRAM pico del build (proceso),GiB,–,"6,2 (6,2)","6,2 (6,2)"
+RAM pico del build,GiB,–,"5,5 (5,8)","7,1 (7,7)"
+Consulta VLMaps (carga + CLIP + índice + clustering),s,–,"4,0 (4,1)","4,7 (4,9)"
+VRAM pico de la consulta,GiB,–,"0,83 (1,14)","1,13 (1,14)"
+RAM pico de la consulta,GiB,–,"2,62 (3,09)","3,47 (4,33)"
+"Latencia CLIPSeg /rgb→máscara, mediana",ms,45 (56),–,–
+"Latencia CLIPSeg, p95",ms,62 (74),–,–
+Tasa de máscaras CLIPSeg,Hz,"1,67 (1,81)",–,–
+VRAM pico de clipseg_node,GiB,"1,19 (1,19)",–,–
+RAM pico de clipseg_node,GiB,"1,49 (1,51)",–,–
+RAM pico del provider VLMaps,GiB,–,"0,08 (0,09)","0,10 (0,11)"
+Tiempo de pared del paso eval,min,"8,1 (16,2)","5,5 (7,2)","5,5 (8,0)"

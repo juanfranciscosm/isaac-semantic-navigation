@@ -1,0 +1,54 @@
+warehouse bbox [-12.0, -18.0, 12.0, 20.82], celda 0.05 m, oclusores añadidos 41
+paso 2.0 m: 116 posiciones x 6 yaws = 696 frames; área libre alcanzable 477 m2
+paso 1.5 m: 227 posiciones x 6 yaws = 1362 frames; área libre alcanzable 477 m2
+sparse24: objetivos a <=4 m 14/16, a <=4 m y en FOV 6/16; todas las instancias GT 14/16 (6 en FOV)
+    boxes BottomShelfPinkCrates 3.17 FOV
+    cargo_vehicle Forklift 2.24 
+    cargo_vehicle Forklift_01 2.33 FOV
+    chair SM_Chair 2.74 
+    chair SM_Chair_01 0.51 FOV
+    computer SM_Computer_02b 1.53 
+    computer SM_Computer_02b_01 1.46 
+    cylindrical_container SM_BarelPlastic_A_01 1.55 
+    cylindrical_container SM_BarelPlastic_A_03 1.48 
+    door SM_DoorA_Door 2.33 
+    door SM_DoorA_Door_01 3.6 
+    drinks_machine SM_DrinksMachine_01 0.0 FOV
+    electrical_panel SM_FuseBox_24 5.84 
+    extinguisher SM_FireExtinguisher_24 5.06 
+    medical_bag SM_MedicalBag_01a 3.38 FOV
+    medical_bag SM_MedicalBag_01a_01 3.77 FOV
+dense paso 2.0: objetivos a <=4 m 16/16, a <=4 m y en FOV 16/16; todas las instancias GT 16/16 (16 en FOV)
+    boxes BottomShelfPinkCrates 0.93 FOV
+    cargo_vehicle Forklift 0.8 FOV
+    cargo_vehicle Forklift_01 1.1 FOV
+    chair SM_Chair 1.34 FOV
+    chair SM_Chair_01 1.44 FOV
+    computer SM_Computer_02b 1.55 FOV
+    computer SM_Computer_02b_01 1.79 FOV
+    cylindrical_container SM_BarelPlastic_A_01 2.1 FOV
+    cylindrical_container SM_BarelPlastic_A_03 2.06 FOV
+    door SM_DoorA_Door 1.85 FOV
+    door SM_DoorA_Door_01 2.28 FOV
+    drinks_machine SM_DrinksMachine_01 1.68 FOV
+    electrical_panel SM_FuseBox_24 0.88 FOV
+    extinguisher SM_FireExtinguisher_24 1.38 FOV
+    medical_bag SM_MedicalBag_01a 0.74 FOV
+    medical_bag SM_MedicalBag_01a_01 1.56 FOV
+dense paso 1.5: objetivos a <=4 m 16/16, a <=4 m y en FOV 16/16; todas las instancias GT 16/16 (16 en FOV)
+    boxes BottomShelfPinkCrates 0.78 FOV
+    cargo_vehicle Forklift 0.21 FOV
+    cargo_vehicle Forklift_01 0.85 FOV
+    chair SM_Chair 1.09 FOV
+    chair SM_Chair_01 1.11 FOV
+    computer SM_Computer_02b 1.2 FOV
+    computer SM_Computer_02b_01 0.95 FOV
+    cylindrical_container SM_BarelPlastic_A_01 1.18 FOV
+    cylindrical_container SM_BarelPlastic_A_03 1.15 FOV
+    door SM_DoorA_Door 0.95 FOV
+    door SM_DoorA_Door_01 0.96 FOV
+    drinks_machine SM_DrinksMachine_01 0.62 FOV
+    electrical_panel SM_FuseBox_24 0.97 FOV
+    extinguisher SM_FireExtinguisher_24 1.67 FOV
+    medical_bag SM_MedicalBag_01a 0.87 FOV
+    medical_bag SM_MedicalBag_01a_01 0.81 FOV

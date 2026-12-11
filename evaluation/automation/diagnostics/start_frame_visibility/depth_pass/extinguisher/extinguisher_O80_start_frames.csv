@@ -1,0 +1,5 @@
+object,condition,position_id,expected_instance,seg_stamp_s,image_px,px_SM_FireExtinguisher_24,px_expected,px_any
+extinguisher,O80,P1,SM_FireExtinguisher_24,4.95,921600,155,155,155
+extinguisher,O80,P2,SM_FireExtinguisher_24,8.067,921600,217,217,217
+extinguisher,O80,P3,SM_FireExtinguisher_24,11.2,921600,127,127,127
+extinguisher,O80,P4,SM_FireExtinguisher_24,14.317,921600,272,272,272

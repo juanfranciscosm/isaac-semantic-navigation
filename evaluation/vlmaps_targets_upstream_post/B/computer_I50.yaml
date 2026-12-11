@@ -1,0 +1,286 @@
+scenario: computer_I50
+query: computer monitor
+frame: odom
+postprocess: upstream_post
+positive_voxels: 112
+component_count: 5
+instance_count: 2
+instance_merge_distance_m: null
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 79921
+indexing: init_categories([query]) + index_map(with_init_cat=True) = [query, other]
+upstream:
+  obstacle_map: generate_obstacle_map() defaults (0-1.5 m)
+  crop_cells:
+  - 0
+  - 465
+  - 0
+  - 624
+  area_thres_cells: 10
+  islands:
+  - index: 0
+    kept: false
+    bbox_cells:
+    - 409
+    - 412
+    - 513
+    - 515
+    bbox_area_cells: 6
+    region_cells: 8
+    positive_voxels: 18
+    center:
+    - 8.997277151572288
+    - -2.2014492463599744
+    - 0.6614973651772006
+  - index: 1
+    kept: false
+    bbox_cells:
+    - 392
+    - 395
+    - 459
+    - 462
+    bbox_area_cells: 9
+    region_cells: 10
+    positive_voxels: 19
+    center:
+    - 8.147277151572286
+    - -4.876449246359975
+    - 0.4864973651772006
+  - index: 2
+    kept: false
+    bbox_cells:
+    - 388
+    - 390
+    - 462
+    - 465
+    bbox_area_cells: 6
+    region_cells: 8
+    positive_voxels: 8
+    center:
+    - 7.922277151572288
+    - -4.7264492463599765
+    - 0.4864973651772006
+  - index: 3
+    kept: true
+    bbox_cells:
+    - 375
+    - 379
+    - 470
+    - 473
+    bbox_area_cells: 12
+    region_cells: 12
+    positive_voxels: 15
+    center: &id001
+    - 7.322277151572287
+    - -4.326449246359974
+    - 0.2364973651772006
+  - index: 4
+    kept: true
+    bbox_cells:
+    - 372
+    - 376
+    - 475
+    - 480
+    bbox_area_cells: 20
+    region_cells: 21
+    positive_voxels: 7
+    center: &id002
+    - 7.172277151572285
+    - -4.026449246359977
+    - 0.2864973651772006
+episodes:
+  P1:
+    start:
+      x: 2.793818744606965
+      y: -7.611027632432285
+    selected_instance: 3
+    target:
+      x: 7.322277151572287
+      y: -4.326449246359974
+      z: 0.2364973651772006
+    distance_to_target_m: 5.594228339804185
+    goal:
+      x: 6.674687080964074
+      y: -4.79615883796914
+      yaw: 0.6275174668800129
+      qz: 0.3086360411064574
+      qw: 0.9511802111745876
+    nearest_point:
+      x: 7.2222771515722854
+      y: -4.301449246359976
+    goal_nearest:
+      x: 6.581460876755311
+      y: -4.780358947587354
+      yaw: 0.6417986030854723
+      qz: 0.31542008217517026
+      qw: 0.9489521440834668
+  P2:
+    start:
+      x: 6.2507706877644855
+      y: -9.313885436193686
+    selected_instance: 3
+    target:
+      x: 7.322277151572287
+      y: -4.326449246359974
+      z: 0.2364973651772006
+    distance_to_target_m: 5.101239638523651
+    goal:
+      x: 7.154238550803019
+      y: -5.108602063047037
+      yaw: 1.3591720153451317
+      qz: 0.6284710610037724
+      qw: 0.7778329675970238
+    nearest_point:
+      x: 7.322277151572287
+      y: -4.401449246359977
+    goal_nearest:
+      x: 7.151788721187271
+      y: -5.183071722434491
+      yaw: 1.3560387932985802
+      qz: 0.6272517285822055
+      qw: 0.7788165823803671
+  P3:
+    start:
+      x: -0.026235512933391547
+      y: 2.994177005888332e-06
+    selected_instance: 4
+    target:
+      x: 7.172277151572285
+      y: -4.026449246359977
+      z: 0.2864973651772006
+    distance_to_target_m: 8.248084761105083
+    goal:
+      x: 6.474077472689139
+      y: -3.635914730078162
+      yaw: -0.5099895713991751
+      qz: -0.2522403629438271
+      qw: 0.967664610958759
+    nearest_point:
+      x: 7.122277151572288
+      y: -3.9514492463599744
+    goal_nearest:
+      x: 6.422123665803729
+      y: -3.5644284505800368
+      yaw: -0.5049640696939077
+      qz: -0.2498080691143715
+      qw: 0.9682953726034992
+  P4:
+    start:
+      x: -0.30075091630894946
+      y: -5.353797707521975
+    selected_instance: 4
+    target:
+      x: 7.172277151572285
+      y: -4.026449246359977
+      z: 0.2864973651772006
+    distance_to_target_m: 7.589993573165254
+    goal:
+      x: 6.384605542014938
+      y: -4.166354340968215
+      yaw: 0.17578527834740512
+      qz: 0.08777951940321123
+      qw: 0.9961399279083945
+    nearest_point:
+      x: 7.072277151572287
+      y: -4.1014492463599765
+    goal_nearest:
+      x: 6.283573635676778
+      y: -4.235414779293128
+      yaw: 0.1682495928726905
+      qz: 0.08402560660481533
+      qw: 0.9964635956394458
+instances:
+  3:
+    center: *id001
+    voxels: 15
+    cells_xy: 12
+    points_xy:
+    - - 7.222
+      - -4.301
+    - - 7.272
+      - -4.351
+    - - 7.272
+      - -4.301
+    - - 7.272
+      - -4.251
+    - - 7.322
+      - -4.401
+    - - 7.322
+      - -4.351
+    - - 7.322
+      - -4.301
+    - - 7.322
+      - -4.251
+    - - 7.372
+      - -4.401
+    - - 7.372
+      - -4.351
+    - - 7.372
+      - -4.301
+    - - 7.422
+      - -4.351
+  4:
+    center: *id002
+    voxels: 7
+    cells_xy: 21
+    points_xy:
+    - - 7.072
+      - -4.101
+    - - 7.072
+      - -4.051
+    - - 7.122
+      - -4.151
+    - - 7.122
+      - -4.101
+    - - 7.122
+      - -4.051
+    - - 7.122
+      - -4.001
+    - - 7.122
+      - -3.951
+    - - 7.172
+      - -4.151
+    - - 7.172
+      - -4.101
+    - - 7.172
+      - -4.051
+    - - 7.172
+      - -4.001
+    - - 7.172
+      - -3.951
+    - - 7.172
+      - -3.901
+    - - 7.222
+      - -4.101
+    - - 7.222
+      - -4.051
+    - - 7.222
+      - -4.001
+    - - 7.222
+      - -3.951
+    - - 7.222
+      - -3.901
+    - - 7.272
+      - -4.051
+    - - 7.272
+      - -4.001
+    - - 7.272
+      - -3.951
+timings_s:
+  map_load_s: 0.292
+  clip_init_s: 2.999
+  index_map_s: 0.553
+  get_pos_s: 0.123
+  total_s: 3.982
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize_upstream.py (fork get_pos / get_nearest_pos,
+    unchanged)
+  postprocess: upstream_post
+  protocol: B
+  query: computer monitor
+  query_same_as_protocol_a: false
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/upstream_post/sparse24/frames/computer_I50_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-12-03T01:40:53'

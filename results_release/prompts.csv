@@ -1,0 +1,11 @@
+object,clipseg_prompt,clipseg_threshold,clipseg_threshold_author_yaml,vlmaps_query_A,vlmaps_query_B
+boxes,large stack of pink plastic crates on the bottom shelf,0.50,0.50,large stack of pink plastic crates on the bottom shelf,box
+cargo_vehicle,yellow forklift,0.50,0.50,yellow forklift,forklift
+chair,chair,0.50,0.70,chair,chair
+computer,office computer monitor screen,0.50,0.70,office computer monitor screen,computer monitor
+cylindrical_container,cylindrical container,0.50,0.70,cylindrical container,cylindrical container
+door,wood door,0.50,0.70,wood door,door
+drinks_machine,vending machine fridge,0.50,0.70,vending machine fridge,vending machine
+electrical_panel,electrical panel,0.50,0.70,electrical panel,electrical panel
+extinguisher,extinguisher,0.50,0.70,extinguisher,extinguisher
+medical_bag,medical bag,0.50,0.70,medical bag,medical bag

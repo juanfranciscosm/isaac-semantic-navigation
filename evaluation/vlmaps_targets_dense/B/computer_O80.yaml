@@ -1,0 +1,167 @@
+scenario: computer_O80
+query: computer monitor
+frame: odom
+positive_voxels: 18
+component_count: 5
+instance_count: 1
+instance_merge_distance_m: 2.0
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 441111
+indexing: with_init_cat=False ([query, other])
+episodes:
+  P1:
+    start:
+      x: 2.793818816737486
+      y: -7.611027644914393
+    selected_instance: 0
+    target:
+      x: 6.5448633987391975
+      y: -2.8631400077609506
+      z: 0.33647476444739133
+    distance_to_target_m: 6.050848905004892
+    goal:
+      x: 6.048927090840439
+      y: -3.490871780501305
+      yaw: 0.9021550915397177
+      qz: 0.4359355543693082
+      qw: 0.8999778844153471
+    nearest_point:
+      x: 6.445
+      y: -3.113
+    distance_to_nearest_point_m: 5.793390779795919
+    goal_nearest:
+      x: 5.940814272222648
+      y: -3.734125391451373
+      yaw: 0.8889441333385084
+      qz: 0.4299813020808632
+      qw: 0.9028377926631369
+  P2:
+    start:
+      x: 6.250770829049381
+      y: -9.313885308286292
+    selected_instance: 0
+    target:
+      x: 6.5448633987391975
+      y: -2.8631400077609506
+      z: 0.33647476444739133
+    distance_to_target_m: 6.457445731231237
+    goal:
+      x: 6.508428860139213
+      y: -3.662309904839792
+      yaw: 1.5252373947035107
+      qz: 0.6908172069187402
+      qw: 0.7230294507314281
+    nearest_point:
+      x: 6.445
+      y: -3.113
+    distance_to_nearest_point_m: 6.203926464535903
+    goal_nearest:
+      x: 6.419954033119392
+      y: -3.912607841096506
+      yaw: 1.5394837515664253
+      qz: 0.69594990530901
+      qw: 0.7180903350556809
+  P3:
+    start:
+      x: -0.02623574989273081
+      y: 2.8671702967386636e-06
+    selected_instance: 0
+    target:
+      x: 6.5448633987391975
+      y: -2.8631400077609506
+      z: 0.33647476444739133
+    distance_to_target_m: 7.167770304873114
+    goal:
+      x: 5.811458295714122
+      y: -2.543582571833106
+      yaw: -0.4109133292746505
+      qz: -0.2040142411924418
+      qw: 0.9789679205115315
+    nearest_point:
+      x: 6.445
+      y: -2.963
+    distance_to_nearest_point_m: 7.117322398314491
+    goal_nearest:
+      x: 5.717621315968462
+      y: -2.6299530813585754
+      yaw: -0.42938163295769477
+      qz: -0.21304535310653613
+      qw: 0.9770423110181623
+  P4:
+    start:
+      x: -0.30075093584628565
+      y: -5.3537978456769615
+    selected_instance: 0
+    target:
+      x: 6.5448633987391975
+      y: -2.8631400077609506
+      z: 0.33647476444739133
+    distance_to_target_m: 7.284628479439066
+    goal:
+      x: 5.793076058708634
+      y: -3.136664769656047
+      yaw: 0.3489443336077769
+      qz: 0.17358834200745604
+      qw: 0.9848183017791162
+    nearest_point:
+      x: 6.445
+      y: -3.113
+    distance_to_nearest_point_m: 7.108187580084079
+    goal_nearest:
+      x: 5.685790892491727
+      y: -3.365193439796698
+      yaw: 0.3207114344672108
+      qz: 0.15966937028537753
+      qw: 0.9871705486858241
+instances:
+  0:
+    center:
+    - 6.5448633987391975
+    - -2.8631400077609506
+    - 0.33647476444739133
+    voxels: 18
+    cells_xy: 13
+    points_xy:
+    - - 6.445
+      - -3.113
+    - - 6.495
+      - -2.963
+    - - 6.645
+      - -2.813
+    - - 6.445
+      - -2.963
+    - - 6.495
+      - -2.913
+    - - 6.595
+      - -2.863
+    - - 6.445
+      - -3.013
+    - - 6.545
+      - -2.863
+    - - 6.695
+      - -2.813
+    - - 6.745
+      - -2.713
+    - - 6.845
+      - -2.663
+    - - 6.945
+      - -2.363
+    - - 6.895
+      - -2.363
+timings_s:
+  map_load_s: 0.608
+  clip_init_s: 3.062
+  index_map_s: 0.646
+  clustering_s: 0.001
+  total_s: 4.324
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize.py (fork functions of tools/localize_vlmaps_target.py,
+    unchanged)
+  protocol: B
+  query: computer monitor
+  query_same_as_protocol_a: false
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/dense/frames/computer_O80_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-11-30T06:48:36'

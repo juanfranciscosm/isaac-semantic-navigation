@@ -1,0 +1,183 @@
+scenario: drinks_machine_I0
+query: vending machine fridge
+frame: odom
+positive_voxels: 21
+component_count: 14
+instance_count: 1
+instance_merge_distance_m: 2.0
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 79757
+indexing: with_init_cat=False ([query, other])
+episodes:
+  P1:
+    start:
+      x: 2.793818744606965
+      y: -7.611027632432285
+    selected_instance: 0
+    target:
+      x: 5.923066343754861
+      y: -4.850587873396162
+      z: -0.0635025431853844
+    distance_to_target_m: 4.172795010546323
+    goal:
+      x: 5.323133187922565
+      y: -5.379813920122039
+      yaw: 0.722860562371007
+      qz: 0.35361246811278385
+      qw: 0.9353920153578313
+    nearest_point:
+      x: 6.023
+      y: -5.651
+    distance_to_nearest_point_m: 3.7774753341457896
+    goal_nearest:
+      x: 5.3391186306200975
+      y: -6.06609790726414
+      yaw: 0.5455313440273888
+      qz: 0.2693958873805628
+      qw: 0.9630295197253504
+  P2:
+    start:
+      x: 6.2507706877644855
+      y: -9.313885436193686
+    selected_instance: 0
+    target:
+      x: 5.923066343754861
+      y: -4.850587873396162
+      z: -0.0635025431853844
+    distance_to_target_m: 4.475311751281367
+    goal:
+      x: 5.981646279584502
+      y: -5.648440235126197
+      yaw: 1.6440868422919697
+      qz: 0.7325383675231798
+      qw: 0.6807257451473939
+    nearest_point:
+      x: 6.023
+      y: -5.651
+    distance_to_nearest_point_m: 3.6699603819230147
+    goal_nearest:
+      x: 6.072650822147597
+      y: -6.449457760849043
+      yaw: 1.63289976725955
+      qz: 0.7287192627083825
+      qw: 0.6848125554907353
+  P3:
+    start:
+      x: -0.026235512933391547
+      y: 2.994177005888332e-06
+    selected_instance: 0
+    target:
+      x: 5.923066343754861
+      y: -4.850587873396162
+      z: -0.0635025431853844
+    distance_to_target_m: 7.676094341954019
+    goal:
+      x: 5.303032082406916
+      y: -4.345060906009942
+      yaw: -0.6840134610801876
+      qz: -0.33537827397959785
+      qw: 0.9420835490244301
+    nearest_point:
+      x: 5.723
+      y: -2.201
+    distance_to_nearest_point_m: 6.156145154522481
+    goal_nearest:
+      x: 4.975878498654653
+      y: -1.9149764656055797
+      yaw: -0.36562110871040604
+      qz: -0.1817940088648653
+      qw: 0.9833366353090082
+  P4:
+    start:
+      x: -0.30075091630894946
+      y: -5.353797707521975
+    selected_instance: 0
+    target:
+      x: 5.923066343754861
+      y: -4.850587873396162
+      z: -0.0635025431853844
+    distance_to_target_m: 6.2441269544932485
+    goal:
+      x: 5.12566842978898
+      y: -4.915059315158082
+      yaw: 0.08067679116395722
+      qz: 0.04032745679216689
+      qw: 0.9991865172372353
+    nearest_point:
+      x: 5.873
+      y: -4.951
+    distance_to_nearest_point_m: 6.186876948009436
+    goal_nearest:
+      x: 5.074697273996013
+      y: -5.00308414014461
+      yaw: 0.06515125650646945
+      qz: 0.032569867170564044
+      qw: 0.9994694611405052
+instances:
+  0:
+    center:
+    - 5.923066343754861
+    - -4.850587873396162
+    - -0.0635025431853844
+    voxels: 21
+    cells_xy: 21
+    points_xy:
+    - - 5.723
+      - -2.201
+    - - 5.873
+      - -4.951
+    - - 5.923
+      - -4.601
+    - - 5.873
+      - -4.601
+    - - 5.973
+      - -4.651
+    - - 5.923
+      - -4.301
+    - - 5.873
+      - -4.251
+    - - 5.873
+      - -4.051
+    - - 5.873
+      - -3.901
+    - - 5.973
+      - -5.301
+    - - 5.973
+      - -5.201
+    - - 6.023
+      - -5.201
+    - - 5.923
+      - -5.151
+    - - 5.973
+      - -5.051
+    - - 5.923
+      - -5.051
+    - - 5.973
+      - -4.801
+    - - 5.973
+      - -4.851
+    - - 5.923
+      - -4.501
+    - - 6.023
+      - -5.651
+    - - 6.023
+      - -5.551
+    - - 6.023
+      - -5.451
+timings_s:
+  map_load_s: 0.331
+  clip_init_s: 3.076
+  index_map_s: 0.564
+  clustering_s: 0.002
+  total_s: 3.98
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize.py (fork functions of tools/localize_vlmaps_target.py,
+    unchanged)
+  protocol: A
+  query: vending machine fridge
+  query_same_as_protocol_a: true
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/frames/drinks_machine_I0_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-11-27T17:23:51'

@@ -1,0 +1,52 @@
+object: extinguisher
+frame: odom (mapping session)
+source_file: ~/indoor/evaluation/config/extinguisher_positions.yaml
+world_from_odom_mapping:
+  x: -2.75544155199423
+  y: -9.428277522395213
+  z: 0.06350108369151662
+  yaw: 2.2058912651613047
+note: P1-P4 of <object>_positions.yaml (Isaac World) expressed in the mapping odom
+  frame of the VLMap, so that localize_vlmaps_target.py selects the nearest instance
+  and orients the goal in the same frame as the map.
+positions:
+  P1:
+    x: -0.0008919061140861828
+    y: -0.0006018708920683125
+    z: -8.87949863623283e-07
+    qx: 0.0
+    qy: 0.0
+    qz: 2.773549698797915e-07
+    qw: 0.9999999999999616
+    world_x: -2.754427909851074
+    world_y: -9.428638458251953
+  P2:
+    x: 2.1311414107481745
+    y: 5.1364761173193
+    z: -8.879500456165923e-07
+    qx: 0.0
+    qy: 0.0
+    qz: -0.26811714358395417
+    qw: 0.96338631779592
+    world_x: -8.154691859689132
+    world_y: -10.759910629243262
+  P3:
+    x: 1.9877752678692326
+    y: -3.456639143199942
+    z: -8.879498896163796e-07
+    qx: 0.0
+    qy: 0.0
+    qz: 0.425059871036776
+    qw: 0.905165236867943
+    world_x: -1.15204940430648
+    world_y: -5.777423060411294
+  P4:
+    x: 5.270810472270512
+    y: -2.615511836746921
+    z: -8.879496896235795e-07
+    qx: 0.0
+    qy: 0.0
+    qz: 0.5858656502474473
+    qw: 0.8104081933569871
+    world_x: -3.776843403359717
+    world_y: -3.63353132771275

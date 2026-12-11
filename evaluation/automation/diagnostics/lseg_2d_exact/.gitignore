@@ -1,0 +1,7 @@
+# Raw full-resolution renders (about 230 MB) stay on disk only;
+# regenerate with tools/orchestrator/dense_pose_render.py. panels/ keep
+# RGB + GT contour + every segmentation for the selected frames.
+*/render_*.png
+*/exact_*.png
+runtime/
+logs/

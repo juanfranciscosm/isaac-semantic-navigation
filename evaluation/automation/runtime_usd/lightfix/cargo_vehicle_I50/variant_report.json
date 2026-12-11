@@ -1,0 +1,23 @@
+{
+ "src": "~/indoor/src/isaac_indoor/isaac_description/isaac_description/warehouse_cargo_vehicle_I50.usd",
+ "dst": "~/indoor/evaluation/automation/runtime_usd/lightfix/cargo_vehicle_I50/warehouse_cargo_vehicle_I50.usd",
+ "changes": [
+  {
+   "attr": "/World/Warehouse_Empty_small_realtime/RectLight.inputs:intensity",
+   "before": 3750.0,
+   "after": 2500.0
+  }
+ ],
+ "dst_vs_src_differences": [
+  "/World/Warehouse_Empty_small_realtime/RectLight.inputs:intensity"
+ ],
+ "unexpected_differences": [],
+ "readback_ok": true,
+ "relative_assets_src": [
+  "./rover/graphs_diff_drive.usd"
+ ],
+ "relative_assets_dst": [
+  "./rover/graphs_diff_drive.usd"
+ ],
+ "ok": true
+}

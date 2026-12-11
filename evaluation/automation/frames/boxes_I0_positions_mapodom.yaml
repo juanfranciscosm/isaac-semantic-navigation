@@ -1,0 +1,52 @@
+object: boxes
+frame: odom (mapping session)
+source_file: ~/indoor/evaluation/config/boxes_positions.yaml
+world_from_odom_mapping:
+  x: 0.37632109491787813
+  y: 5.446925923203647
+  z: 0.06349975927983342
+  yaw: 2.8376997912582436
+note: P1-P4 of <object>_positions.yaml (Isaac World) expressed in the mapping odom
+  frame of the VLMap, so that localize_vlmaps_target.py selects the nearest instance
+  and orients the goal in the same frame as the map.
+positions:
+  P1:
+    x: -0.18158398558750433
+    y: 8.765564893664646e-05
+    z: 1.8314207972380814e-07
+    qx: 0.0
+    qy: 0.0
+    qz: -1.2862861642478413e-06
+    qw: 0.9999999999991728
+    world_x: 0.5495584607124329
+    world_y: 5.392505645751953
+  P2:
+    x: 1.520883676588803
+    y: -3.3128268797296645
+    z: 2.4274672449919876e-07
+    qx: 0.0
+    qy: 0.0
+    qz: 0.2143882607069129
+    qw: 0.9767485212023946
+    world_x: -0.08355370163917542
+    world_y: 9.06305980682373
+  P3:
+    x: 2.7638821958556266
+    y: 3.99355159831721
+    z: 6.450780767330855e-07
+    qx: 0.0
+    qy: 0.0
+    qz: -0.37245492775315486
+    qw: 0.9280502824698629
+    world_x: -3.455935001373291
+    world_y: 2.463419198989868
+  P4:
+    x: 5.480337407233387
+    y: -4.422540382978891
+    z: 5.854734319576949e-07
+    qx: 0.0
+    qy: 0.0
+    qz: 0.1868768141363669
+    qw: 0.9823833550800023
+    world_x: -3.529513359069824
+    world_y: 11.306739807128906

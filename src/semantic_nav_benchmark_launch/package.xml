@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>semantic_nav_benchmark_launch</name>
+  <version>0.0.0</version>
+  <description>Launch files for the CLIPSeg and VLMaps semantic navigation benchmark episodes.</description>
+  <maintainer email="jumasaet@example.com">Juan Saeteros</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>semantic_nav_bringup</exec_depend>
+  <exec_depend>clipseg_ros</exec_depend>
+  <exec_depend>semantic_localizer</exec_depend>
+  <exec_depend>semantic_navigator</exec_depend>
+  <exec_depend>semantic_nav_evaluation</exec_depend>
+  <exec_depend>vlmaps_goal_provider</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

@@ -1,0 +1,11 @@
+scene,rendered,with_gt_ge_min_px
+boxes_I0,30,30
+cargo_vehicle_I0,30,26
+chair_I0,30,26
+computer_I0,30,23
+cylindrical_container_I0,30,25
+door_I0,30,30
+drinks_machine_I0,30,30
+electrical_panel_I0,30,26
+extinguisher_I0,30,13
+medical_bag_I0,30,28

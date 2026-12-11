@@ -1,0 +1,342 @@
+scenario: door_O50
+query: door
+frame: odom
+postprocess: upstream_post
+positive_voxels: 262
+component_count: 5
+instance_count: 4
+instance_merge_distance_m: null
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 80282
+indexing: init_categories([query]) + index_map(with_init_cat=True) = [query, other]
+upstream:
+  obstacle_map: generate_obstacle_map() defaults (0-1.5 m)
+  crop_cells:
+  - 0
+  - 465
+  - 0
+  - 623
+  area_thres_cells: 10
+  islands:
+  - index: 0
+    kept: true
+    bbox_cells:
+    - 446
+    - 457
+    - 431
+    - 455
+    bbox_area_cells: 264
+    region_cells: 91
+    positive_voxels: 162
+    center:
+    - 11.047930879579031
+    - -5.750785777213768
+    - 2.3364972779049853
+  - index: 1
+    kept: false
+    bbox_cells:
+    - 443
+    - 446
+    - 458
+    - 461
+    bbox_area_cells: 9
+    region_cells: 10
+    positive_voxels: 18
+    center:
+    - 10.69793087957903
+    - -4.925785777213768
+    - 2.436497277904985
+  - index: 2
+    kept: true
+    bbox_cells:
+    - 398
+    - 402
+    - 447
+    - 451
+    bbox_area_cells: 16
+    region_cells: 15
+    positive_voxels: 26
+    center: &id001
+    - 8.472930879579028
+    - -5.450785777213767
+    - 1.8614972779049852
+  - index: 3
+    kept: true
+    bbox_cells:
+    - 388
+    - 392
+    - 537
+    - 540
+    bbox_area_cells: 12
+    region_cells: 12
+    positive_voxels: 10
+    center:
+    - 7.972930879579028
+    - -0.975785777213769
+    - 1.8614972779049852
+  - index: 4
+    kept: true
+    bbox_cells:
+    - 306
+    - 312
+    - 579
+    - 588
+    bbox_area_cells: 54
+    region_cells: 46
+    positive_voxels: 16
+    center: &id002
+    - 3.922930879579029
+    - 1.274214222786231
+    - 0.2614972779049849
+episodes:
+  P1:
+    start:
+      x: 2.793818744606965
+      y: -7.611027632432285
+    selected_instance: 2
+    target:
+      x: 8.472930879579028
+      y: -5.450785777213767
+      z: 1.8614972779049852
+    distance_to_target_m: 6.076097391798859
+    goal:
+      x: 7.725199331676274
+      y: -5.7352106922105905
+      yaw: 0.3634822780220243
+      qz: 0.18074230982472897
+      qw: 0.9835304862784995
+    nearest_point:
+      x: 8.37293087957903
+      y: -5.40078577721377
+    goal_nearest:
+      x: 7.6291697129698735
+      y: -5.6954369727724945
+      yaw: 0.37719487644110133
+      qz: 0.1874813880609937
+      qw: 0.982268155409063
+  P2:
+    start:
+      x: 6.2507706877644855
+      y: -9.313885436193686
+    selected_instance: 2
+    target:
+      x: 8.472930879579028
+      y: -5.450785777213767
+      z: 1.8614972779049852
+    distance_to_target_m: 4.456628197785408
+    goal:
+      x: 8.074035554558415
+      y: -6.144242711476235
+      yaw: 1.0487912796369343
+      qz: 0.5006899458368594
+      qw: 0.8656266967566809
+    nearest_point:
+      x: 8.472930879579028
+      y: -5.550785777213768
+    goal_nearest:
+      x: 8.066149558158134
+      y: -6.239646399214381
+      yaw: 1.0373815846450718
+      qz: 0.49574355680325416
+      qw: 0.8684689550513931
+  P3:
+    start:
+      x: -0.026235512933391547
+      y: 2.994177005888332e-06
+    selected_instance: 4
+    target:
+      x: 3.922930879579029
+      y: 1.274214222786231
+      z: 0.2614972779049849
+    distance_to_target_m: 4.1496420870797275
+    goal:
+      x: 3.161580129872977
+      y: 1.0285619565193944
+      yaw: 0.31210784921573514
+      qz: 0.15542130302412718
+      qw: 0.9878482770984026
+    nearest_point:
+      x: 3.8229308795790296
+      y: 1.0992142227862303
+    goal_nearest:
+      x: 3.053682662113176
+      y: 0.8795390536714496
+      yaw: 0.278167406343029
+      qz: 0.13863572441417027
+      qw: 0.9903434434155447
+  P4:
+    start:
+      x: -0.30075091630894946
+      y: -5.353797707521975
+    selected_instance: 4
+    target:
+      x: 3.922930879579029
+      y: 1.274214222786231
+      z: 0.2614972779049849
+    distance_to_target_m: 7.859391201691351
+    goal:
+      x: 3.493006302725897
+      y: 0.5995551546505872
+      yaw: 1.0034384981642304
+      qz: 0.48093361232793075
+      qw: 0.8767570133926547
+    nearest_point:
+      x: 3.8729308795790285
+      y: 1.049214222786233
+    goal_nearest:
+      x: 3.436077896962548
+      y: 0.37902061525249586
+      yaw: 0.9931349986150608
+      qz: 0.47641041746030244
+      qw: 0.8792230172915746
+instances:
+  2:
+    center: *id001
+    voxels: 26
+    cells_xy: 15
+    points_xy:
+    - - 8.373
+      - -5.401
+    - - 8.423
+      - -5.501
+    - - 8.423
+      - -5.451
+    - - 8.423
+      - -5.401
+    - - 8.423
+      - -5.351
+    - - 8.473
+      - -5.551
+    - - 8.473
+      - -5.501
+    - - 8.473
+      - -5.451
+    - - 8.473
+      - -5.401
+    - - 8.473
+      - -5.351
+    - - 8.523
+      - -5.551
+    - - 8.523
+      - -5.501
+    - - 8.523
+      - -5.451
+    - - 8.523
+      - -5.401
+    - - 8.573
+      - -5.501
+  4:
+    center: *id002
+    voxels: 16
+    cells_xy: 46
+    points_xy:
+    - - 3.773
+      - 1.349
+    - - 3.773
+      - 1.399
+    - - 3.773
+      - 1.449
+    - - 3.823
+      - 1.099
+    - - 3.823
+      - 1.149
+    - - 3.823
+      - 1.199
+    - - 3.823
+      - 1.249
+    - - 3.823
+      - 1.299
+    - - 3.823
+      - 1.349
+    - - 3.823
+      - 1.399
+    - - 3.823
+      - 1.449
+    - - 3.823
+      - 1.499
+    - - 3.873
+      - 1.049
+    - - 3.873
+      - 1.099
+    - - 3.873
+      - 1.149
+    - - 3.873
+      - 1.199
+    - - 3.873
+      - 1.249
+    - - 3.873
+      - 1.299
+    - - 3.873
+      - 1.349
+    - - 3.873
+      - 1.399
+    - - 3.873
+      - 1.449
+    - - 3.873
+      - 1.499
+    - - 3.923
+      - 1.049
+    - - 3.923
+      - 1.099
+    - - 3.923
+      - 1.149
+    - - 3.923
+      - 1.199
+    - - 3.923
+      - 1.249
+    - - 3.923
+      - 1.299
+    - - 3.923
+      - 1.349
+    - - 3.923
+      - 1.399
+    - - 3.923
+      - 1.449
+    - - 3.973
+      - 1.099
+    - - 3.973
+      - 1.149
+    - - 3.973
+      - 1.199
+    - - 3.973
+      - 1.249
+    - - 3.973
+      - 1.299
+    - - 3.973
+      - 1.349
+    - - 3.973
+      - 1.399
+    - - 4.023
+      - 1.149
+    - - 4.023
+      - 1.199
+    - - 4.023
+      - 1.249
+    - - 4.023
+      - 1.299
+    - - 4.023
+      - 1.349
+    - - 4.073
+      - 1.199
+    - - 4.073
+      - 1.249
+    - - 4.073
+      - 1.299
+timings_s:
+  map_load_s: 0.285
+  clip_init_s: 2.978
+  index_map_s: 0.54
+  get_pos_s: 0.125
+  total_s: 3.943
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize_upstream.py (fork get_pos / get_nearest_pos,
+    unchanged)
+  postprocess: upstream_post
+  protocol: B
+  query: door
+  query_same_as_protocol_a: false
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/upstream_post/sparse24/frames/door_O50_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-12-03T01:41:47'

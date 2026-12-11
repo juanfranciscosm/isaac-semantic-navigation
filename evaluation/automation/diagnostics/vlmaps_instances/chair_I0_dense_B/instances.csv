@@ -1,0 +1,4 @@
+instance,voxels,selected_by,world_center,world_min,world_max,in_gt_SM_Chair,in_gt_SM_Chair_01,root_prims_hit,best_frame,best_frame_visible_voxels,image
+0,3679,"P1,P2,P3,P4","[7.8, 8.81, 0.6]","[5.02, 4.27, -0.0]","[9.45, 13.93, 2.25]",288,409,/World/SM_Chair_01/SM_Chair 601; /World/SM_Chair/SM_Chair 189; /World/SM_DrinksMachine_01/SM_DrinksMachine/Section1 54; /World/SM_Computer_02b/SM_Computer_02b 15; /World/SM_DoorA_Door 14,205,1670,instance_0_frame_000205.png
+1,45,,"[-7.2, -12.13, -0.0]","[-7.96, -12.2, -0.0]","[-5.93, -11.99, 0.05]",0,0,,59,45,instance_1_frame_000059.png
+2,10,,"[8.18, -12.06, -0.0]","[8.01, -12.13, -0.0]","[8.42, -11.95, -0.0]",0,0,,36,10,instance_2_frame_000036.png

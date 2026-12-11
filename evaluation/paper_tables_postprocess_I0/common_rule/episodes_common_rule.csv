@@ -1,0 +1,561 @@
+method,object,condition,position_id,detection,target_correct_logged,goal_region_reached,target_world_x,target_world_y,target_world_z,correct_runner,correct_any2d,correct_exp3d,correct_any3d
+CLIPSeg (autor),boxes,I0,P1,True,True,True,-9.115,10.205,0.476,1,1,1,1
+CLIPSeg (autor),boxes,I0,P2,True,True,True,-8.913,10.523,0.699,1,1,1,1
+CLIPSeg (autor),boxes,I0,P3,True,False,False,-7.971,9.987,0.706,0,0,0,0
+CLIPSeg (autor),boxes,I0,P4,True,True,True,-8.99,9.638,0.527,1,1,1,1
+CLIPSeg (autor),cargo_vehicle,I0,P1,True,True,True,3.803,-1.406,0.712,1,1,1,1
+CLIPSeg (autor),cargo_vehicle,I0,P2,True,True,True,4.556,-0.869,0.58,1,1,1,1
+CLIPSeg (autor),cargo_vehicle,I0,P3,True,True,True,-7.645,-3.073,0.763,1,1,1,1
+CLIPSeg (autor),cargo_vehicle,I0,P4,True,True,True,-5.941,-2.156,0.623,1,1,1,1
+CLIPSeg (autor),chair,I0,P1,True,True,True,6.612,7.383,0.49,1,1,1,1
+CLIPSeg (autor),chair,I0,P2,True,True,False,6.86,7.454,0.479,1,1,1,1
+CLIPSeg (autor),chair,I0,P3,True,False,False,9.338,9.23,0.119,0,0,0,0
+CLIPSeg (autor),chair,I0,P4,True,True,True,6.645,10.885,0.446,1,1,1,1
+CLIPSeg (autor),computer,I0,P1,True,True,True,7.031,6.272,0.413,1,1,1,1
+CLIPSeg (autor),computer,I0,P2,True,True,True,7.083,6.192,0.398,1,1,1,1
+CLIPSeg (autor),computer,I0,P3,True,True,True,6.743,10.08,0.404,1,1,1,1
+CLIPSeg (autor),computer,I0,P4,True,True,True,6.749,10.039,0.455,1,1,1,1
+CLIPSeg (autor),cylindrical_container,I0,P1,True,True,True,-8.916,5.097,1.747,1,1,1,1
+CLIPSeg (autor),cylindrical_container,I0,P2,True,False,True,-7.968,4.895,1.867,0,0,0,0
+CLIPSeg (autor),cylindrical_container,I0,P3,True,True,False,-8.909,5.824,1.851,1,1,1,1
+CLIPSeg (autor),cylindrical_container,I0,P4,True,False,True,-7.876,6.386,1.858,0,0,0,0
+CLIPSeg (autor),door,I0,P1,True,True,True,7.258,5.313,1.007,1,1,1,1
+CLIPSeg (autor),door,I0,P2,True,True,True,7.286,5.185,0.823,1,1,1,1
+CLIPSeg (autor),door,I0,P3,True,True,True,7.23,12.038,0.976,1,1,1,1
+CLIPSeg (autor),door,I0,P4,True,True,True,7.246,12.129,1.075,1,1,1,1
+CLIPSeg (autor),drinks_machine,I0,P1,True,True,False,7.143,9.092,1.28,1,1,1,1
+CLIPSeg (autor),drinks_machine,I0,P2,True,True,False,6.964,7.906,0.232,1,1,1,1
+CLIPSeg (autor),drinks_machine,I0,P3,True,True,False,6.899,8.947,1.086,1,1,1,1
+CLIPSeg (autor),drinks_machine,I0,P4,True,True,False,7.542,8.592,1.099,1,1,1,1
+CLIPSeg (autor),electrical_panel,I0,P1,True,True,True,-4.09,17.719,1.334,1,1,1,1
+CLIPSeg (autor),electrical_panel,I0,P2,True,True,True,-4.301,17.509,1.375,1,1,1,1
+CLIPSeg (autor),electrical_panel,I0,P3,True,True,True,-4.491,17.787,1.462,1,1,1,1
+CLIPSeg (autor),electrical_panel,I0,P4,True,True,True,-4.149,17.436,1.323,1,1,1,1
+CLIPSeg (autor),extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+CLIPSeg (autor),extinguisher,I0,P2,True,True,True,-8.954,-3.885,1.354,1,1,1,1
+CLIPSeg (autor),extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+CLIPSeg (autor),extinguisher,I0,P4,True,True,True,-8.824,-3.761,1.258,1,1,1,1
+CLIPSeg (autor),medical_bag,I0,P1,True,True,True,6.805,4.229,0.207,1,1,1,1
+CLIPSeg (autor),medical_bag,I0,P2,True,True,True,6.807,4.048,0.201,1,1,1,1
+CLIPSeg (autor),medical_bag,I0,P3,True,True,True,6.797,12.945,0.209,1,1,1,1
+CLIPSeg (autor),medical_bag,I0,P4,True,True,True,6.701,12.925,0.192,1,1,1,1
+CLIPSeg,boxes,I0,P1,True,True,True,-9.11,10.18,0.477,1,1,1,1
+CLIPSeg,boxes,I0,P2,True,True,True,-8.988,10.069,0.642,1,1,1,1
+CLIPSeg,boxes,I0,P3,True,False,False,-8.648,9.508,0.643,0,0,0,0
+CLIPSeg,boxes,I0,P4,True,True,True,-8.933,9.411,0.687,1,1,1,1
+CLIPSeg,cargo_vehicle,I0,P1,True,True,True,3.866,-1.319,0.678,1,1,1,1
+CLIPSeg,cargo_vehicle,I0,P2,True,True,True,4.717,-1.122,0.58,1,1,1,1
+CLIPSeg,cargo_vehicle,I0,P3,True,True,True,-7.156,-3.272,0.539,1,1,1,1
+CLIPSeg,cargo_vehicle,I0,P4,True,True,True,-6.393,-2.284,0.653,1,1,1,1
+CLIPSeg,chair,I0,P1,True,True,True,6.613,7.382,0.493,1,1,1,1
+CLIPSeg,chair,I0,P2,True,True,False,6.8,7.453,0.56,1,1,1,1
+CLIPSeg,chair,I0,P3,True,False,False,9.23,8.962,0.217,0,0,0,0
+CLIPSeg,chair,I0,P4,True,True,True,6.647,10.874,0.451,1,1,1,1
+CLIPSeg,computer,I0,P1,True,True,True,7.028,6.278,0.411,1,1,1,1
+CLIPSeg,computer,I0,P2,True,True,True,7.11,6.171,0.403,1,1,1,1
+CLIPSeg,computer,I0,P3,True,True,True,6.739,10.089,0.409,1,1,1,1
+CLIPSeg,computer,I0,P4,True,True,True,6.754,9.937,0.449,1,1,1,1
+CLIPSeg,cylindrical_container,I0,P1,True,True,True,-8.911,5.112,1.746,1,1,1,1
+CLIPSeg,cylindrical_container,I0,P2,True,False,True,-8.398,4.564,1.771,0,0,0,0
+CLIPSeg,cylindrical_container,I0,P3,True,True,False,-8.916,5.81,1.849,1,1,1,1
+CLIPSeg,cylindrical_container,I0,P4,True,True,True,-8.895,5.372,1.741,1,1,1,1
+CLIPSeg,door,I0,P1,True,True,True,7.258,5.313,1.009,1,1,1,1
+CLIPSeg,door,I0,P2,True,True,True,7.294,5.171,0.825,1,1,1,1
+CLIPSeg,door,I0,P3,True,True,True,7.226,12.104,1.036,1,1,1,1
+CLIPSeg,door,I0,P4,True,True,True,7.244,12.134,1.082,1,1,1,1
+CLIPSeg,drinks_machine,I0,P1,True,True,False,7.166,9.094,1.278,1,1,1,1
+CLIPSeg,drinks_machine,I0,P2,True,True,False,7.257,9.02,0.933,1,1,1,1
+CLIPSeg,drinks_machine,I0,P3,True,True,True,7.088,8.985,0.972,1,1,1,1
+CLIPSeg,drinks_machine,I0,P4,True,True,False,7.529,8.519,1.096,1,1,1,1
+CLIPSeg,electrical_panel,I0,P1,True,True,True,-4.078,17.72,1.341,1,1,1,1
+CLIPSeg,electrical_panel,I0,P2,True,True,True,-4.097,17.667,1.268,1,1,1,1
+CLIPSeg,electrical_panel,I0,P3,True,True,True,-4.262,17.8,1.46,1,1,1,1
+CLIPSeg,electrical_panel,I0,P4,True,True,True,-3.948,17.649,1.353,1,1,1,1
+CLIPSeg,extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+CLIPSeg,extinguisher,I0,P2,True,True,True,-8.947,-3.888,1.354,1,1,1,1
+CLIPSeg,extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+CLIPSeg,extinguisher,I0,P4,True,True,True,-8.832,-3.765,1.262,1,1,1,1
+CLIPSeg,medical_bag,I0,P1,True,True,True,6.817,4.261,0.207,1,1,1,1
+CLIPSeg,medical_bag,I0,P2,True,True,True,6.807,4.048,0.201,1,1,1,1
+CLIPSeg,medical_bag,I0,P3,True,True,True,6.81,12.991,0.203,1,1,1,1
+CLIPSeg,medical_bag,I0,P4,True,True,True,6.808,12.864,0.203,1,1,1,1
+VLMaps-S24 A,boxes,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,boxes,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,boxes,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,boxes,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,cargo_vehicle,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,cargo_vehicle,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,cargo_vehicle,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,cargo_vehicle,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,chair,I0,P1,True,False,True,8.009,8.622,0.55,0,0,0,0
+VLMaps-S24 A,chair,I0,P2,True,False,True,8.009,8.622,0.55,0,0,0,0
+VLMaps-S24 A,chair,I0,P3,True,False,True,9.428,13.567,0.6,0,0,0,0
+VLMaps-S24 A,chair,I0,P4,True,False,True,8.009,8.623,0.55,0,0,0,0
+VLMaps-S24 A,computer,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,computer,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,computer,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,computer,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,cylindrical_container,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,cylindrical_container,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,cylindrical_container,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,cylindrical_container,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,door,I0,P1,True,False,True,8.682,4.205,1.05,0,0,0,0
+VLMaps-S24 A,door,I0,P2,True,False,True,8.682,4.204,1.05,0,0,0,0
+VLMaps-S24 A,door,I0,P3,True,True,True,7.206,12.356,0.4,1,1,1,1
+VLMaps-S24 A,door,I0,P4,True,True,True,7.206,12.356,0.4,1,1,1,1
+VLMaps-S24 A,drinks_machine,I0,P1,True,False,True,5.403,6.886,-0.0,0,0,0,0
+VLMaps-S24 A,drinks_machine,I0,P2,True,False,True,5.403,6.886,-0.0,0,0,0,0
+VLMaps-S24 A,drinks_machine,I0,P3,True,False,True,5.403,6.887,-0.0,0,0,0,0
+VLMaps-S24 A,drinks_machine,I0,P4,True,False,True,5.403,6.887,-0.0,0,0,0,0
+VLMaps-S24 A,electrical_panel,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,electrical_panel,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,electrical_panel,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,electrical_panel,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,extinguisher,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,extinguisher,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-S24 A,medical_bag,I0,P1,True,False,True,7.711,13.456,-0.0,0,0,0,0
+VLMaps-S24 A,medical_bag,I0,P2,True,False,True,7.711,13.456,-0.0,0,0,0,0
+VLMaps-S24 A,medical_bag,I0,P3,True,False,True,7.711,13.456,-0.0,0,0,0,0
+VLMaps-S24 A,medical_bag,I0,P4,True,False,True,7.711,13.457,-0.0,0,0,0,0
+VLMaps-S24 B,boxes,I0,P1,True,True,True,-9.498,10.24,0.8,1,1,1,1
+VLMaps-S24 B,boxes,I0,P2,True,True,True,-9.498,10.24,0.8,1,1,1,1
+VLMaps-S24 B,boxes,I0,P3,True,True,False,-9.498,10.24,0.8,1,1,1,1
+VLMaps-S24 B,boxes,I0,P4,True,True,True,-9.498,10.24,0.8,1,1,1,1
+VLMaps-S24 B,cargo_vehicle,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,cargo_vehicle,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,cargo_vehicle,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,cargo_vehicle,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,chair,I0,P1,True,False,True,8.009,8.622,0.55,0,0,0,0
+VLMaps-S24 B,chair,I0,P2,True,False,True,8.009,8.622,0.55,0,0,0,0
+VLMaps-S24 B,chair,I0,P3,True,False,True,9.428,13.567,0.6,0,0,0,0
+VLMaps-S24 B,chair,I0,P4,True,False,True,8.009,8.623,0.55,0,0,0,0
+VLMaps-S24 B,computer,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,computer,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,computer,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,computer,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,cylindrical_container,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,cylindrical_container,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,cylindrical_container,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,cylindrical_container,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,door,I0,P1,True,False,True,8.58,4.326,0.95,0,0,0,0
+VLMaps-S24 B,door,I0,P2,True,False,True,8.58,4.326,0.95,0,0,0,0
+VLMaps-S24 B,door,I0,P3,True,False,True,8.58,4.326,0.95,0,0,0,0
+VLMaps-S24 B,door,I0,P4,True,False,True,8.584,4.332,0.95,0,0,0,0
+VLMaps-S24 B,drinks_machine,I0,P1,True,False,True,5.251,6.451,-0.0,0,0,0,0
+VLMaps-S24 B,drinks_machine,I0,P2,True,False,True,5.251,6.451,-0.0,0,0,0,0
+VLMaps-S24 B,drinks_machine,I0,P3,True,False,True,5.251,6.452,-0.0,0,0,0,0
+VLMaps-S24 B,drinks_machine,I0,P4,True,False,True,5.248,6.448,-0.0,0,0,0,0
+VLMaps-S24 B,electrical_panel,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,electrical_panel,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,electrical_panel,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,electrical_panel,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,extinguisher,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,extinguisher,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-S24 B,medical_bag,I0,P1,True,False,True,7.711,13.456,-0.0,0,0,0,0
+VLMaps-S24 B,medical_bag,I0,P2,True,False,True,7.711,13.456,-0.0,0,0,0,0
+VLMaps-S24 B,medical_bag,I0,P3,True,False,True,7.711,13.456,-0.0,0,0,0,0
+VLMaps-S24 B,medical_bag,I0,P4,True,False,True,7.711,13.457,-0.0,0,0,0,0
+VLMaps-Dense A,boxes,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,boxes,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,boxes,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,boxes,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,cargo_vehicle,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,cargo_vehicle,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,cargo_vehicle,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,cargo_vehicle,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,chair,I0,P1,True,False,True,8.273,9.387,0.6,0,0,0,0
+VLMaps-Dense A,chair,I0,P2,True,False,True,8.273,9.386,0.6,0,0,0,0
+VLMaps-Dense A,chair,I0,P3,True,False,True,8.273,9.387,0.6,0,0,0,0
+VLMaps-Dense A,chair,I0,P4,True,False,True,8.273,9.387,0.6,0,0,0,0
+VLMaps-Dense A,computer,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,computer,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,computer,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,computer,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,cylindrical_container,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,cylindrical_container,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,cylindrical_container,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,cylindrical_container,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,door,I0,P1,True,True,True,7.485,5.933,0.85,1,1,1,1
+VLMaps-Dense A,door,I0,P2,True,True,True,7.485,5.933,0.85,1,1,1,1
+VLMaps-Dense A,door,I0,P3,True,False,True,7.485,5.934,0.85,0,1,0,1
+VLMaps-Dense A,door,I0,P4,True,False,True,7.485,5.933,0.85,0,1,0,1
+VLMaps-Dense A,drinks_machine,I0,P1,True,True,True,7.481,8.583,1.35,1,1,1,1
+VLMaps-Dense A,drinks_machine,I0,P2,True,False,True,9.392,6.162,2.05,0,0,0,0
+VLMaps-Dense A,drinks_machine,I0,P3,True,True,True,7.481,8.584,1.35,1,1,1,1
+VLMaps-Dense A,drinks_machine,I0,P4,True,True,True,7.481,8.584,1.35,1,1,1,1
+VLMaps-Dense A,electrical_panel,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,electrical_panel,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,electrical_panel,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,electrical_panel,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,extinguisher,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,extinguisher,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-Dense A,medical_bag,I0,P1,True,True,True,7.236,4.441,-0.0,1,1,1,1
+VLMaps-Dense A,medical_bag,I0,P2,True,True,True,7.236,4.44,-0.0,1,1,1,1
+VLMaps-Dense A,medical_bag,I0,P3,True,True,True,6.814,12.821,0.05,1,1,1,1
+VLMaps-Dense A,medical_bag,I0,P4,True,True,True,6.814,12.821,0.05,1,1,1,1
+VLMaps-Dense B,boxes,I0,P1,True,False,True,-5.714,13.731,0.55,0,0,0,0
+VLMaps-Dense B,boxes,I0,P2,True,False,True,-5.714,13.731,0.55,0,0,0,0
+VLMaps-Dense B,boxes,I0,P3,True,True,False,-9.73,10.116,0.85,1,1,1,1
+VLMaps-Dense B,boxes,I0,P4,True,False,True,-5.714,13.731,0.55,0,0,0,0
+VLMaps-Dense B,cargo_vehicle,I0,P1,True,False,False,-10.303,10.768,0.6,0,0,0,0
+VLMaps-Dense B,cargo_vehicle,I0,P2,True,False,False,-10.303,10.768,0.6,0,0,0,0
+VLMaps-Dense B,cargo_vehicle,I0,P3,True,False,False,-10.304,10.767,0.6,0,0,0,0
+VLMaps-Dense B,cargo_vehicle,I0,P4,True,False,False,-10.304,10.768,0.6,0,0,0,0
+VLMaps-Dense B,chair,I0,P1,True,False,True,8.273,9.387,0.6,0,0,0,0
+VLMaps-Dense B,chair,I0,P2,True,False,True,8.273,9.386,0.6,0,0,0,0
+VLMaps-Dense B,chair,I0,P3,True,False,True,8.273,9.387,0.6,0,0,0,0
+VLMaps-Dense B,chair,I0,P4,True,False,True,8.273,9.387,0.6,0,0,0,0
+VLMaps-Dense B,computer,I0,P1,True,True,True,7.475,5.822,-0.0,1,1,1,1
+VLMaps-Dense B,computer,I0,P2,True,True,True,7.475,5.822,-0.0,1,1,1,1
+VLMaps-Dense B,computer,I0,P3,True,False,True,9.044,8.732,0.6,0,0,0,0
+VLMaps-Dense B,computer,I0,P4,True,False,True,7.474,5.821,-0.0,0,1,0,1
+VLMaps-Dense B,cylindrical_container,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-Dense B,cylindrical_container,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-Dense B,cylindrical_container,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-Dense B,cylindrical_container,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-Dense B,door,I0,P1,True,False,True,8.063,7.34,1.25,0,0,0,0
+VLMaps-Dense B,door,I0,P2,True,False,True,8.063,7.34,1.25,0,0,0,0
+VLMaps-Dense B,door,I0,P3,True,False,True,8.063,7.34,1.25,0,0,0,0
+VLMaps-Dense B,door,I0,P4,True,False,True,8.063,7.34,1.25,0,0,0,0
+VLMaps-Dense B,drinks_machine,I0,P1,True,True,True,7.496,8.986,1.3,1,1,1,1
+VLMaps-Dense B,drinks_machine,I0,P2,True,True,True,7.496,8.986,1.3,1,1,1,1
+VLMaps-Dense B,drinks_machine,I0,P3,True,False,True,-2.5,18.009,2.5,0,0,0,0
+VLMaps-Dense B,drinks_machine,I0,P4,True,True,True,7.496,8.986,1.3,1,1,1,1
+VLMaps-Dense B,electrical_panel,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-Dense B,electrical_panel,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-Dense B,electrical_panel,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-Dense B,electrical_panel,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-Dense B,extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+VLMaps-Dense B,extinguisher,I0,P2,False,False,False,,,,0,0,0,0
+VLMaps-Dense B,extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+VLMaps-Dense B,extinguisher,I0,P4,False,False,False,,,,0,0,0,0
+VLMaps-Dense B,medical_bag,I0,P1,True,True,True,7.236,4.441,-0.0,1,1,1,1
+VLMaps-Dense B,medical_bag,I0,P2,True,True,True,7.236,4.44,-0.0,1,1,1,1
+VLMaps-Dense B,medical_bag,I0,P3,True,True,True,6.814,12.821,0.05,1,1,1,1
+VLMaps-Dense B,medical_bag,I0,P4,True,True,True,6.814,12.821,0.05,1,1,1,1
+S24 A up,boxes,I0,P1,False,False,False,,,,0,0,0,0
+S24 A up,boxes,I0,P2,False,False,False,,,,0,0,0,0
+S24 A up,boxes,I0,P3,False,False,False,,,,0,0,0,0
+S24 A up,boxes,I0,P4,False,False,False,,,,0,0,0,0
+S24 A up,cargo_vehicle,I0,P1,False,False,False,,,,0,0,0,0
+S24 A up,cargo_vehicle,I0,P2,False,False,False,,,,0,0,0,0
+S24 A up,cargo_vehicle,I0,P3,False,False,False,,,,0,0,0,0
+S24 A up,cargo_vehicle,I0,P4,False,False,False,,,,0,0,0,0
+S24 A up,chair,I0,P1,True,False,True,6.365,5.877,-0.0,0,0,0,0
+S24 A up,chair,I0,P2,True,False,True,6.365,5.876,-0.0,0,0,0,0
+S24 A up,chair,I0,P3,True,True,True,6.633,11.006,0.55,1,1,1,1
+S24 A up,chair,I0,P4,True,False,True,6.748,10.051,0.45,0,0,0,0
+S24 A up,computer,I0,P1,False,False,False,,,,0,0,0,0
+S24 A up,computer,I0,P2,False,False,False,,,,0,0,0,0
+S24 A up,computer,I0,P3,False,False,False,,,,0,0,0,0
+S24 A up,computer,I0,P4,False,False,False,,,,0,0,0,0
+S24 A up,cylindrical_container,I0,P1,False,False,False,,,,0,0,0,0
+S24 A up,cylindrical_container,I0,P2,False,False,False,,,,0,0,0,0
+S24 A up,cylindrical_container,I0,P3,False,False,False,,,,0,0,0,0
+S24 A up,cylindrical_container,I0,P4,False,False,False,,,,0,0,0,0
+S24 A up,door,I0,P1,True,False,True,5.408,5.235,-0.0,0,0,0,0
+S24 A up,door,I0,P2,True,False,True,6.552,4.613,0.3,0,0,0,0
+S24 A up,door,I0,P3,True,False,True,6.353,12.974,0.05,0,0,0,0
+S24 A up,door,I0,P4,True,False,True,6.353,12.974,0.05,0,0,0,0
+S24 A up,drinks_machine,I0,P1,False,False,False,,,,0,0,0,0
+S24 A up,drinks_machine,I0,P2,False,False,False,,,,0,0,0,0
+S24 A up,drinks_machine,I0,P3,False,False,False,,,,0,0,0,0
+S24 A up,drinks_machine,I0,P4,False,False,False,,,,0,0,0,0
+S24 A up,electrical_panel,I0,P1,False,False,False,,,,0,0,0,0
+S24 A up,electrical_panel,I0,P2,False,False,False,,,,0,0,0,0
+S24 A up,electrical_panel,I0,P3,False,False,False,,,,0,0,0,0
+S24 A up,electrical_panel,I0,P4,False,False,False,,,,0,0,0,0
+S24 A up,extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+S24 A up,extinguisher,I0,P2,False,False,False,,,,0,0,0,0
+S24 A up,extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+S24 A up,extinguisher,I0,P4,False,False,False,,,,0,0,0,0
+S24 A up,medical_bag,I0,P1,True,False,True,7.061,13.594,-0.0,0,1,0,1
+S24 A up,medical_bag,I0,P2,True,False,True,7.061,13.594,-0.0,0,1,0,1
+S24 A up,medical_bag,I0,P3,True,True,True,7.061,13.595,-0.0,1,1,1,1
+S24 A up,medical_bag,I0,P4,True,True,True,7.061,13.594,-0.0,1,1,1,1
+S24 B up,boxes,I0,P1,True,True,True,-9.373,9.887,0.8,1,1,1,1
+S24 B up,boxes,I0,P2,True,True,True,-9.373,9.887,0.8,1,1,1,1
+S24 B up,boxes,I0,P3,True,False,False,-9.298,8.369,0.9,0,0,0,0
+S24 B up,boxes,I0,P4,True,True,True,-9.373,9.887,0.8,1,1,1,1
+S24 B up,cargo_vehicle,I0,P1,False,False,False,,,,0,0,0,0
+S24 B up,cargo_vehicle,I0,P2,False,False,False,,,,0,0,0,0
+S24 B up,cargo_vehicle,I0,P3,False,False,False,,,,0,0,0,0
+S24 B up,cargo_vehicle,I0,P4,False,False,False,,,,0,0,0,0
+S24 B up,chair,I0,P1,True,False,True,6.365,5.877,-0.0,0,0,0,0
+S24 B up,chair,I0,P2,True,False,True,6.365,5.876,-0.0,0,0,0,0
+S24 B up,chair,I0,P3,True,True,True,6.633,11.006,0.55,1,1,1,1
+S24 B up,chair,I0,P4,True,False,True,6.748,10.051,0.45,0,0,0,0
+S24 B up,computer,I0,P1,False,False,False,,,,0,0,0,0
+S24 B up,computer,I0,P2,False,False,False,,,,0,0,0,0
+S24 B up,computer,I0,P3,False,False,False,,,,0,0,0,0
+S24 B up,computer,I0,P4,False,False,False,,,,0,0,0,0
+S24 B up,cylindrical_container,I0,P1,False,False,False,,,,0,0,0,0
+S24 B up,cylindrical_container,I0,P2,False,False,False,,,,0,0,0,0
+S24 B up,cylindrical_container,I0,P3,False,False,False,,,,0,0,0,0
+S24 B up,cylindrical_container,I0,P4,False,False,False,,,,0,0,0,0
+S24 B up,door,I0,P1,True,False,True,5.488,7.214,-0.0,0,0,0,0
+S24 B up,door,I0,P2,True,False,True,6.552,4.613,0.3,0,0,0,0
+S24 B up,door,I0,P3,True,False,True,6.185,12.607,-0.0,0,0,0,0
+S24 B up,door,I0,P4,True,False,True,5.488,7.215,-0.0,0,0,0,0
+S24 B up,drinks_machine,I0,P1,False,False,False,,,,0,0,0,0
+S24 B up,drinks_machine,I0,P2,False,False,False,,,,0,0,0,0
+S24 B up,drinks_machine,I0,P3,False,False,False,,,,0,0,0,0
+S24 B up,drinks_machine,I0,P4,False,False,False,,,,0,0,0,0
+S24 B up,electrical_panel,I0,P1,False,False,False,,,,0,0,0,0
+S24 B up,electrical_panel,I0,P2,False,False,False,,,,0,0,0,0
+S24 B up,electrical_panel,I0,P3,False,False,False,,,,0,0,0,0
+S24 B up,electrical_panel,I0,P4,False,False,False,,,,0,0,0,0
+S24 B up,extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+S24 B up,extinguisher,I0,P2,False,False,False,,,,0,0,0,0
+S24 B up,extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+S24 B up,extinguisher,I0,P4,False,False,False,,,,0,0,0,0
+S24 B up,medical_bag,I0,P1,True,False,True,7.061,13.594,-0.0,0,1,0,1
+S24 B up,medical_bag,I0,P2,True,False,True,7.061,13.594,-0.0,0,1,0,1
+S24 B up,medical_bag,I0,P3,True,True,True,7.061,13.595,-0.0,1,1,1,1
+S24 B up,medical_bag,I0,P4,True,True,True,7.061,13.594,-0.0,1,1,1,1
+Dense A up,boxes,I0,P1,False,False,False,,,,0,0,0,0
+Dense A up,boxes,I0,P2,False,False,False,,,,0,0,0,0
+Dense A up,boxes,I0,P3,False,False,False,,,,0,0,0,0
+Dense A up,boxes,I0,P4,False,False,False,,,,0,0,0,0
+Dense A up,cargo_vehicle,I0,P1,False,False,False,,,,0,0,0,0
+Dense A up,cargo_vehicle,I0,P2,False,False,False,,,,0,0,0,0
+Dense A up,cargo_vehicle,I0,P3,False,False,False,,,,0,0,0,0
+Dense A up,cargo_vehicle,I0,P4,False,False,False,,,,0,0,0,0
+Dense A up,chair,I0,P1,True,False,True,7.974,9.425,0.6,0,0,0,0
+Dense A up,chair,I0,P2,True,False,True,7.974,9.425,0.6,0,0,0,0
+Dense A up,chair,I0,P3,True,False,True,7.974,9.426,0.6,0,0,0,0
+Dense A up,chair,I0,P4,True,False,True,7.973,9.42,0.6,0,0,0,0
+Dense A up,computer,I0,P1,False,False,False,,,,0,0,0,0
+Dense A up,computer,I0,P2,False,False,False,,,,0,0,0,0
+Dense A up,computer,I0,P3,False,False,False,,,,0,0,0,0
+Dense A up,computer,I0,P4,False,False,False,,,,0,0,0,0
+Dense A up,cylindrical_container,I0,P1,False,False,False,,,,0,0,0,0
+Dense A up,cylindrical_container,I0,P2,False,False,False,,,,0,0,0,0
+Dense A up,cylindrical_container,I0,P3,False,False,False,,,,0,0,0,0
+Dense A up,cylindrical_container,I0,P4,False,False,False,,,,0,0,0,0
+Dense A up,door,I0,P1,True,True,True,7.443,5.724,0.15,1,1,1,1
+Dense A up,door,I0,P2,True,True,True,7.443,5.724,0.15,1,1,1,1
+Dense A up,door,I0,P3,True,True,True,7.089,12.268,0.9,1,1,1,1
+Dense A up,door,I0,P4,True,True,True,7.089,12.269,0.9,1,1,1,1
+Dense A up,drinks_machine,I0,P1,True,True,True,7.325,8.474,1.35,1,1,1,1
+Dense A up,drinks_machine,I0,P2,True,True,False,7.325,8.474,1.35,1,1,1,1
+Dense A up,drinks_machine,I0,P3,True,True,True,7.325,8.475,1.35,1,1,1,1
+Dense A up,drinks_machine,I0,P4,True,True,True,7.325,8.474,1.35,1,1,1,1
+Dense A up,electrical_panel,I0,P1,False,False,False,,,,0,0,0,0
+Dense A up,electrical_panel,I0,P2,False,False,False,,,,0,0,0,0
+Dense A up,electrical_panel,I0,P3,False,False,False,,,,0,0,0,0
+Dense A up,electrical_panel,I0,P4,False,False,False,,,,0,0,0,0
+Dense A up,extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+Dense A up,extinguisher,I0,P2,False,False,False,,,,0,0,0,0
+Dense A up,extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+Dense A up,extinguisher,I0,P4,False,False,False,,,,0,0,0,0
+Dense A up,medical_bag,I0,P1,True,True,True,6.943,4.063,0.15,1,1,1,1
+Dense A up,medical_bag,I0,P2,True,True,True,6.943,4.063,0.15,1,1,1,1
+Dense A up,medical_bag,I0,P3,True,True,True,6.928,12.957,0.05,1,1,1,1
+Dense A up,medical_bag,I0,P4,True,True,True,6.928,12.957,0.05,1,1,1,1
+Dense B up,boxes,I0,P1,True,False,True,-5.984,13.789,0.55,0,0,0,0
+Dense B up,boxes,I0,P2,True,False,True,-5.984,13.789,0.55,0,0,0,0
+Dense B up,boxes,I0,P3,True,True,True,-9.454,9.742,0.7,1,1,1,1
+Dense B up,boxes,I0,P4,True,False,True,-5.984,13.789,0.55,0,0,0,0
+Dense B up,cargo_vehicle,I0,P1,True,False,False,-10.342,10.931,0.6,0,0,0,0
+Dense B up,cargo_vehicle,I0,P2,True,False,False,-10.342,10.931,0.6,0,0,0,0
+Dense B up,cargo_vehicle,I0,P3,True,False,False,-10.342,10.93,0.6,0,0,0,0
+Dense B up,cargo_vehicle,I0,P4,True,False,False,-10.342,10.931,0.6,0,0,0,0
+Dense B up,chair,I0,P1,True,False,True,7.974,9.425,0.6,0,0,0,0
+Dense B up,chair,I0,P2,True,False,True,7.974,9.425,0.6,0,0,0,0
+Dense B up,chair,I0,P3,True,False,True,7.974,9.426,0.6,0,0,0,0
+Dense B up,chair,I0,P4,True,False,True,7.973,9.42,0.6,0,0,0,0
+Dense B up,computer,I0,P1,True,True,True,7.013,6.168,0.05,1,1,1,1
+Dense B up,computer,I0,P2,True,True,True,7.013,6.167,0.05,1,1,1,1
+Dense B up,computer,I0,P3,True,False,False,9.163,8.924,0.95,0,0,0,0
+Dense B up,computer,I0,P4,True,False,True,7.015,6.173,0.05,0,1,0,1
+Dense B up,cylindrical_container,I0,P1,False,False,False,,,,0,0,0,0
+Dense B up,cylindrical_container,I0,P2,False,False,False,,,,0,0,0,0
+Dense B up,cylindrical_container,I0,P3,False,False,False,,,,0,0,0,0
+Dense B up,cylindrical_container,I0,P4,False,False,False,,,,0,0,0,0
+Dense B up,door,I0,P1,True,False,True,6.993,5.709,0.45,0,0,0,0
+Dense B up,door,I0,P2,True,False,True,6.993,5.709,0.45,0,0,0,0
+Dense B up,door,I0,P3,True,True,True,7.204,12.168,1.45,1,1,1,1
+Dense B up,door,I0,P4,True,False,True,6.758,9.03,1.25,0,0,0,0
+Dense B up,drinks_machine,I0,P1,True,True,False,7.538,8.96,1.3,1,1,1,1
+Dense B up,drinks_machine,I0,P2,True,True,False,7.538,8.96,1.3,1,1,1,1
+Dense B up,drinks_machine,I0,P3,True,True,False,7.538,8.96,1.3,1,1,1,1
+Dense B up,drinks_machine,I0,P4,True,True,False,7.538,8.96,1.3,1,1,1,1
+Dense B up,electrical_panel,I0,P1,False,False,False,,,,0,0,0,0
+Dense B up,electrical_panel,I0,P2,False,False,False,,,,0,0,0,0
+Dense B up,electrical_panel,I0,P3,False,False,False,,,,0,0,0,0
+Dense B up,electrical_panel,I0,P4,False,False,False,,,,0,0,0,0
+Dense B up,extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+Dense B up,extinguisher,I0,P2,False,False,False,,,,0,0,0,0
+Dense B up,extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+Dense B up,extinguisher,I0,P4,False,False,False,,,,0,0,0,0
+Dense B up,medical_bag,I0,P1,True,True,True,6.943,4.063,0.15,1,1,1,1
+Dense B up,medical_bag,I0,P2,True,True,True,6.943,4.063,0.15,1,1,1,1
+Dense B up,medical_bag,I0,P3,True,True,True,6.928,12.957,0.05,1,1,1,1
+Dense B up,medical_bag,I0,P4,True,True,True,6.928,12.957,0.05,1,1,1,1
+S24 A fov,boxes,I0,P1,False,False,False,,,,0,0,0,0
+S24 A fov,boxes,I0,P2,False,False,False,,,,0,0,0,0
+S24 A fov,boxes,I0,P3,False,False,False,,,,0,0,0,0
+S24 A fov,boxes,I0,P4,False,False,False,,,,0,0,0,0
+S24 A fov,cargo_vehicle,I0,P1,False,False,False,,,,0,0,0,0
+S24 A fov,cargo_vehicle,I0,P2,False,False,False,,,,0,0,0,0
+S24 A fov,cargo_vehicle,I0,P3,False,False,False,,,,0,0,0,0
+S24 A fov,cargo_vehicle,I0,P4,False,False,False,,,,0,0,0,0
+S24 A fov,chair,I0,P1,True,False,True,6.365,5.877,-0.0,0,0,0,0
+S24 A fov,chair,I0,P2,True,False,True,6.365,5.876,-0.0,0,0,0,0
+S24 A fov,chair,I0,P3,True,True,True,6.633,11.006,0.55,1,1,1,1
+S24 A fov,chair,I0,P4,True,True,True,6.62,10.984,0.55,1,1,1,1
+S24 A fov,computer,I0,P1,False,False,False,,,,0,0,0,0
+S24 A fov,computer,I0,P2,False,False,False,,,,0,0,0,0
+S24 A fov,computer,I0,P3,False,False,False,,,,0,0,0,0
+S24 A fov,computer,I0,P4,False,False,False,,,,0,0,0,0
+S24 A fov,cylindrical_container,I0,P1,False,False,False,,,,0,0,0,0
+S24 A fov,cylindrical_container,I0,P2,False,False,False,,,,0,0,0,0
+S24 A fov,cylindrical_container,I0,P3,False,False,False,,,,0,0,0,0
+S24 A fov,cylindrical_container,I0,P4,False,False,False,,,,0,0,0,0
+S24 A fov,door,I0,P1,True,False,True,5.408,5.235,-0.0,0,0,0,0
+S24 A fov,door,I0,P2,True,False,True,6.552,4.613,0.3,0,0,0,0
+S24 A fov,door,I0,P3,True,False,True,6.353,12.974,0.05,0,0,0,0
+S24 A fov,door,I0,P4,True,False,True,6.417,12.934,0.1,0,0,0,0
+S24 A fov,drinks_machine,I0,P1,False,False,False,,,,0,0,0,0
+S24 A fov,drinks_machine,I0,P2,False,False,False,,,,0,0,0,0
+S24 A fov,drinks_machine,I0,P3,False,False,False,,,,0,0,0,0
+S24 A fov,drinks_machine,I0,P4,False,False,False,,,,0,0,0,0
+S24 A fov,electrical_panel,I0,P1,False,False,False,,,,0,0,0,0
+S24 A fov,electrical_panel,I0,P2,False,False,False,,,,0,0,0,0
+S24 A fov,electrical_panel,I0,P3,False,False,False,,,,0,0,0,0
+S24 A fov,electrical_panel,I0,P4,False,False,False,,,,0,0,0,0
+S24 A fov,extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+S24 A fov,extinguisher,I0,P2,False,False,False,,,,0,0,0,0
+S24 A fov,extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+S24 A fov,extinguisher,I0,P4,False,False,False,,,,0,0,0,0
+S24 A fov,medical_bag,I0,P1,False,False,False,,,,0,0,0,0
+S24 A fov,medical_bag,I0,P2,True,False,True,8.194,13.333,-0.0,0,0,0,0
+S24 A fov,medical_bag,I0,P3,True,True,True,7.061,13.595,-0.0,1,1,1,1
+S24 A fov,medical_bag,I0,P4,True,True,True,7.019,13.385,0.1,1,1,1,1
+S24 B fov,boxes,I0,P1,True,True,True,-9.255,9.928,0.8,1,1,1,1
+S24 B fov,boxes,I0,P2,True,True,True,-9.373,9.887,0.825,1,1,1,1
+S24 B fov,boxes,I0,P3,True,False,False,-9.762,8.227,0.85,0,0,0,0
+S24 B fov,boxes,I0,P4,True,True,True,-9.186,11.819,0.4,1,1,1,1
+S24 B fov,cargo_vehicle,I0,P1,False,False,False,,,,0,0,0,0
+S24 B fov,cargo_vehicle,I0,P2,False,False,False,,,,0,0,0,0
+S24 B fov,cargo_vehicle,I0,P3,False,False,False,,,,0,0,0,0
+S24 B fov,cargo_vehicle,I0,P4,False,False,False,,,,0,0,0,0
+S24 B fov,chair,I0,P1,True,False,True,6.365,5.877,-0.0,0,0,0,0
+S24 B fov,chair,I0,P2,True,False,True,6.365,5.876,-0.0,0,0,0,0
+S24 B fov,chair,I0,P3,True,True,True,6.633,11.006,0.55,1,1,1,1
+S24 B fov,chair,I0,P4,True,True,True,6.62,10.984,0.55,1,1,1,1
+S24 B fov,computer,I0,P1,False,False,False,,,,0,0,0,0
+S24 B fov,computer,I0,P2,False,False,False,,,,0,0,0,0
+S24 B fov,computer,I0,P3,False,False,False,,,,0,0,0,0
+S24 B fov,computer,I0,P4,False,False,False,,,,0,0,0,0
+S24 B fov,cylindrical_container,I0,P1,False,False,False,,,,0,0,0,0
+S24 B fov,cylindrical_container,I0,P2,False,False,False,,,,0,0,0,0
+S24 B fov,cylindrical_container,I0,P3,False,False,False,,,,0,0,0,0
+S24 B fov,cylindrical_container,I0,P4,False,False,False,,,,0,0,0,0
+S24 B fov,door,I0,P1,True,False,True,5.488,7.214,-0.0,0,0,0,0
+S24 B fov,door,I0,P2,True,False,True,6.552,4.613,0.3,0,0,0,0
+S24 B fov,door,I0,P3,True,False,True,6.185,12.607,-0.0,0,0,0,0
+S24 B fov,door,I0,P4,True,False,True,5.638,7.503,-0.0,0,0,0,0
+S24 B fov,drinks_machine,I0,P1,False,False,False,,,,0,0,0,0
+S24 B fov,drinks_machine,I0,P2,False,False,False,,,,0,0,0,0
+S24 B fov,drinks_machine,I0,P3,False,False,False,,,,0,0,0,0
+S24 B fov,drinks_machine,I0,P4,False,False,False,,,,0,0,0,0
+S24 B fov,electrical_panel,I0,P1,False,False,False,,,,0,0,0,0
+S24 B fov,electrical_panel,I0,P2,False,False,False,,,,0,0,0,0
+S24 B fov,electrical_panel,I0,P3,False,False,False,,,,0,0,0,0
+S24 B fov,electrical_panel,I0,P4,False,False,False,,,,0,0,0,0
+S24 B fov,extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+S24 B fov,extinguisher,I0,P2,False,False,False,,,,0,0,0,0
+S24 B fov,extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+S24 B fov,extinguisher,I0,P4,False,False,False,,,,0,0,0,0
+S24 B fov,medical_bag,I0,P1,False,False,False,,,,0,0,0,0
+S24 B fov,medical_bag,I0,P2,True,False,True,8.194,13.333,-0.0,0,0,0,0
+S24 B fov,medical_bag,I0,P3,True,True,True,7.061,13.595,-0.0,1,1,1,1
+S24 B fov,medical_bag,I0,P4,True,True,True,7.019,13.385,0.1,1,1,1,1
+Dense A fov,boxes,I0,P1,False,False,False,,,,0,0,0,0
+Dense A fov,boxes,I0,P2,False,False,False,,,,0,0,0,0
+Dense A fov,boxes,I0,P3,False,False,False,,,,0,0,0,0
+Dense A fov,boxes,I0,P4,False,False,False,,,,0,0,0,0
+Dense A fov,cargo_vehicle,I0,P1,False,False,False,,,,0,0,0,0
+Dense A fov,cargo_vehicle,I0,P2,False,False,False,,,,0,0,0,0
+Dense A fov,cargo_vehicle,I0,P3,False,False,False,,,,0,0,0,0
+Dense A fov,cargo_vehicle,I0,P4,False,False,False,,,,0,0,0,0
+Dense A fov,chair,I0,P1,True,False,True,8.007,7.581,0.6,0,0,0,0
+Dense A fov,chair,I0,P2,True,True,True,7.05,7.556,0.5,1,1,1,1
+Dense A fov,chair,I0,P3,True,True,True,7.21,11.135,0.35,1,1,1,1
+Dense A fov,chair,I0,P4,True,False,True,7.537,11.286,0.35,0,0,0,0
+Dense A fov,computer,I0,P1,False,False,False,,,,0,0,0,0
+Dense A fov,computer,I0,P2,False,False,False,,,,0,0,0,0
+Dense A fov,computer,I0,P3,False,False,False,,,,0,0,0,0
+Dense A fov,computer,I0,P4,False,False,False,,,,0,0,0,0
+Dense A fov,cylindrical_container,I0,P1,False,False,False,,,,0,0,0,0
+Dense A fov,cylindrical_container,I0,P2,False,False,False,,,,0,0,0,0
+Dense A fov,cylindrical_container,I0,P3,False,False,False,,,,0,0,0,0
+Dense A fov,cylindrical_container,I0,P4,False,False,False,,,,0,0,0,0
+Dense A fov,door,I0,P1,True,True,True,7.063,5.489,0.15,1,1,1,1
+Dense A fov,door,I0,P2,True,True,True,7.194,5.702,0.15,1,1,1,1
+Dense A fov,door,I0,P3,True,False,True,6.971,12.695,0.05,0,0,0,0
+Dense A fov,door,I0,P4,True,True,True,7.089,12.268,0.875,1,1,1,1
+Dense A fov,drinks_machine,I0,P1,True,True,True,6.884,8.189,1.4,1,1,1,1
+Dense A fov,drinks_machine,I0,P2,True,True,False,6.828,8.194,1.35,1,1,1,1
+Dense A fov,drinks_machine,I0,P3,True,True,True,6.974,8.192,1.4,1,1,1,1
+Dense A fov,drinks_machine,I0,P4,True,True,True,7.286,8.41,1.35,1,1,1,1
+Dense A fov,electrical_panel,I0,P1,False,False,False,,,,0,0,0,0
+Dense A fov,electrical_panel,I0,P2,False,False,False,,,,0,0,0,0
+Dense A fov,electrical_panel,I0,P3,False,False,False,,,,0,0,0,0
+Dense A fov,electrical_panel,I0,P4,False,False,False,,,,0,0,0,0
+Dense A fov,extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+Dense A fov,extinguisher,I0,P2,False,False,False,,,,0,0,0,0
+Dense A fov,extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+Dense A fov,extinguisher,I0,P4,False,False,False,,,,0,0,0,0
+Dense A fov,medical_bag,I0,P1,True,True,True,6.818,4.288,-0.0,1,1,1,1
+Dense A fov,medical_bag,I0,P2,True,True,True,6.92,3.93,0.15,1,1,1,1
+Dense A fov,medical_bag,I0,P3,True,True,True,6.928,12.957,0.05,1,1,1,1
+Dense A fov,medical_bag,I0,P4,True,True,True,6.901,12.914,0.05,1,1,1,1
+Dense B fov,boxes,I0,P1,True,False,True,-9.025,7.852,2.7,0,0,0,0
+Dense B fov,boxes,I0,P2,True,True,True,-9.261,10.442,0.8,1,1,1,1
+Dense B fov,boxes,I0,P3,True,True,False,-9.142,10.404,0.7,1,1,1,1
+Dense B fov,boxes,I0,P4,True,True,True,-9.265,9.761,0.6,1,1,1,1
+Dense B fov,cargo_vehicle,I0,P1,False,False,False,,,,0,0,0,0
+Dense B fov,cargo_vehicle,I0,P2,False,False,False,,,,0,0,0,0
+Dense B fov,cargo_vehicle,I0,P3,False,False,False,,,,0,0,0,0
+Dense B fov,cargo_vehicle,I0,P4,False,False,False,,,,0,0,0,0
+Dense B fov,chair,I0,P1,True,False,True,8.007,7.581,0.6,0,0,0,0
+Dense B fov,chair,I0,P2,True,True,True,7.05,7.556,0.5,1,1,1,1
+Dense B fov,chair,I0,P3,True,True,True,7.21,11.135,0.35,1,1,1,1
+Dense B fov,chair,I0,P4,True,False,True,7.537,11.286,0.35,0,0,0,0
+Dense B fov,computer,I0,P1,True,True,True,7.44,5.814,-0.0,1,1,1,1
+Dense B fov,computer,I0,P2,True,True,True,6.991,6.181,0.05,1,1,1,1
+Dense B fov,computer,I0,P3,True,False,False,7.666,5.704,-0.0,0,0,0,0
+Dense B fov,computer,I0,P4,True,False,True,7.542,5.693,-0.0,0,0,0,0
+Dense B fov,cylindrical_container,I0,P1,False,False,False,,,,0,0,0,0
+Dense B fov,cylindrical_container,I0,P2,False,False,False,,,,0,0,0,0
+Dense B fov,cylindrical_container,I0,P3,False,False,False,,,,0,0,0,0
+Dense B fov,cylindrical_container,I0,P4,False,False,False,,,,0,0,0,0
+Dense B fov,door,I0,P1,True,False,True,6.953,5.645,0.45,0,0,0,0
+Dense B fov,door,I0,P2,True,False,True,6.976,5.396,0.45,0,0,0,0
+Dense B fov,door,I0,P3,True,True,True,7.182,12.181,0.95,1,1,1,1
+Dense B fov,door,I0,P4,True,False,True,7.266,8.569,1.4,0,0,0,0
+Dense B fov,drinks_machine,I0,P1,True,True,False,7.538,8.96,1.3,1,1,1,1
+Dense B fov,drinks_machine,I0,P2,False,False,False,,,,0,0,0,0
+Dense B fov,drinks_machine,I0,P3,False,False,False,,,,0,0,0,0
+Dense B fov,drinks_machine,I0,P4,False,False,False,,,,0,0,0,0
+Dense B fov,electrical_panel,I0,P1,False,False,False,,,,0,0,0,0
+Dense B fov,electrical_panel,I0,P2,False,False,False,,,,0,0,0,0
+Dense B fov,electrical_panel,I0,P3,False,False,False,,,,0,0,0,0
+Dense B fov,electrical_panel,I0,P4,False,False,False,,,,0,0,0,0
+Dense B fov,extinguisher,I0,P1,False,False,False,,,,0,0,0,0
+Dense B fov,extinguisher,I0,P2,False,False,False,,,,0,0,0,0
+Dense B fov,extinguisher,I0,P3,False,False,False,,,,0,0,0,0
+Dense B fov,extinguisher,I0,P4,False,False,False,,,,0,0,0,0
+Dense B fov,medical_bag,I0,P1,True,True,True,6.818,4.288,-0.0,1,1,1,1
+Dense B fov,medical_bag,I0,P2,True,True,True,6.92,3.93,0.15,1,1,1,1
+Dense B fov,medical_bag,I0,P3,True,True,True,6.928,12.957,0.05,1,1,1,1
+Dense B fov,medical_bag,I0,P4,True,True,True,6.901,12.914,0.05,1,1,1,1

@@ -1,0 +1,40 @@
+scenario: boxes_I50
+query: large stack of pink plastic crates on the bottom shelf
+frame: odom
+postprocess: upstream_post
+positive_voxels: 0
+component_count: 0
+instance_count: 0
+instance_merge_distance_m: null
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 79876
+indexing: init_categories([query]) + index_map(with_init_cat=True) = [query, other]
+upstream:
+  obstacle_map: generate_obstacle_map() defaults (0-1.5 m)
+  crop_cells:
+  - 0
+  - 448
+  - 0
+  - 623
+  area_thres_cells: 10
+  islands: []
+episodes: {}
+instances: {}
+timings_s:
+  map_load_s: 0.288
+  clip_init_s: 3.007
+  index_map_s: 0.593
+  get_pos_s: 0.114
+  total_s: 4.006
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize_upstream.py (fork get_pos / get_nearest_pos,
+    unchanged)
+  postprocess: upstream_post
+  protocol: A
+  query: large stack of pink plastic crates on the bottom shelf
+  query_same_as_protocol_a: true
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/upstream_post/sparse24/frames/boxes_I50_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-12-02T21:00:14'

@@ -1,0 +1,12 @@
+protocol,rep,warmup,started_at,wall_s,map_size_bytes,frames,vlmaps_build_vram_peak_mib,vlmaps_build_rss_peak_mib,gpu_total_used_peak_mib,gpu_total_used_idle_mib,monitor_csv,exit
+sparse24,0,1,2026-12-10T05:07:08,32.9,247067528,24,6344.0,5654.1,7051.0,699.0,monitor_build_sparse24_rep0.csv,0
+sparse24,1,0,2026-12-10T05:07:41,32.4,247404488,24,6344.0,5752.5,7050.0,698.0,monitor_build_sparse24_rep1.csv,0
+sparse24,2,0,2026-12-10T05:08:14,31.9,247211048,24,6344.0,5699.9,7050.0,698.0,monitor_build_sparse24_rep2.csv,0
+sparse24,3,0,2026-12-10T05:08:46,33.0,247373288,24,6344.0,5620.0,7050.0,698.0,monitor_build_sparse24_rep3.csv,0
+sparse24,4,0,2026-12-10T05:09:19,32.8,247953608,24,6344.0,5713.2,7053.0,698.0,monitor_build_sparse24_rep4.csv,0
+sparse24,5,0,2026-12-10T05:09:52,31.6,247038408,24,6344.0,5479.8,7048.0,701.0,monitor_build_sparse24_rep5.csv,0
+dense,1,0,2026-12-10T05:10:26,558.1,995491848,696,6344.0,7026.0,7053.0,696.0,monitor_build_dense_rep1.csv,0
+dense,2,0,2026-12-10T05:19:47,545.5,995743528,696,6344.0,6920.5,7045.0,693.0,monitor_build_dense_rep2.csv,0
+dense,3,0,2026-12-10T05:28:56,549.8,996303048,696,6344.0,7008.5,7322.0,692.0,monitor_build_dense_rep3.csv,0
+dense,4,0,2026-12-10T05:38:09,554.5,997026888,696,6344.0,7148.7,7045.0,693.0,monitor_build_dense_rep4.csv,0
+dense,5,0,2026-12-10T05:47:26,553.9,996328008,696,6344.0,6861.9,7070.0,693.0,monitor_build_dense_rep5.csv,0

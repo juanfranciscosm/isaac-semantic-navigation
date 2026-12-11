@@ -1,0 +1,9 @@
+scene,prim,instance,level,center_x,center_y,center_z,size_x,size_y,size_z,z_min,z_max
+extinguisher_O50,/World/Occluders/Occluder_Extinguisher_O20,SM_FireExtinguisher_24,0.5,-8.9079,-3.8145,1.2679,0.2958,0.1828,0.3868,1.0745,1.4613
+cylindrical_container_O50,/World/Occluders/Occluder_Cylindrical_A01_O20,SM_BarelPlastic_A_01,0.5,-9.1346,4.8567,1.4999,0.6,0.7081,0.5007,1.2496,1.7503
+cylindrical_container_O50,/World/Occluders/Occluder_Cylindrical_A03_O20,SM_BarelPlastic_A_03,0.5,-9.067,5.5779,1.5045,0.6,0.6,0.5007,1.2542,1.7548
+cylindrical_container_O80,/World/Occluders/Occluder_Cylindrical_A01_O20,SM_BarelPlastic_A_01,0.8,-9.1346,4.8567,1.6351,0.6,0.7081,0.7711,1.2496,2.0207
+cylindrical_container_O80,/World/Occluders/Occluder_Cylindrical_A03_O20,SM_BarelPlastic_A_03,0.8,-9.067,5.5779,1.6397,0.6,0.6,0.7711,1.2542,2.0252
+electrical_panel_O20,/World/Occluders/Occluder_ElectricalPanel_O20,SM_FuseBox_24,0.2,-4.0736,17.7929,1.1478,0.5386,0.4143,0.1697,1.063,1.2326
+electrical_panel_O50,/World/Occluders/Occluder_ElectricalPanel_O20,SM_FuseBox_24,0.5,-4.0736,17.7929,1.2376,0.5386,0.4143,0.3492,1.063,1.4122
+electrical_panel_O80,/World/Occluders/Occluder_ElectricalPanel_O50,SM_FuseBox_24,0.8,-4.0736,17.7929,1.3273,0.5386,0.4143,0.5288,1.063,1.5917
