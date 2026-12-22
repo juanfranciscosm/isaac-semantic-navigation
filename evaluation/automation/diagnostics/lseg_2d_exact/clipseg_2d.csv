@@ -1,0 +1,31 @@
+scene,frame,prompt,threshold,clipseg_recall_pct,clipseg_image_pct,clipseg_precision_pct,clipseg_prob_median_in_gt,device
+boxes_I0,550,large stack of pink plastic crates on the bottom shelf,0.5,0.0,0.0,,0.034,cuda
+boxes_I0,604,large stack of pink plastic crates on the bottom shelf,0.5,0.0,0.0,,0.075,cuda
+boxes_I0,465,large stack of pink plastic crates on the bottom shelf,0.5,98.4,29.0,96.1,0.835,cuda
+cargo_vehicle_I0,219,yellow forklift,0.5,85.8,51.8,99.6,0.923,cuda
+cargo_vehicle_I0,251,yellow forklift,0.5,34.5,14.6,91.4,0.096,cuda
+cargo_vehicle_I0,250,yellow forklift,0.5,50.5,27.7,99.5,0.552,cuda
+chair_I0,456,chair,0.7,79.3,12.8,89.9,0.925,cuda
+chair_I0,540,chair,0.7,74.5,13.2,92.5,0.869,cuda
+chair_I0,503,chair,0.7,15.4,2.3,61.0,0.116,cuda
+computer_I0,498,office computer monitor screen,0.7,92.4,5.9,99.5,0.937,cuda
+computer_I0,540,office computer monitor screen,0.7,90.7,9.9,97.4,0.942,cuda
+computer_I0,499,office computer monitor screen,0.7,84.6,6.4,100.0,0.93,cuda
+cylindrical_container_I0,387,cylindrical container,0.7,26.6,0.5,95.0,0.572,cuda
+cylindrical_container_I0,429,cylindrical container,0.7,0.0,0.0,,0.358,cuda
+cylindrical_container_I0,339,cylindrical container,0.7,28.9,0.3,100.0,0.646,cuda
+door_I0,373,wood door,0.7,0.0,0.0,,0.398,cuda
+door_I0,540,wood door,0.7,91.6,13.4,100.0,0.956,cuda
+door_I0,641,wood door,0.7,0.0,0.0,,0.185,cuda
+drinks_machine_I0,498,vending machine fridge,0.7,36.9,17.1,100.0,0.661,cuda
+drinks_machine_I0,456,vending machine fridge,0.7,0.0,0.0,,0.0,cuda
+drinks_machine_I0,457,vending machine fridge,0.7,0.0,0.0,,0.095,cuda
+electrical_panel_I0,655,electrical panel,0.7,0.0,0.0,,0.162,cuda
+electrical_panel_I0,662,electrical panel,0.7,0.0,0.0,,0.029,cuda
+electrical_panel_I0,648,electrical panel,0.7,0.0,0.0,,0.178,cuda
+extinguisher_I0,116,extinguisher,0.7,0.0,0.0,,0.397,cuda
+extinguisher_I0,177,extinguisher,0.7,0.0,0.0,,0.518,cuda
+extinguisher_I0,55,extinguisher,0.7,0.0,0.0,,0.213,cuda
+medical_bag_I0,374,medical bag,0.7,88.5,10.4,98.1,0.843,cuda
+medical_bag_I0,373,medical bag,0.7,25.0,2.3,100.0,0.663,cuda
+medical_bag_I0,641,medical bag,0.7,87.1,4.7,99.7,0.871,cuda

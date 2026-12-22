@@ -1,0 +1,5 @@
+object,condition,position_id,expected_instance,seg_stamp_s,image_px,px_SM_DrinksMachine_01,px_expected,px_any
+drinks_machine,O80,P1,SM_DrinksMachine_01,4.717,921600,0,0,0
+drinks_machine,O80,P2,SM_DrinksMachine_01,7.867,921600,0,0,0
+drinks_machine,O80,P3,SM_DrinksMachine_01,11.017,921600,0,0,0
+drinks_machine,O80,P4,SM_DrinksMachine_01,14.183,921600,0,0,0

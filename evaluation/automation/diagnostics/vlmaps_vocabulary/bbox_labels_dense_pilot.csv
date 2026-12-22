@@ -1,0 +1,3 @@
+scene,instance,query,bbox_voxels,vocab_query_wins,vocab_top_labels,query_rank_median,twoclass_positive_in_bbox,twoclass_positive_map,vocab_query_positive_map,map_top_labels
+boxes_I0,BottomShelfPinkCrates,box,1994,382,other 58%; wall 22%; box 19%; shelving 0%,2.0,382,2014,1995,wall 43%; other 34%; floor 20%; shelving 1%
+electrical_panel_I0,SM_FuseBox_24,electrical panel,751,0,wall 100%; other 0%,25.0,0,0,0,wall 41%; other 36%; floor 21%; shelving 1%

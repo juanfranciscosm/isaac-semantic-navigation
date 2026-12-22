@@ -1,0 +1,139 @@
+note: root-layer prims of warehouse_chair_I0.usd with a translate (leaf of each chain,
+  composed in the layer by usd_layer_prims.py); footprint = translate +-0.6 m (approximate,
+  no composition)
+prims:
+- path: /World/Forklift
+  translate_xy:
+  - 3.64
+  - -1.992
+  world_bounds_xy:
+  - 3.04
+  - -2.592
+  - 4.24
+  - -1.392
+- path: /World/SM_BarelPlastic_A_01
+  translate_xy:
+  - -9.135
+  - 4.857
+  world_bounds_xy:
+  - -9.735
+  - 4.257
+  - -8.535
+  - 5.457
+- path: /World/SM_BarelPlastic_A_03
+  translate_xy:
+  - -9.067
+  - 5.578
+  world_bounds_xy:
+  - -9.667
+  - 4.978
+  - -8.467
+  - 6.178
+- path: /World/SM_CardBoxC_01
+  translate_xy:
+  - -9.109
+  - 6.457
+  world_bounds_xy:
+  - -9.709
+  - 5.857
+  - -8.509
+  - 7.057
+- path: /World/SM_CardBoxD_02
+  translate_xy:
+  - -9.061
+  - 6.975
+  world_bounds_xy:
+  - -9.661
+  - 6.375
+  - -8.461
+  - 7.575
+- path: /World/Forklift_01
+  translate_xy:
+  - -7.844
+  - -2.841
+  world_bounds_xy:
+  - -8.444
+  - -3.441
+  - -7.244
+  - -2.241
+- path: /World/SM_Chair/SM_Chair
+  translate_xy:
+  - 7.408
+  - 10.682
+  world_bounds_xy:
+  - 6.808
+  - 10.082
+  - 8.008
+  - 11.282
+- path: /World/SM_Chair_01/SM_Chair
+  translate_xy:
+  - 6.784
+  - 7.17
+  world_bounds_xy:
+  - 6.184
+  - 6.57
+  - 7.384
+  - 7.77
+- path: /World/SM_Computer_02b/SM_Computer_02b
+  translate_xy:
+  - 6.767
+  - 10.046
+  world_bounds_xy:
+  - 6.167
+  - 9.446
+  - 7.367
+  - 10.646
+- path: /World/SM_Computer_02b_01/SM_Computer_02b
+  translate_xy:
+  - 6.061
+  - 5.928
+  world_bounds_xy:
+  - 5.461
+  - 5.328
+  - 6.661
+  - 6.528
+- path: /World/SM_DrinksMachine_01/SM_DrinksMachine/Section1
+  translate_xy:
+  - 7.573
+  - 8.569
+  world_bounds_xy:
+  - 6.973
+  - 7.969
+  - 8.173
+  - 9.169
+- path: /World/SM_MedicalBag_01a
+  translate_xy:
+  - 7.028
+  - 4.198
+  world_bounds_xy:
+  - 6.428
+  - 3.598
+  - 7.628
+  - 4.798
+- path: /World/SM_MedicalBag_01a_01
+  translate_xy:
+  - 7.028
+  - 12.966
+  world_bounds_xy:
+  - 6.428
+  - 12.366
+  - 7.628
+  - 13.566
+- path: /World/SM_DoorA_Door
+  translate_xy:
+  - 7.295
+  - 5.77
+  world_bounds_xy:
+  - 6.695
+  - 5.17
+  - 7.895
+  - 6.37
+- path: /World/SM_DoorA_Door_01
+  translate_xy:
+  - 7.295
+  - 12.592
+  world_bounds_xy:
+  - 6.695
+  - 11.992
+  - 7.895
+  - 13.192

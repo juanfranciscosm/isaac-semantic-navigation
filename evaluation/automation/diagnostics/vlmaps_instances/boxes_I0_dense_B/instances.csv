@@ -1,0 +1,4 @@
+instance,voxels,selected_by,world_center,world_min,world_max,in_gt_BottomShelfPinkCrates,root_prims_hit,best_frame,best_frame_visible_voxels,image
+0,2,,"[-0.28, 17.79, 3.0]","[-0.3, 17.78, 2.95]","[-0.25, 17.8, 3.05]",0,,7,2,instance_0_frame_000007.png
+1,381,"P1,P2,P4","[-5.62, 13.73, 0.55]","[-6.79, 13.23, 0.25]","[-5.24, 14.32, 1.1]",0,,664,219,instance_1_frame_000664.png
+2,1635,P3,"[-9.7, 10.11, 0.85]","[-10.36, 5.67, -0.0]","[-8.71, 16.48, 3.15]",382,/World/SM_CardBoxD_02 14; /World/SM_CardBoxC_01 4,308,859,instance_2_frame_000308.png

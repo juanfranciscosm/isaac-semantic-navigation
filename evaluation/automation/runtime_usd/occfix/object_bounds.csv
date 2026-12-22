@@ -1,0 +1,5 @@
+object,instance,gt_zmin,gt_zmax,used_zmin,used_zmax,height_m,note
+cylindrical_container,SM_BarelPlastic_A_01,1.2996,2.201,1.2996,2.201,0.9014,bounds GT
+cylindrical_container,SM_BarelPlastic_A_03,1.3042,2.2055,1.3042,2.2055,0.9014,bounds GT
+electrical_panel,SM_FuseBox_24,0.0,1.7114,1.113,1.7114,0.5985,caja del panel sin el conducto
+extinguisher,SM_FireExtinguisher_24,1.1245,1.7981,1.1245,1.7981,0.6736,bounds GT

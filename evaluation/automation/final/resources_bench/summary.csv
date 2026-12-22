@@ -1,0 +1,20 @@
+metric,value,unit,n,notes
+lseg_latency_ms_mean,262.83,ms,120,"24 frames x 5 pasadas, 5 de calentamiento"
+lseg_latency_ms_median,262.62,ms,120,
+lseg_latency_ms_p95,266.57,ms,120,
+lseg_torch_max_allocated_mib,3436.2,MiB,1,torch
+lseg_vram_peak_mib_nvidia_smi,6344.0,MiB,1,"proceso, nvidia-smi 1 Hz (incluye contexto CUDA)"
+clipseg_latency_ms_mean,26.73,ms,120,"24 frames x 5 pasadas, 5 de calentamiento"
+clipseg_latency_ms_median,26.57,ms,120,
+clipseg_latency_ms_p95,28.01,ms,120,
+clipseg_torch_max_allocated_mib,875.6,MiB,1,torch
+clipseg_vram_peak_mib_nvidia_smi,1220.0,MiB,1,"proceso, nvidia-smi 1 Hz (incluye contexto CUDA)"
+build_sparse24_wall_s_mean,32.3,s,5,24 frames; mín 31.6 máx 33.0
+build_sparse24_wall_s_sd,0.6,s,5,
+build_sparse24_vram_peak_mib,6344.0,MiB,5,"create_map.py, nvidia-smi 1 Hz"
+build_sparse24_map_size_bytes,247404488,B,1,
+build_dense_wall_s_mean,552.4,s,5,696 frames; mín 545.5 máx 558.1
+build_dense_wall_s_sd,4.8,s,5,
+build_dense_vram_peak_mib,6344.0,MiB,5,"create_map.py, nvidia-smi 1 Hz"
+build_dense_map_size_bytes,995491848,B,1,
+context,"escena boxes_I0; umbral CLIPSeg 0.5; NVIDIA GeForce RTX 3090, 580.196.07",,,2026-12-10 05:56:40

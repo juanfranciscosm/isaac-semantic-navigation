@@ -1,0 +1,56 @@
+scenario: cargo_vehicle_I50
+query: forklift
+frame: odom
+postprocess: fov
+positive_voxels: 21
+component_count: 1
+instance_count: 0
+instance_merge_distance_m: null
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 438130
+indexing: init_categories([query]) + index_map(with_init_cat=True) = [query, other]
+fov_rules:
+  depth_tolerance_m: 0.3
+  min_z_cam_m: 0.1
+  pixel: floor(u), floor(v)
+  voxel_point: centre pcd_min + grid * cs
+  area_thres_cells: 10
+  protocol: evaluation/automation/upstream_post/FOV_PROTOCOL.md
+per_episode:
+  P1:
+    voxels_in_image: 7
+    voxels_visible: 2
+    islands: 0
+    islands_kept: 0
+  P2:
+    voxels_in_image: 7
+    voxels_visible: 2
+    islands: 0
+    islands_kept: 0
+  P3:
+    voxels_in_image: 7
+    voxels_visible: 7
+    islands: 1
+    islands_kept: 0
+  P4:
+    voxels_in_image: 7
+    voxels_visible: 7
+    islands: 1
+    islands_kept: 0
+episodes: {}
+instances: {}
+timings_s:
+  index_map_s: 4.244
+  total_s: 7.932
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize_fov.py (fork get_pos / get_nearest_pos,
+    unchanged)
+  postprocess: fov
+  protocol: B
+  query: forklift
+  query_same_as_protocol_a: false
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/lightfix/fov/dense/frames/cargo_vehicle_I50_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-12-10T05:00:33'

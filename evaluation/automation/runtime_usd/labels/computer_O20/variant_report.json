@@ -1,0 +1,29 @@
+{
+ "src": "~/indoor/evaluation/benchmark_clipseg_results/computer/O20/scene/warehouse_computer_O20.usd",
+ "dst": "~/indoor/evaluation/automation/runtime_usd/labels/computer_O20/warehouse_computer_O20.usd",
+ "changes": [
+  {
+   "prim": "/World/SM_Computer_02b",
+   "label": "computer"
+  },
+  {
+   "prim": "/World/SM_Computer_02b_01",
+   "label": "computer"
+  }
+ ],
+ "dst_vs_src_differences": [
+  "/World/SM_Computer_02b",
+  "/World/SM_Computer_02b.semantics:labels:class",
+  "/World/SM_Computer_02b_01",
+  "/World/SM_Computer_02b_01.semantics:labels:class"
+ ],
+ "unexpected_differences": [],
+ "readback_ok": true,
+ "relative_assets_src": [
+  "./rover/graphs_diff_drive.usd"
+ ],
+ "relative_assets_dst": [
+  "./rover/graphs_diff_drive.usd"
+ ],
+ "ok": true
+}

@@ -1,0 +1,780 @@
+scenario: door_O80
+query: wood door
+frame: odom
+postprocess: upstream_post
+positive_voxels: 1991
+component_count: 32
+instance_count: 22
+instance_merge_distance_m: null
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 441840
+indexing: init_categories([query]) + index_map(with_init_cat=True) = [query, other]
+upstream:
+  obstacle_map: generate_obstacle_map() defaults (0-1.5 m)
+  crop_cells:
+  - 0
+  - 654
+  - 0
+  - 721
+  area_thres_cells: 10
+  islands:
+  - index: 0
+    kept: true
+    bbox_cells:
+    - 647
+    - 652
+    - 204
+    - 214
+    bbox_area_cells: 50
+    region_cells: 48
+    positive_voxels: 23
+    center:
+    - 19.169843766913527
+    - -18.91304797874254
+    - 2.6864758703545624
+  - index: 1
+    kept: true
+    bbox_cells:
+    - 641
+    - 649
+    - 217
+    - 225
+    bbox_area_cells: 64
+    region_cells: 50
+    positive_voxels: 21
+    center:
+    - 18.944843766913525
+    - -18.31304797874254
+    - 2.6864758703545624
+  - index: 2
+    kept: true
+    bbox_cells:
+    - 632
+    - 639
+    - 233
+    - 243
+    bbox_area_cells: 70
+    region_cells: 34
+    positive_voxels: 14
+    center:
+    - 18.469843766913527
+    - -17.463047978742537
+    - 2.0864758703545623
+  - index: 3
+    kept: false
+    bbox_cells:
+    - 622
+    - 624
+    - 257
+    - 259
+    bbox_area_cells: 4
+    region_cells: 5
+    positive_voxels: 30
+    center:
+    - 17.844843766913527
+    - -16.463047978742537
+    - 0.7364758703545622
+  - index: 4
+    kept: false
+    bbox_cells:
+    - 608
+    - 610
+    - 279
+    - 282
+    bbox_area_cells: 6
+    region_cells: 8
+    positive_voxels: 8
+    center:
+    - 17.144843766913528
+    - -15.338047978742539
+    - 1.5614758703545624
+  - index: 5
+    kept: true
+    bbox_cells:
+    - 603
+    - 619
+    - 255
+    - 269
+    bbox_area_cells: 224
+    region_cells: 110
+    positive_voxels: 412
+    center:
+    - 17.244843766913526
+    - -16.263047978742538
+    - 0.7864758703545622
+  - index: 6
+    kept: false
+    bbox_cells:
+    - 597
+    - 599
+    - 272
+    - 275
+    bbox_area_cells: 6
+    region_cells: 8
+    positive_voxels: 3
+    center:
+    - 16.594843766913527
+    - -15.688047978742539
+    - -0.06352412964543785
+  - index: 7
+    kept: true
+    bbox_cells:
+    - 580
+    - 593
+    - 304
+    - 323
+    bbox_area_cells: 247
+    region_cells: 127
+    positive_voxels: 27
+    center:
+    - 16.019843766913528
+    - -13.688047978742539
+    - 2.8864758703545625
+  - index: 8
+    kept: false
+    bbox_cells:
+    - 573
+    - 576
+    - 335
+    - 337
+    bbox_area_cells: 6
+    region_cells: 8
+    positive_voxels: 6
+    center:
+    - 15.419843766913527
+    - -12.563047978742539
+    - 2.2614758703545625
+  - index: 9
+    kept: true
+    bbox_cells:
+    - 562
+    - 572
+    - 341
+    - 354
+    bbox_area_cells: 130
+    region_cells: 59
+    positive_voxels: 42
+    center:
+    - 15.044843766913527
+    - -11.98804797874254
+    - 1.5864758703545623
+  - index: 10
+    kept: true
+    bbox_cells:
+    - 549
+    - 555
+    - 358
+    - 371
+    bbox_area_cells: 78
+    region_cells: 54
+    positive_voxels: 136
+    center:
+    - 14.294843766913527
+    - -11.138047978742538
+    - 1.3864758703545623
+  - index: 11
+    kept: false
+    bbox_cells:
+    - 533
+    - 536
+    - 372
+    - 374
+    bbox_area_cells: 6
+    region_cells: 8
+    positive_voxels: 3
+    center:
+    - 13.419843766913527
+    - -10.713047978742537
+    - -0.06352412964543785
+  - index: 12
+    kept: false
+    bbox_cells:
+    - 497
+    - 500
+    - 458
+    - 461
+    bbox_area_cells: 9
+    region_cells: 10
+    positive_voxels: 9
+    center:
+    - 11.619843766913526
+    - -6.388047978742538
+    - 2.3864758703545625
+  - index: 13
+    kept: true
+    bbox_cells:
+    - 482
+    - 492
+    - 459
+    - 484
+    bbox_area_cells: 250
+    region_cells: 100
+    positive_voxels: 87
+    center:
+    - 11.044843766913527
+    - -5.7880479787425365
+    - 2.4364758703545624
+  - index: 14
+    kept: false
+    bbox_cells:
+    - 469
+    - 472
+    - 503
+    - 505
+    bbox_area_cells: 6
+    region_cells: 8
+    positive_voxels: 2
+    center:
+    - 10.219843766913527
+    - -4.1630479787425365
+    - 0.6114758703545622
+  - index: 15
+    kept: false
+    bbox_cells:
+    - 442
+    - 445
+    - 455
+    - 458
+    bbox_area_cells: 9
+    region_cells: 12
+    positive_voxels: 3
+    center:
+    - 8.869843766913526
+    - -6.5380479787425365
+    - 0.2364758703545622
+  - index: 16
+    kept: true
+    bbox_cells:
+    - 436
+    - 441
+    - 463
+    - 467
+    bbox_area_cells: 20
+    region_cells: 20
+    positive_voxels: 3
+    center: &id001
+    - 8.619843766913526
+    - -6.113047978742539
+    - 0.2864758703545622
+  - index: 17
+    kept: true
+    bbox_cells:
+    - 405
+    - 410
+    - 601
+    - 605
+    bbox_area_cells: 20
+    region_cells: 20
+    positive_voxels: 15
+    center:
+    - 7.069843766913525
+    - 0.7869520212574628
+    - 2.6364758703545625
+  - index: 18
+    kept: true
+    bbox_cells:
+    - 398
+    - 406
+    - 609
+    - 618
+    bbox_area_cells: 72
+    region_cells: 49
+    positive_voxels: 14
+    center:
+    - 6.794843766913527
+    - 1.3119520212574614
+    - 2.8364758703545627
+  - index: 19
+    kept: true
+    bbox_cells:
+    - 374
+    - 390
+    - 635
+    - 659
+    bbox_area_cells: 384
+    region_cells: 88
+    positive_voxels: 123
+    center:
+    - 5.794843766913527
+    - 2.986952021257462
+    - 2.236475870354562
+  - index: 20
+    kept: true
+    bbox_cells:
+    - 360
+    - 374
+    - 661
+    - 672
+    bbox_area_cells: 154
+    region_cells: 55
+    positive_voxels: 77
+    center:
+    - 5.044843766913527
+    - 3.9619520212574635
+    - 1.2864758703545622
+  - index: 21
+    kept: true
+    bbox_cells:
+    - 350
+    - 364
+    - 594
+    - 607
+    bbox_area_cells: 182
+    region_cells: 71
+    positive_voxels: 48
+    center: &id002
+    - 4.544843766913527
+    - 0.6619520212574628
+    - 1.4864758703545622
+  - index: 22
+    kept: true
+    bbox_cells:
+    - 339
+    - 342
+    - 642
+    - 646
+    bbox_area_cells: 12
+    region_cells: 12
+    positive_voxels: 3
+    center:
+    - 3.7198437669135274
+    - 2.8369520212574635
+    - -0.06352412964543785
+  - index: 23
+    kept: true
+    bbox_cells:
+    - 324
+    - 333
+    - 3
+    - 10
+    bbox_area_cells: 63
+    region_cells: 32
+    positive_voxels: 45
+    center:
+    - 3.119843766913526
+    - -29.03804797874254
+    - 2.086475870354562
+  - index: 24
+    kept: false
+    bbox_cells:
+    - 294
+    - 296
+    - 36
+    - 39
+    bbox_area_cells: 6
+    region_cells: 8
+    positive_voxels: 2
+    center:
+    - 1.4448437669135252
+    - -27.48804797874254
+    - 0.9864758703545622
+  - index: 25
+    kept: false
+    bbox_cells:
+    - 286
+    - 289
+    - 48
+    - 51
+    bbox_area_cells: 9
+    region_cells: 10
+    positive_voxels: 28
+    center:
+    - 1.0698437669135252
+    - -26.888047978742538
+    - 1.9864758703545624
+  - index: 26
+    kept: true
+    bbox_cells:
+    - 274
+    - 293
+    - 53
+    - 76
+    bbox_area_cells: 437
+    region_cells: 260
+    positive_voxels: 472
+    center:
+    - 0.8698437669135259
+    - -26.138047978742538
+    - 0.6364758703545622
+  - index: 27
+    kept: true
+    bbox_cells:
+    - 268
+    - 274
+    - 74
+    - 81
+    bbox_area_cells: 42
+    region_cells: 25
+    positive_voxels: 11
+    center:
+    - 0.24484376691352594
+    - -25.48804797874254
+    - 2.536475870354562
+  - index: 28
+    kept: true
+    bbox_cells:
+    - 81
+    - 86
+    - 431
+    - 437
+    bbox_area_cells: 30
+    region_cells: 33
+    positive_voxels: 36
+    center:
+    - -9.130156233086474
+    - -7.6630479787425365
+    - 1.2114758703545623
+  - index: 29
+    kept: true
+    bbox_cells:
+    - 45
+    - 50
+    - 433
+    - 439
+    bbox_area_cells: 30
+    region_cells: 21
+    positive_voxels: 20
+    center:
+    - -10.930156233086475
+    - -7.563047978742539
+    - 2.1864758703545624
+  - index: 30
+    kept: true
+    bbox_cells:
+    - 35
+    - 42
+    - 446
+    - 456
+    bbox_area_cells: 70
+    region_cells: 42
+    positive_voxels: 44
+    center:
+    - -11.380156233086474
+    - -6.813047978742539
+    - 1.3864758703545623
+  - index: 31
+    kept: true
+    bbox_cells:
+    - 33
+    - 40
+    - 461
+    - 468
+    bbox_area_cells: 49
+    region_cells: 35
+    positive_voxels: 78
+    center:
+    - -11.480156233086475
+    - -6.138047978742538
+    - 0.9364758703545621
+episodes:
+  P1:
+    start:
+      x: 2.793818816737486
+      y: -7.611027644914393
+    selected_instance: 16
+    target:
+      x: 8.619843766913526
+      y: -6.113047978742539
+      z: 0.2864758703545622
+    distance_to_target_m: 6.015522404607771
+    goal:
+      x: 7.845044897147745
+      y: -6.312263217641749
+      yaw: 0.251667265219329
+      qz: 0.12550181829912732
+      qw: 0.9920933895574614
+    nearest_point:
+      x: 8.494843766913526
+      y: -6.113047978742539
+    goal_nearest:
+      x: 7.721107698548944
+      y: -6.316351929790518
+      yaw: 0.2569480019292863
+      qz: 0.12812086977591244
+      qw: 0.9917585607030895
+  P2:
+    start:
+      x: 6.250770829049381
+      y: -9.313885308286292
+    selected_instance: 16
+    target:
+      x: 8.619843766913526
+      y: -6.113047978742539
+      z: 0.2864758703545622
+    distance_to_target_m: 3.9821936410879153
+    goal:
+      x: 8.143910519786562
+      y: -6.75607795026734
+      yaw: 0.9336344919769244
+      qz: 0.45004635377441726
+      qw: 0.8930051956480164
+    nearest_point:
+      x: 8.594843766913527
+      y: -6.213047978742537
+    goal_nearest:
+      x: 8.112417725650406
+      y: -6.8512212426068215
+      yaw: 0.9234991155194887
+      qz: 0.445515122314102
+      qw: 0.8952744136796554
+  P3:
+    start:
+      x: -0.02623574989273081
+      y: 2.8671702967386636e-06
+    selected_instance: 21
+    target:
+      x: 4.544843766913527
+      y: 0.6619520212574628
+      z: 1.4864758703545622
+    distance_to_target_m: 4.618760075124323
+    goal:
+      x: 3.7531023571052735
+      y: 0.5472980200414592
+      yaw: 0.14381271388293757
+      qz: 0.07184440736648628
+      qw: 0.9974158516537415
+    nearest_point:
+      x: 4.194843766913525
+      y: 0.7869520212574628
+    goal_nearest:
+      x: 3.40839446117462
+      y: 0.6403317992456449
+      yaw: 0.18431713457775714
+      qz: 0.09202816912872137
+      qw: 0.9957564039898591
+  P4:
+    start:
+      x: -0.30075093584628565
+      y: -5.3537978456769615
+    selected_instance: 21
+    target:
+      x: 4.544843766913527
+      y: 0.6619520212574628
+      z: 1.4864758703545622
+    distance_to_target_m: 7.724573417667509
+    goal:
+      x: 4.043006894816274
+      y: 0.03892733972097229
+      yaw: 0.8927199686504579
+      qz: 0.43168501820102223
+      qw: 0.9020244148917385
+    nearest_point:
+      x: 4.244843766913526
+      y: 0.7369520212574621
+    goal_nearest:
+      x: 3.7663587270095826
+      y: 0.09581859786719638
+      yaw: 0.9296602478451139
+      qz: 0.4482709560745994
+      qw: 0.8938977290160014
+instances:
+  16:
+    center: *id001
+    voxels: 3
+    cells_xy: 20
+    points_xy:
+    - - 8.495
+      - -6.113
+    - - 8.545
+      - -6.163
+    - - 8.545
+      - -6.113
+    - - 8.545
+      - -6.063
+    - - 8.595
+      - -6.213
+    - - 8.595
+      - -6.163
+    - - 8.595
+      - -6.113
+    - - 8.595
+      - -6.063
+    - - 8.595
+      - -6.013
+    - - 8.645
+      - -6.213
+    - - 8.645
+      - -6.163
+    - - 8.645
+      - -6.113
+    - - 8.645
+      - -6.063
+    - - 8.645
+      - -6.013
+    - - 8.695
+      - -6.213
+    - - 8.695
+      - -6.163
+    - - 8.695
+      - -6.113
+    - - 8.695
+      - -6.063
+    - - 8.745
+      - -6.163
+    - - 8.745
+      - -6.113
+  21:
+    center: *id002
+    voxels: 48
+    cells_xy: 71
+    points_xy:
+    - - 4.195
+      - 0.787
+    - - 4.195
+      - 0.837
+    - - 4.195
+      - 0.887
+    - - 4.245
+      - 0.737
+    - - 4.245
+      - 0.787
+    - - 4.245
+      - 0.837
+    - - 4.245
+      - 0.887
+    - - 4.245
+      - 0.937
+    - - 4.295
+      - 0.737
+    - - 4.295
+      - 0.787
+    - - 4.295
+      - 0.837
+    - - 4.295
+      - 0.887
+    - - 4.295
+      - 0.937
+    - - 4.295
+      - 0.987
+    - - 4.345
+      - 0.787
+    - - 4.345
+      - 0.837
+    - - 4.345
+      - 0.887
+    - - 4.345
+      - 0.937
+    - - 4.345
+      - 0.987
+    - - 4.395
+      - 0.837
+    - - 4.395
+      - 0.887
+    - - 4.395
+      - 0.937
+    - - 4.395
+      - 0.987
+    - - 4.445
+      - 0.837
+    - - 4.445
+      - 0.887
+    - - 4.445
+      - 0.937
+    - - 4.495
+      - 0.787
+    - - 4.495
+      - 0.837
+    - - 4.495
+      - 0.887
+    - - 4.495
+      - 0.937
+    - - 4.495
+      - 0.987
+    - - 4.545
+      - 0.737
+    - - 4.545
+      - 0.787
+    - - 4.545
+      - 0.837
+    - - 4.545
+      - 0.887
+    - - 4.545
+      - 0.937
+    - - 4.595
+      - 0.637
+    - - 4.595
+      - 0.687
+    - - 4.595
+      - 0.737
+    - - 4.595
+      - 0.787
+    - - 4.595
+      - 0.837
+    - - 4.595
+      - 0.887
+    - - 4.645
+      - 0.587
+    - - 4.645
+      - 0.637
+    - - 4.645
+      - 0.687
+    - - 4.645
+      - 0.737
+    - - 4.645
+      - 0.787
+    - - 4.645
+      - 0.837
+    - - 4.695
+      - 0.487
+    - - 4.695
+      - 0.537
+    - - 4.695
+      - 0.587
+    - - 4.695
+      - 0.637
+    - - 4.695
+      - 0.687
+    - - 4.695
+      - 0.737
+    - - 4.745
+      - 0.437
+    - - 4.745
+      - 0.487
+    - - 4.745
+      - 0.537
+    - - 4.745
+      - 0.587
+    - - 4.745
+      - 0.637
+    - - 4.745
+      - 0.687
+    - - 4.795
+      - 0.387
+    - - 4.795
+      - 0.437
+    - - 4.795
+      - 0.487
+    - - 4.795
+      - 0.537
+    - - 4.795
+      - 0.587
+    - - 4.845
+      - 0.337
+    - - 4.845
+      - 0.387
+    - - 4.845
+      - 0.437
+    - - 4.845
+      - 0.487
+    - - 4.895
+      - 0.387
+    - - 4.895
+      - 0.437
+timings_s:
+  map_load_s: 0.682
+  clip_init_s: 2.965
+  index_map_s: 0.643
+  get_pos_s: 0.411
+  total_s: 4.777
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize_upstream.py (fork get_pos / get_nearest_pos,
+    unchanged)
+  postprocess: upstream_post
+  protocol: A
+  query: wood door
+  query_same_as_protocol_a: true
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/upstream_post/dense/frames/door_O80_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-12-03T03:52:55'

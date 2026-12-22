@@ -1,0 +1,117 @@
+scenario: drinks_machine_I0
+query: vending machine
+frame: odom
+postprocess: fov
+positive_voxels: 60
+component_count: 1
+instance_count: 1
+instance_merge_distance_m: null
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 441779
+indexing: init_categories([query]) + index_map(with_init_cat=True) = [query, other]
+fov_rules:
+  depth_tolerance_m: 0.3
+  min_z_cam_m: 0.1
+  pixel: floor(u), floor(v)
+  voxel_point: centre pcd_min + grid * cs
+  area_thres_cells: 10
+  protocol: evaluation/automation/upstream_post/FOV_PROTOCOL.md
+per_episode:
+  P1:
+    voxels_in_image: 29
+    voxels_visible: 28
+    islands: 1
+    islands_kept: 1
+  P2:
+    voxels_in_image: 29
+    voxels_visible: 2
+    islands: 0
+    islands_kept: 0
+  P3:
+    voxels_in_image: 29
+    voxels_visible: 21
+    islands: 1
+    islands_kept: 0
+  P4:
+    voxels_in_image: 29
+    voxels_visible: 9
+    islands: 0
+    islands_kept: 0
+episodes:
+  P1:
+    start:
+      x: 2.793818816737486
+      y: -7.611027644914393
+    selected_instance: 1000
+    target:
+      x: 6.644887560747824
+      y: -1.963073945542515
+      z: 1.2364738913498292
+    distance_to_target_m: 6.835942616884803
+    goal:
+      x: 6.194202824512832
+      y: -2.6240454037196406
+      yaw: 0.972354321272373
+      qz: 0.46724944071997565
+      qw: 0.8841255341561344
+    nearest_point:
+      x: 6.644887560747824
+      y: -2.0630739455425164
+    goal_nearest:
+      x: 6.18870493265038
+      y: -2.7202629669222933
+      yaw: 0.9640126055751764
+      qz: 0.463557825345552
+      qw: 0.886066669365744
+instances:
+  1000:
+    center:
+    - 6.644887560747824
+    - -1.963073945542515
+    - 1.2364738913498292
+    voxels: 25
+    cells_xy: 14
+    points_xy:
+    - - 6.545
+      - -1.963
+    - - 6.545
+      - -1.913
+    - - 6.595
+      - -2.013
+    - - 6.595
+      - -1.963
+    - - 6.595
+      - -1.913
+    - - 6.595
+      - -1.863
+    - - 6.645
+      - -2.063
+    - - 6.645
+      - -2.013
+    - - 6.645
+      - -1.963
+    - - 6.645
+      - -1.913
+    - - 6.695
+      - -2.063
+    - - 6.695
+      - -2.013
+    - - 6.695
+      - -1.963
+    - - 6.745
+      - -2.013
+timings_s:
+  index_map_s: 4.612
+  total_s: 8.627
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize_fov.py (fork get_pos / get_nearest_pos,
+    unchanged)
+  postprocess: fov
+  protocol: B
+  query: vending machine
+  query_same_as_protocol_a: false
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/fov/dense/frames/drinks_machine_I0_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-12-02T13:15:10'

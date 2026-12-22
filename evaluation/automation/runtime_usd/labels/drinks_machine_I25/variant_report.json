@@ -1,0 +1,23 @@
+{
+ "src": "~/indoor/evaluation/benchmark_clipseg_results/drinks_machine/I25/scene/warehouse_drinks_machine_I25.usd",
+ "dst": "~/indoor/evaluation/automation/runtime_usd/labels/drinks_machine_I25/warehouse_drinks_machine_I25.usd",
+ "changes": [
+  {
+   "prim": "/World/SM_DrinksMachine_01",
+   "label": "drinks_machine"
+  }
+ ],
+ "dst_vs_src_differences": [
+  "/World/SM_DrinksMachine_01",
+  "/World/SM_DrinksMachine_01.semantics:labels:class"
+ ],
+ "unexpected_differences": [],
+ "readback_ok": true,
+ "relative_assets_src": [
+  "./rover/graphs_diff_drive.usd"
+ ],
+ "relative_assets_dst": [
+  "./rover/graphs_diff_drive.usd"
+ ],
+ "ok": true
+}

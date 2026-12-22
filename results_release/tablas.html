@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablas 6–8 y costos</title>
+<style>
+:root{--bg:#fff;--fg:#1d2433;--muted:#5b6475;--line:#d9dde5;--head:#f3f5f9;
+--paper:#fbf6e9;--paper-line:#e8d9ae;--zebra:#fafbfd}
+@media (prefers-color-scheme:dark){:root{--bg:#14171d;--fg:#e6e9ef;--muted:#a1a8b6;
+--line:#323844;--head:#1d212a;--paper:#2a2619;--paper-line:#5a4f2c;--zebra:#181b22}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:1600px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:1.45rem;margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 28px;max-width:1100px}
+section{margin:0 0 40px}
+h2{font-size:1.02rem;font-weight:600;margin:0 0 10px}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:.84rem}
+th,td{padding:6px 9px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{white-space:normal;min-width:5.5em}
+th{background:var(--head);font-weight:600;text-align:right;vertical-align:bottom}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--bg)}
+th:first-child{background:var(--head)}
+td{text-align:right}
+tbody tr:nth-child(even) td{background:var(--zebra)}
+tbody tr:nth-child(even) td:first-child{background:var(--zebra)}
+tbody tr:last-child td{border-bottom:0}
+.paper{background:var(--paper)!important;border-left:1px solid var(--paper-line);
+border-right:1px solid var(--paper-line)}
+.notes{color:var(--muted);font-size:.84rem;margin:8px 2px 0;max-width:1100px}
+.notes p{margin:2px 0}
+dl.legend{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;
+font-size:.9rem;margin:0;padding:14px 16px;border:1px solid var(--line);border-radius:8px;max-width:1100px}
+dl.legend dt{font-weight:600}
+dl.legend dd{margin:0;color:var(--muted)}
+@page{size:landscape;margin:12mm}
+@media print{body{font-size:10px}main{max-width:none;padding:0}
+.wrap{border:0;overflow:visible}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<h1>Tablas 6–8 del paper, con nuestras columnas (240 episodios, versión final), y costos</h1>
+<p class="lead">La primera columna de resultados (fondo claro) reproduce los valores publicados en el paper. Las demás son nuestras corridas, sobre los mismos episodios y criterios.</p>
+<section><h2>Columnas</h2><dl class="legend">
+<dt>Paper (corrida original, 240 ep.)</dt><dd>valores publicados por el autor (CLIPSeg, 240 episodios).</dd>
+<dt>CLIPSeg</dt><dd>CLIPSeg repetido en nuestra máquina (Isaac Sim 5.1, mismos Nav2, prompts y runner), umbral 0.50 en todos los objetos, corrida definitiva (noche 1) con las escenas corregidas.</dd>
+<dt>VLMaps-S24</dt><dd>mapa VLMaps construido con 24 imágenes RGB-D (poses fijas).</dd>
+<dt>VLMaps-Dense</dt><dd>mapa VLMaps construido con 696 imágenes (grilla de 2 m × 6 orientaciones).</dd>
+<dt>VLMaps-Dense-FOV</dt><dd>mismo mapa Dense, pero en cada episodio solo cuentan los puntos del mapa visibles en la primera imagen de la cámara (la vista con la que empieza CLIPSeg).</dd>
+<dt>A / B</dt><dd>consulta de VLMaps: A = prompt exacto de CLIPSeg; B = nombre corto del objeto (igual a A en chair, cylindrical_container, electrical_panel, extinguisher y medical_bag).</dd>
+</dl><div class="notes"><p>240 episodios por método (10 objetos × 6 condiciones × 4 posiciones), incluida extinguisher_O20 tal como la entregó el autor. Oclusor corregido (aprobado por el autor) en extinguisher_O50, cylindrical_container O50/O80 y electrical_panel O20/O50/O80 (src/.../README_occfix.md); luz corregida (lightfix) en electrical_panel_I25 y cargo_vehicle_I50 (src/.../README_lightfix.md).</p><p>Todas las columnas VLMaps eligen el objetivo con el procedimiento del VLMaps publicado (instancia más cercana, sin fusionar instancias).</p></div></section>
+<section id="t6"><h2>TABLE 6. Resultados por etapa del experimento.</h2><div class="wrap"><table><thead><tr>
+<th>Stage</th>
+<th class="paper">Paper (corrida original, 240 ep.)</th>
+<th>CLIPSeg</th>
+<th>VLMaps-S24-A</th>
+<th>VLMaps-S24-B</th>
+<th>VLMaps-Dense-A</th>
+<th>VLMaps-Dense-B</th>
+<th>VLMaps-Dense-FOV-A</th>
+<th>VLMaps-Dense-FOV-B</th>
+</tr></thead><tbody>
+<tr><td>Episodes</td><td class="paper">240</td><td>240</td><td>240</td><td>240</td><td>240</td><td>240</td><td>240</td><td>240</td></tr>
+<tr><td>Successful detections</td><td class="paper">200 / 240 (83.3%)</td><td>221 / 240 (92.1%)</td><td>80 / 240 (33.3%)</td><td>112 / 240 (46.7%)</td><td>88 / 240 (36.7%)</td><td>160 / 240 (66.7%)</td><td>83 / 240 (34.6%)</td><td>118 / 240 (49.2%)</td></tr>
+<tr><td>Semantically correct targets</td><td class="paper">159 / 240 (66.3%)</td><td>170 / 240 (70.8%)</td><td>17 / 240 (7.1%)</td><td>41 / 240 (17.1%)</td><td>64 / 240 (26.7%)</td><td>57 / 240 (23.8%)</td><td>66 / 240 (27.5%)</td><td>73 / 240 (30.4%)</td></tr>
+<tr><td>Strict E2E success</td><td class="paper">128 / 240 (53.3%)</td><td>149 / 240 (62.1%)</td><td>16 / 240 (6.7%)</td><td>38 / 240 (15.8%)</td><td>55 / 240 (22.9%)</td><td>46 / 240 (19.2%)</td><td>57 / 240 (23.8%)</td><td>65 / 240 (27.1%)</td></tr>
+</tbody></table></div><div class="notes"><p>240 episodios por método (10 objetos × 6 condiciones × 4 posiciones), incluida extinguisher_O20 tal como la entregó el autor. Oclusor corregido (aprobado por el autor) en extinguisher_O50, cylindrical_container O50/O80 y electrical_panel O20/O50/O80 (src/.../README_occfix.md); luz corregida (lightfix) en electrical_panel_I25 y cargo_vehicle_I50 (src/.../README_lightfix.md).</p><p>Todas las columnas VLMaps eligen el objetivo con el procedimiento del VLMaps publicado (instancia más cercana, sin fusionar instancias). Escenas repetidas (lightfix, extinguisher_O20, occfix): ver sources.csv.</p></div></section>
+<section id="t7a"><h2>TABLE 7a. Resultados por condición de evaluación: Detection.</h2><div class="wrap"><table><thead><tr>
+<th>Condition</th>
+<th class="paper">Paper (corrida original, 240 ep.)</th>
+<th>CLIPSeg</th>
+<th>VLMaps-S24-A</th>
+<th>VLMaps-S24-B</th>
+<th>VLMaps-Dense-A</th>
+<th>VLMaps-Dense-B</th>
+<th>VLMaps-Dense-FOV-A</th>
+<th>VLMaps-Dense-FOV-B</th>
+</tr></thead><tbody>
+<tr><td>I0</td><td class="paper">95.0%</td><td>97.5%</td><td>30.0%</td><td>40.0%</td><td>40.0%</td><td>70.0%</td><td>40.0%</td><td>52.5%</td></tr>
+<tr><td>I25</td><td class="paper">95.0%</td><td>97.5%</td><td>40.0%</td><td>50.0%</td><td>40.0%</td><td>70.0%</td><td>40.0%</td><td>60.0%</td></tr>
+<tr><td>I50</td><td class="paper">92.5%</td><td>97.5%</td><td>40.0%</td><td>60.0%</td><td>40.0%</td><td>70.0%</td><td>40.0%</td><td>57.5%</td></tr>
+<tr><td>O20</td><td class="paper">90.0%</td><td>95.0%</td><td>40.0%</td><td>50.0%</td><td>40.0%</td><td>70.0%</td><td>40.0%</td><td>60.0%</td></tr>
+<tr><td>O50</td><td class="paper">72.5%</td><td>90.0%</td><td>30.0%</td><td>50.0%</td><td>40.0%</td><td>60.0%</td><td>37.5%</td><td>40.0%</td></tr>
+<tr><td>O80</td><td class="paper">55.0%</td><td>75.0%</td><td>20.0%</td><td>30.0%</td><td>20.0%</td><td>60.0%</td><td>10.0%</td><td>25.0%</td></tr>
+</tbody></table></div><div class="notes"><p>240 episodios por método (10 objetos × 6 condiciones × 4 posiciones), incluida extinguisher_O20 tal como la entregó el autor. Oclusor corregido (aprobado por el autor) en extinguisher_O50, cylindrical_container O50/O80 y electrical_panel O20/O50/O80 (src/.../README_occfix.md); luz corregida (lightfix) en electrical_panel_I25 y cargo_vehicle_I50 (src/.../README_lightfix.md).</p><p>Todas las columnas VLMaps eligen el objetivo con el procedimiento del VLMaps publicado (instancia más cercana, sin fusionar instancias). Escenas repetidas (lightfix, extinguisher_O20, occfix): ver sources.csv.</p></div></section>
+<section id="t7b"><h2>TABLE 7b. Resultados por condición de evaluación: Semantic correct.</h2><div class="wrap"><table><thead><tr>
+<th>Condition</th>
+<th class="paper">Paper (corrida original, 240 ep.)</th>
+<th>CLIPSeg</th>
+<th>VLMaps-S24-A</th>
+<th>VLMaps-S24-B</th>
+<th>VLMaps-Dense-A</th>
+<th>VLMaps-Dense-B</th>
+<th>VLMaps-Dense-FOV-A</th>
+<th>VLMaps-Dense-FOV-B</th>
+</tr></thead><tbody>
+<tr><td>I0</td><td class="paper">85.0%</td><td>80.0%</td><td>7.5%</td><td>15.0%</td><td>30.0%</td><td>30.0%</td><td>32.5%</td><td>32.5%</td></tr>
+<tr><td>I25</td><td class="paper">87.5%</td><td>80.0%</td><td>5.0%</td><td>15.0%</td><td>25.0%</td><td>25.0%</td><td>30.0%</td><td>37.5%</td></tr>
+<tr><td>I50</td><td class="paper">77.5%</td><td>80.0%</td><td>7.5%</td><td>22.5%</td><td>25.0%</td><td>25.0%</td><td>32.5%</td><td>30.0%</td></tr>
+<tr><td>O20</td><td class="paper">77.5%</td><td>85.0%</td><td>10.0%</td><td>15.0%</td><td>40.0%</td><td>32.5%</td><td>37.5%</td><td>42.5%</td></tr>
+<tr><td>O50</td><td class="paper">45.0%</td><td>60.0%</td><td>7.5%</td><td>20.0%</td><td>35.0%</td><td>22.5%</td><td>27.5%</td><td>27.5%</td></tr>
+<tr><td>O80</td><td class="paper">25.0%</td><td>40.0%</td><td>5.0%</td><td>15.0%</td><td>5.0%</td><td>7.5%</td><td>5.0%</td><td>12.5%</td></tr>
+</tbody></table></div><div class="notes"><p>240 episodios por método (10 objetos × 6 condiciones × 4 posiciones), incluida extinguisher_O20 tal como la entregó el autor. Oclusor corregido (aprobado por el autor) en extinguisher_O50, cylindrical_container O50/O80 y electrical_panel O20/O50/O80 (src/.../README_occfix.md); luz corregida (lightfix) en electrical_panel_I25 y cargo_vehicle_I50 (src/.../README_lightfix.md).</p><p>Todas las columnas VLMaps eligen el objetivo con el procedimiento del VLMaps publicado (instancia más cercana, sin fusionar instancias). Escenas repetidas (lightfix, extinguisher_O20, occfix): ver sources.csv.</p></div></section>
+<section id="t7c"><h2>TABLE 7c. Resultados por condición de evaluación: E2E.</h2><div class="wrap"><table><thead><tr>
+<th>Condition</th>
+<th class="paper">Paper (corrida original, 240 ep.)</th>
+<th>CLIPSeg</th>
+<th>VLMaps-S24-A</th>
+<th>VLMaps-S24-B</th>
+<th>VLMaps-Dense-A</th>
+<th>VLMaps-Dense-B</th>
+<th>VLMaps-Dense-FOV-A</th>
+<th>VLMaps-Dense-FOV-B</th>
+</tr></thead><tbody>
+<tr><td>I0</td><td class="paper">70.0%</td><td>70.0%</td><td>7.5%</td><td>15.0%</td><td>27.5%</td><td>20.0%</td><td>30.0%</td><td>27.5%</td></tr>
+<tr><td>I25</td><td class="paper">72.5%</td><td>72.5%</td><td>5.0%</td><td>15.0%</td><td>22.5%</td><td>22.5%</td><td>25.0%</td><td>32.5%</td></tr>
+<tr><td>I50</td><td class="paper">62.5%</td><td>75.0%</td><td>7.5%</td><td>22.5%</td><td>20.0%</td><td>17.5%</td><td>27.5%</td><td>27.5%</td></tr>
+<tr><td>O20</td><td class="paper">60.0%</td><td>75.0%</td><td>10.0%</td><td>12.5%</td><td>35.0%</td><td>27.5%</td><td>30.0%</td><td>40.0%</td></tr>
+<tr><td>O50</td><td class="paper">37.5%</td><td>45.0%</td><td>5.0%</td><td>17.5%</td><td>27.5%</td><td>20.0%</td><td>25.0%</td><td>25.0%</td></tr>
+<tr><td>O80</td><td class="paper">17.5%</td><td>35.0%</td><td>5.0%</td><td>12.5%</td><td>5.0%</td><td>7.5%</td><td>5.0%</td><td>10.0%</td></tr>
+</tbody></table></div><div class="notes"><p>240 episodios por método (10 objetos × 6 condiciones × 4 posiciones), incluida extinguisher_O20 tal como la entregó el autor. Oclusor corregido (aprobado por el autor) en extinguisher_O50, cylindrical_container O50/O80 y electrical_panel O20/O50/O80 (src/.../README_occfix.md); luz corregida (lightfix) en electrical_panel_I25 y cargo_vehicle_I50 (src/.../README_lightfix.md).</p><p>Todas las columnas VLMaps eligen el objetivo con el procedimiento del VLMaps publicado (instancia más cercana, sin fusionar instancias). Escenas repetidas (lightfix, extinguisher_O20, occfix): ver sources.csv.</p></div></section>
+<section id="t7d"><h2>TABLE 7d. Resultados por condición de evaluación: 3D error.</h2><div class="wrap"><table><thead><tr>
+<th>Condition</th>
+<th class="paper">Paper (corrida original, 240 ep.)</th>
+<th>CLIPSeg</th>
+<th>VLMaps-S24-A</th>
+<th>VLMaps-S24-B</th>
+<th>VLMaps-Dense-A</th>
+<th>VLMaps-Dense-B</th>
+<th>VLMaps-Dense-FOV-A</th>
+<th>VLMaps-Dense-FOV-B</th>
+</tr></thead><tbody>
+<tr><td>I0</td><td class="paper">0.450 m</td><td>0.449 m</td><td>0.503 m</td><td>0.541 m</td><td>0.425 m</td><td>0.423 m</td><td>0.499 m</td><td>0.374 m</td></tr>
+<tr><td>I25</td><td class="paper">0.438 m</td><td>0.482 m</td><td>0.661 m</td><td>0.610 m</td><td>0.344 m</td><td>0.380 m</td><td>0.448 m</td><td>0.445 m</td></tr>
+<tr><td>I50</td><td class="paper">0.479 m</td><td>0.507 m</td><td>0.904 m</td><td>0.584 m</td><td>0.348 m</td><td>0.403 m</td><td>0.481 m</td><td>0.402 m</td></tr>
+<tr><td>O20</td><td class="paper">0.444 m</td><td>0.486 m</td><td>0.635 m</td><td>0.448 m</td><td>0.368 m</td><td>0.345 m</td><td>0.381 m</td><td>0.367 m</td></tr>
+<tr><td>O50</td><td class="paper">0.573 m</td><td>0.429 m</td><td>0.367 m</td><td>1.201 m</td><td>0.513 m</td><td>0.396 m</td><td>0.570 m</td><td>0.918 m</td></tr>
+<tr><td>O80</td><td class="paper">0.713 m</td><td>0.688 m</td><td>0.408 m</td><td>1.721 m</td><td>0.557 m</td><td>1.248 m</td><td>0.438 m</td><td>1.584 m</td></tr>
+</tbody></table></div><div class="notes"><p>3D error: media de localization_error_3d_center_m sobre las detecciones semánticamente correctas; &quot;–&quot; si no hay ninguna.</p><p>240 episodios por método (10 objetos × 6 condiciones × 4 posiciones), incluida extinguisher_O20 tal como la entregó el autor. Oclusor corregido (aprobado por el autor) en extinguisher_O50, cylindrical_container O50/O80 y electrical_panel O20/O50/O80 (src/.../README_occfix.md); luz corregida (lightfix) en electrical_panel_I25 y cargo_vehicle_I50 (src/.../README_lightfix.md).</p><p>Todas las columnas VLMaps eligen el objetivo con el procedimiento del VLMaps publicado (instancia más cercana, sin fusionar instancias). Escenas repetidas (lightfix, extinguisher_O20, occfix): ver sources.csv.</p></div></section>
+<section id="t8"><h2>TABLE 8. Distribución de tipos de fallo.</h2><div class="wrap"><table><thead><tr>
+<th>Failure type</th>
+<th class="paper">Paper (corrida original, 240 ep.)<br><small>Episodes (%)</small></th>
+<th>CLIPSeg<br><small>Episodes (%)</small></th>
+<th>VLMaps-S24-A<br><small>Episodes (%)</small></th>
+<th>VLMaps-S24-B<br><small>Episodes (%)</small></th>
+<th>VLMaps-Dense-A<br><small>Episodes (%)</small></th>
+<th>VLMaps-Dense-B<br><small>Episodes (%)</small></th>
+<th>VLMaps-Dense-FOV-A<br><small>Episodes (%)</small></th>
+<th>VLMaps-Dense-FOV-B<br><small>Episodes (%)</small></th>
+</tr></thead><tbody>
+<tr><td>Wrong target instance</td><td class="paper">41 (36.6%)</td><td>51 (56.0%)</td><td>63 (28.1%)</td><td>71 (35.1%)</td><td>24 (13.0%)</td><td>103 (53.1%)</td><td>17 (9.3%)</td><td>45 (25.7%)</td></tr>
+<tr><td>No detection</td><td class="paper">40 (35.7%)</td><td>19 (20.9%)</td><td>160 (71.4%)</td><td>128 (63.4%)</td><td>152 (82.2%)</td><td>80 (41.2%)</td><td>157 (85.8%)</td><td>122 (69.7%)</td></tr>
+<tr><td>Outside goal region</td><td class="paper">28 (25.0%)</td><td>18 (19.8%)</td><td>1 (0.4%)</td><td>3 (1.5%)</td><td>8 (4.3%)</td><td>8 (4.1%)</td><td>9 (4.9%)</td><td>8 (4.6%)</td></tr>
+<tr><td>Timeout</td><td class="paper">3 (2.7%)</td><td>3 (3.3%)</td><td>0 (0.0%)</td><td>0 (0.0%)</td><td>1 (0.5%)</td><td>3 (1.5%)</td><td>0 (0.0%)</td><td>0 (0.0%)</td></tr>
+</tbody></table></div><div class="notes"><p>Fallos totales (episodios sin éxito E2E), base del porcentaje: Paper (corrida original, 240 ep.) 112, CLIPSeg 91, VLMaps-S24-A 224, VLMaps-S24-B 202, VLMaps-Dense-A 185, VLMaps-Dense-B 194, VLMaps-Dense-FOV-A 183, VLMaps-Dense-FOV-B 175.</p><p>240 episodios por método (10 objetos × 6 condiciones × 4 posiciones), incluida extinguisher_O20 tal como la entregó el autor. Oclusor corregido (aprobado por el autor) en extinguisher_O50, cylindrical_container O50/O80 y electrical_panel O20/O50/O80 (src/.../README_occfix.md); luz corregida (lightfix) en electrical_panel_I25 y cargo_vehicle_I50 (src/.../README_lightfix.md).</p><p>Todas las columnas VLMaps eligen el objetivo con el procedimiento del VLMaps publicado (instancia más cercana, sin fusionar instancias). Escenas repetidas (lightfix, extinguisher_O20, occfix): ver sources.csv.</p></div></section>
+<section id="costos"><h2>Costo computacional (RTX 3090)</h2><div class="wrap"><table><thead><tr>
+<th>Bloque</th>
+<th style="text-align:left">Medida</th>
+<th>Unidad</th>
+<th>CLIPSeg</th>
+<th>VLMaps-S24-A/B</th>
+<th>VLMaps-Dense-A/B</th>
+</tr></thead><tbody>
+<tr><td>Mapeo offline (por escena)</td><td style="text-align:left">Captura (paso completo)</td><td>min</td><td>–</td><td>2.7 (3.0)</td><td>39.3 (39.5)</td></tr>
+<tr><td></td><td style="text-align:left">Build del mapa</td><td>min</td><td>–</td><td>0.6 (2.1)</td><td>9.4 (9.7)</td></tr>
+<tr><td></td><td style="text-align:left">Dataset en disco</td><td>GB</td><td>–</td><td>0.11 (0.11)</td><td>3.19 (3.20)</td></tr>
+<tr><td></td><td style="text-align:left">Mapa en disco</td><td>GB</td><td>–</td><td>0.25 (0.26)</td><td>1.03 (1.06)</td></tr>
+<tr><td></td><td style="text-align:left">VRAM pico del build (proceso)</td><td>GiB</td><td>–</td><td>6.2 (6.2)</td><td>6.2 (6.2)</td></tr>
+<tr><td></td><td style="text-align:left">RAM pico del build</td><td>GiB</td><td>–</td><td>5.5 (5.8)</td><td>7.1 (7.7)</td></tr>
+<tr><td>Consulta / percepción</td><td style="text-align:left">Consulta VLMaps (carga + CLIP + índice + clustering)</td><td>s</td><td>–</td><td>4.0 (4.1)</td><td>4.7 (4.9)</td></tr>
+<tr><td></td><td style="text-align:left">VRAM pico de la consulta</td><td>GiB</td><td>–</td><td>0.83 (1.14)</td><td>1.13 (1.14)</td></tr>
+<tr><td></td><td style="text-align:left">RAM pico de la consulta</td><td>GiB</td><td>–</td><td>2.62 (3.09)</td><td>3.47 (4.33)</td></tr>
+<tr><td></td><td style="text-align:left">Latencia CLIPSeg /rgb→máscara, mediana</td><td>ms</td><td>45 (56)</td><td>–</td><td>–</td></tr>
+<tr><td></td><td style="text-align:left">Latencia CLIPSeg, p95</td><td>ms</td><td>62 (74)</td><td>–</td><td>–</td></tr>
+<tr><td></td><td style="text-align:left">Tasa de máscaras CLIPSeg</td><td>Hz</td><td>1.67 (1.81)</td><td>–</td><td>–</td></tr>
+<tr><td></td><td style="text-align:left">VRAM pico de clipseg_node</td><td>GiB</td><td>1.19 (1.19)</td><td>–</td><td>–</td></tr>
+<tr><td></td><td style="text-align:left">RAM pico de clipseg_node</td><td>GiB</td><td>1.49 (1.51)</td><td>–</td><td>–</td></tr>
+<tr><td></td><td style="text-align:left">RAM pico del provider VLMaps</td><td>GiB</td><td>–</td><td>0.08 (0.09)</td><td>0.10 (0.11)</td></tr>
+<tr><td>Evaluación (4 episodios)</td><td style="text-align:left">Tiempo de pared del paso eval</td><td>min</td><td>8.1 (16.2)</td><td>5.5 (7.2)</td><td>5.5 (8.0)</td></tr>
+<tr><td>Total</td><td style="text-align:left">Tiempo de máquina, todas las escenas (incluye eval A y B)</td><td>h</td><td>7.9 (59 esc.)</td><td>11.3 (59 esc.)</td><td>57.1 (59 esc.)</td></tr>
+<tr><td></td><td style="text-align:left">Disco (datasets + mapas)</td><td>GB</td><td>0.0</td><td>21.3</td><td>249.2</td></tr>
+</tbody></table></div><div class="notes"><p>Media por escena sobre las escenas medidas (máximo entre paréntesis); picos de memoria medidos a 1 Hz por proceso. A y B comparten mapa, así que comparten captura y build; la consulta y su VRAM/RAM son del protocolo A (B es igual).</p><p>VLMaps-Dense-FOV usa el mapa de VLMaps-Dense (mismos costos de captura, build y disco). Su consulta tarda 9.0 s por escena (máx. 21.5), frente a 4.7 s de VLMaps-Dense, y necesita además una sesión de Isaac por escena para guardar la profundidad de la primera imagen de cada episodio (unos 1.3 min por escena: 1 h 04 min para 49 escenas).</p></div></section>
+</main>
+</body>
+</html>

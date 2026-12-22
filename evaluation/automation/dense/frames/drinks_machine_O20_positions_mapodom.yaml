@@ -1,0 +1,52 @@
+object: drinks_machine
+frame: odom (mapping session)
+source_file: ~/indoor/evaluation/config/drinks_machine_positions.yaml
+world_from_odom_mapping:
+  x: 2.9258964061736537
+  y: 14.130269050598146
+  z: 0.06349968165156175
+  yaw: -0.5550915794259803
+note: P1-P4 of <object>_positions.yaml (Isaac World) expressed in the mapping odom
+  frame of the VLMap, so that localize_vlmaps_target.py selects the nearest instance
+  and orients the goal in the same frame as the map.
+positions:
+  P1:
+    x: 2.793818816737486
+    y: -7.611027644914393
+    z: 6.705525625039233e-08
+    qx: 0.0
+    qy: 0.0
+    qz: 0.31508691729685034
+    qw: 0.9490628190738313
+    world_x: 1.28905701637268
+    world_y: 6.189619064331056
+  P2:
+    x: 6.250770829049381
+    y: -9.313885308286292
+    z: -0.006679749921272751
+    qx: 0.0
+    qy: 0.0
+    qz: 0.6060337157769684
+    qw: 0.7954389576463807
+    world_x: 3.329513246261564
+    world_y: 2.920555006983861
+  P3:
+    x: -0.02623574989273081
+    y: 2.8671702967386636e-06
+    z: -8.940693675685285e-08
+    qx: 0.0
+    qy: 0.0
+    qz: -4.862107955139003e-07
+    qw: 0.9999999999998818
+    world_x: 2.903601408004758
+    world_y: 14.144098281860353
+  P4:
+    x: -0.30075093584628565
+    y: -5.3537978456769615
+    z: 3.874302212519831e-07
+    qx: 0.0
+    qy: 0.0
+    qz: 0.27445448795464467
+    qw: 0.961600090495812
+    world_x: -0.151262030005455
+    world_y: 9.738834381103514

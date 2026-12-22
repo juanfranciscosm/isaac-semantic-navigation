@@ -1,0 +1,2 @@
+masks,latency_median_ms,latency_mean_ms,latency_p95_ms,latency_max_ms,mask_rate_hz
+866,55.1,56.5,70.4,471.6,1.56

@@ -1,0 +1,19 @@
+block,measure,unit,CLIPSeg,VLMaps-S24-A/B,VLMaps-Dense-A/B
+Mapeo offline (por escena),Captura (paso completo),min,–,2.7 (3.0),39.3 (39.5)
+Mapeo offline (por escena),Build del mapa,min,–,0.6 (2.1),9.4 (9.7)
+Mapeo offline (por escena),Dataset en disco,GB,–,0.11 (0.11),3.19 (3.20)
+Mapeo offline (por escena),Mapa en disco,GB,–,0.25 (0.26),1.03 (1.06)
+Mapeo offline (por escena),VRAM pico del build (proceso),GiB,–,6.2 (6.2),6.2 (6.2)
+Mapeo offline (por escena),RAM pico del build,GiB,–,5.5 (5.8),7.1 (7.7)
+Consulta / percepción,Consulta VLMaps (carga + CLIP + índice + clustering),s,–,4.0 (4.1),4.7 (4.9)
+Consulta / percepción,VRAM pico de la consulta,GiB,–,0.83 (1.14),1.13 (1.14)
+Consulta / percepción,RAM pico de la consulta,GiB,–,2.62 (3.09),3.47 (4.33)
+Consulta / percepción,"Latencia CLIPSeg /rgb→máscara, mediana",ms,45 (56),–,–
+Consulta / percepción,"Latencia CLIPSeg, p95",ms,62 (74),–,–
+Consulta / percepción,Tasa de máscaras CLIPSeg,Hz,1.67 (1.81),–,–
+Consulta / percepción,VRAM pico de clipseg_node,GiB,1.19 (1.19),–,–
+Consulta / percepción,RAM pico de clipseg_node,GiB,1.49 (1.51),–,–
+Consulta / percepción,RAM pico del provider VLMaps,GiB,–,0.08 (0.09),0.10 (0.11)
+Evaluación (4 episodios),Tiempo de pared del paso eval,min,8.1 (16.2),5.5 (7.2),5.5 (8.0)
+Total,"Tiempo de máquina, todas las escenas (incluye eval A y B)",h,7.9 (59 esc.),11.3 (59 esc.),57.1 (59 esc.)
+Total,Disco (datasets + mapas),GB,0.0,21.3,249.2

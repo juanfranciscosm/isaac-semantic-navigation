@@ -1,0 +1,9 @@
+t_wall,gpu_total_used_mib,isaac_rss_mib,isaac_vram_mib,clipseg_node_rss_mib,clipseg_node_vram_mib,semantic_localizer_rss_mib,semantic_localizer_vram_mib,vlmaps_provider_rss_mib,vlmaps_provider_vram_mib,vlmaps_recorder_rss_mib,vlmaps_recorder_vram_mib,mapping_pose_runner_rss_mib,mapping_pose_runner_vram_mib,vlmaps_build_rss_mib,vlmaps_build_vram_mib,vlmaps_query_rss_mib,vlmaps_query_vram_mib
+0.09,977.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+1.2,985.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2.28,992.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+3.35,992.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+4.43,989.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+5.51,988.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+6.57,1890.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+7.66,974.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

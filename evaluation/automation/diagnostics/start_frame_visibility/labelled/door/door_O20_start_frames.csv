@@ -1,0 +1,5 @@
+object,condition,position_id,expected_instance,seg_stamp_s,image_px,px_SM_DoorA_Door,px_SM_DoorA_Door_01,px_expected,px_any
+door,O20,P1,SM_DoorA_Door,4.633,921600,60924,0,60924,60924
+door,O20,P2,SM_DoorA_Door,7.683,921600,72397,8831,72397,81228
+door,O20,P3,SM_DoorA_Door_01,10.733,921600,0,71293,71293,71293
+door,O20,P4,SM_DoorA_Door_01,13.783,921600,14182,38432,38432,52614

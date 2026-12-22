@@ -1,0 +1,5 @@
+object,condition,position_id,expected_instance,seg_stamp_s,image_px,px_BottomShelfPinkCrates,px_expected,px_any
+boxes,O80,P1,BottomShelfPinkCrates,5.383,921600,8249,8249,8249
+boxes,O80,P2,BottomShelfPinkCrates,8.517,921600,9872,9872,9872
+boxes,O80,P3,BottomShelfPinkCrates,11.633,921600,16100,16100,16100
+boxes,O80,P4,BottomShelfPinkCrates,14.75,921600,25522,25522,25522

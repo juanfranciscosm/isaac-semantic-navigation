@@ -1,0 +1,149 @@
+scenario: computer_O50
+query: computer monitor
+frame: odom
+postprocess: fov
+positive_voxels: 40
+component_count: 1
+instance_count: 1
+instance_merge_distance_m: null
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 441083
+indexing: init_categories([query]) + index_map(with_init_cat=True) = [query, other]
+fov_rules:
+  depth_tolerance_m: 0.3
+  min_z_cam_m: 0.1
+  pixel: floor(u), floor(v)
+  voxel_point: centre pcd_min + grid * cs
+  area_thres_cells: 10
+  protocol: evaluation/automation/upstream_post/FOV_PROTOCOL.md
+per_episode:
+  P1:
+    voxels_in_image: 13
+    voxels_visible: 7
+    islands: 0
+    islands_kept: 0
+  P2:
+    voxels_in_image: 28
+    voxels_visible: 8
+    islands: 1
+    islands_kept: 0
+  P3:
+    voxels_in_image: 32
+    voxels_visible: 12
+    islands: 0
+    islands_kept: 0
+  P4:
+    voxels_in_image: 40
+    voxels_visible: 29
+    islands: 1
+    islands_kept: 1
+episodes:
+  P4:
+    start:
+      x: -0.30075093584628565
+      y: -5.3537978456769615
+    selected_instance: 4000
+    target:
+      x: 4.094874500567281
+      y: -2.463106293001122
+      z: -0.06352486005926361
+    distance_to_target_m: 5.26095244513362
+    goal:
+      x: 3.4264593446037224
+      y: -2.902675604120781
+      yaw: 0.5817197578702661
+      qz: 0.286776093011213
+      qw: 0.9579976369893739
+    nearest_point:
+      x: 4.04487450056728
+      y: -2.613106293001124
+    goal_nearest:
+      x: 3.3682083587025096
+      y: -3.039864927891909
+      yaw: 0.5626721524567698
+      qz: 0.27763944484622227
+      qw: 0.9606853484182433
+instances:
+  4000:
+    center:
+    - 4.094874500567281
+    - -2.463106293001122
+    - -0.06352486005926361
+    voxels: 11
+    cells_xy: 30
+    points_xy:
+    - - 3.995
+      - -2.413
+    - - 3.995
+      - -2.363
+    - - 4.045
+      - -2.613
+    - - 4.045
+      - -2.563
+    - - 4.045
+      - -2.513
+    - - 4.045
+      - -2.463
+    - - 4.045
+      - -2.413
+    - - 4.045
+      - -2.363
+    - - 4.045
+      - -2.313
+    - - 4.095
+      - -2.663
+    - - 4.095
+      - -2.613
+    - - 4.095
+      - -2.563
+    - - 4.095
+      - -2.513
+    - - 4.095
+      - -2.463
+    - - 4.095
+      - -2.413
+    - - 4.095
+      - -2.363
+    - - 4.095
+      - -2.313
+    - - 4.095
+      - -2.263
+    - - 4.145
+      - -2.613
+    - - 4.145
+      - -2.563
+    - - 4.145
+      - -2.513
+    - - 4.145
+      - -2.463
+    - - 4.145
+      - -2.413
+    - - 4.145
+      - -2.363
+    - - 4.145
+      - -2.313
+    - - 4.145
+      - -2.263
+    - - 4.195
+      - -2.463
+    - - 4.195
+      - -2.413
+    - - 4.195
+      - -2.363
+    - - 4.195
+      - -2.313
+timings_s:
+  index_map_s: 4.382
+  total_s: 8.223
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize_fov.py (fork get_pos / get_nearest_pos,
+    unchanged)
+  postprocess: fov
+  protocol: B
+  query: computer monitor
+  query_same_as_protocol_a: false
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/fov/dense/frames/computer_O50_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-12-03T17:40:02'

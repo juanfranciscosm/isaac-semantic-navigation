@@ -1,0 +1,51 @@
+# Machine-readable copy of benchmark_prompts.txt (the .txt remains the
+# reference document). Used by the benchmark launch files and the
+# orchestrator:
+#   - CLIPSeg: prompt, threshold and max_rate_hz of clipseg_node.
+#   - VLMaps : the same prompt text is the VLMaps query, so both methods
+#              receive identical language input.
+# Values transcribed verbatim; fixed across I0, I25, I50, O20, O50, O80.
+
+input_topic: /rgb
+
+objects:
+  cargo_vehicle:
+    prompt: "yellow forklift"
+    threshold: 0.50
+    max_rate_hz: 2.0
+  boxes:
+    prompt: "large stack of pink plastic crates on the bottom shelf"
+    threshold: 0.50
+    max_rate_hz: 2.0
+  cylindrical_container:
+    prompt: "cylindrical container"
+    threshold: 0.70
+    max_rate_hz: 2.0
+  electrical_panel:
+    prompt: "electrical panel"
+    threshold: 0.70
+    max_rate_hz: 2.0
+  extinguisher:
+    prompt: "extinguisher"
+    threshold: 0.70
+    max_rate_hz: 2.0
+  door:
+    prompt: "wood door"
+    threshold: 0.70
+    max_rate_hz: 2.0
+  medical_bag:
+    prompt: "medical bag"
+    threshold: 0.70
+    max_rate_hz: 2.0
+  drinks_machine:
+    prompt: "vending machine fridge"
+    threshold: 0.70
+    max_rate_hz: 2.0
+  computer:
+    prompt: "office computer monitor screen"
+    threshold: 0.70
+    max_rate_hz: 2.0
+  chair:
+    prompt: "chair"
+    threshold: 0.70
+    max_rate_hz: 2.0

@@ -1,0 +1,10 @@
+Piloto de la corrida definitiva (2026-12-09 15:28-15:57 KST, commit 1b14751,
+driver 580.196.07, umbral 0.50): boxes_I0 y cargo_vehicle_I0, 4 episodios cada uno.
+NO cuenta como resultado final: la noche 1 repite estas 2 escenas con el mismo
+commit que las otras 58 y con overlays válidos.
+Movido aquí desde evaluation/automation/final/ (state.csv, metrics.csv, logs,
+resources, runtime, overlays, pilot_comparison.md); los CSV del runner están en
+evaluation/clipseg_pilot_results/ (antes evaluation/clipseg_final_results/ y
+evaluation/automated_runs/). Las rutas dentro de *_meta.json, state.csv y
+pilot_comparison.md son las originales, de antes del traslado.
+Overlays: solo P1_detect y *_final_rgb son válidos (ver NOTA_PILOTO.txt).

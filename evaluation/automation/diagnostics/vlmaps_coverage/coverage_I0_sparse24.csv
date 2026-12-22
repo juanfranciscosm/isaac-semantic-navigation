@@ -1,0 +1,17 @@
+scene,instance,positions,frames_seen,frames_seen_any,pixels,sampled_expected,min_range_m,median_range_m,alpha_median,map_voxels,map_weight_median,map_feat_norm_median
+boxes_I0,BottomShelfPinkCrates,"P1,P2,P3,P4",7,10,156296,1563.0,3.77,5.62,3.65e-12,697,3.23e-11,7.11e+00
+cargo_vehicle_I0,Forklift,"P1,P2",1,4,37295,372.9,8.97,9.81,1.44e-35,306,1.02e-34,2.92e-33
+cargo_vehicle_I0,Forklift_01,"P3,P4",6,10,455681,4556.8,2.22,7.21,1.58e-19,2545,5.75e-20,1.65e-11
+chair_I0,SM_Chair,"P3,P4",3,4,24988,249.9,4.3,4.88,2.38e-09,135,3.41e-09,2.60e-07
+chair_I0,SM_Chair_01,"P1,P2",5,6,840857,8408.6,0.2,0.22,9.62e-01,225,3.69e-11,1.20e-07
+computer_I0,SM_Computer_02b,"P3,P4",4,5,32579,325.8,5.06,6.64,1.17e-16,170,9.96e-12,2.86e-05
+computer_I0,SM_Computer_02b_01,"P1,P2",5,6,62678,626.8,1.29,4.83,3.68e-09,247,9.58e-09,7.12e+00
+cylindrical_container_I0,SM_BarelPlastic_A_01,P4,5,8,37266,372.7,7.35,9.27,7.77e-32,198,1.87e-31,1.48e-29
+cylindrical_container_I0,SM_BarelPlastic_A_03,"P1,P2,P3",5,8,45583,455.8,6.68,9.04,2.55e-30,254,1.97e-28,2.71e-16
+door_I0,SM_DoorA_Door,"P1,P2",3,4,187278,1872.8,4.12,4.76,6.26e-09,762,4.98e-08,7.13e+00
+door_I0,SM_DoorA_Door_01,"P3,P4",3,4,147525,1475.2,4.37,4.75,6.70e-09,669,1.70e-08,7.27e-07
+drinks_machine_I0,SM_DrinksMachine_01,"P1,P2,P3,P4",4,5,326597,3266.0,5.51,6.52,4.19e-16,1906,1.65e-15,6.90e-13
+electrical_panel_I0,SM_FuseBox_24,"P1,P2,P3,P4",4,6,72830,728.3,6.62,8.5,7.13e-27,402,2.13e-25,6.34e-16
+extinguisher_I0,SM_FireExtinguisher_24,"P1,P2,P3,P4",4,7,15589,155.9,4.89,6.78,2.41e-17,78,5.22e-10,7.52e+00
+medical_bag_I0,SM_MedicalBag_01a,"P1,P2",2,3,55447,554.5,3.16,3.53,3.15e-05,250,4.72e-05,6.74e+00
+medical_bag_I0,SM_MedicalBag_01a_01,"P3,P4",3,4,44404,444.0,3.54,3.91,3.02e-06,215,4.43e-06,7.64e-05

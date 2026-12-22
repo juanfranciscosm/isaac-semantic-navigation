@@ -56,3 +56,6 @@ credentials*
 /evaluation/episodes/*/snapshots/isaac_dataset/single_shots/rgb/
 /evaluation/episodes/*/snapshots/isaac_dataset/single_shots/seg_color/
 /evaluation/episodes/*/snapshots/isaac_dataset/single_shots/seg_raw/
+
+# Overlays por episodio de la corrida definitiva (imágenes, no se versionan)
+/evaluation/automation/*/overlays/

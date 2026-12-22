@@ -1,0 +1,19 @@
+scenario: electrical_panel_O80
+query: electrical panel
+frame: odom
+positive_voxels: 0
+component_count: 0
+instance_count: 0
+instance_merge_distance_m: 2.0
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 79289
+indexing: init_categories(~/indoor/evaluation/config/vlmaps_vocabulary.yaml,
+  46 + other)
+episodes: {}
+instances: {}
+timings_s:
+  map_load_s: 0.222
+  clip_init_s: 3.007
+  index_map_s: 1.454
+  total_s: 4.683

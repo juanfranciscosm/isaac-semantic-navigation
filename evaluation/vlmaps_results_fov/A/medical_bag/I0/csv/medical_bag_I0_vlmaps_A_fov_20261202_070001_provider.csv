@@ -1,0 +1,5 @@
+wall_time,sim_time_s,scenario,query,position_id,status,goal_mode,instance,world_odom_eval_x,world_odom_eval_y,world_odom_eval_yaw_deg,world_odom_map_x,world_odom_map_y,world_odom_map_yaw_deg,robot_odom_x,robot_odom_y,robot_odom_yaw_deg,target_odom_x,target_odom_y,target_odom_z,approach_odom_x,approach_odom_y,robot_to_approach_m,goal_odom_x,goal_odom_y,goal_odom_yaw_deg
+2026-12-02T07:00:08,9.35,medical_bag_I0,medical bag,P1,NO_TARGET,nearest_point,,,,,2.9259,14.1303,-31.8044,,,,,,,,,,,,
+2026-12-02T07:01:19,53.2,medical_bag_I0,medical bag,P2,PUBLISHED,nearest_point,2000,2.9281,14.1324,-31.8038,2.9259,14.1303,-31.8044,6.2499,-9.3169,74.6059,4.8965,2.0961,-0.0568,4.9213,1.996,11.3907,5.0146,1.2014,96.6984
+2026-12-02T07:04:47,179.75,medical_bag_I0,medical bag,P3,PUBLISHED,nearest_point,3001,2.9286,14.1286,-31.8044,2.9259,14.1303,-31.8044,-0.0294,0.0,-0.0,3.7941,1.7241,-0.0635,2.4689,0.999,2.6906,1.7261,0.702,21.7956
+2026-12-02T07:05:24,202.5,medical_bag_I0,medical bag,P4,PUBLISHED,nearest_point,4002,2.9117,14.1417,-31.5867,2.9259,14.1303,-31.8044,-0.303,-5.3549,31.6413,3.8961,1.5071,0.0365,3.7948,1.2324,7.7579,3.3723,0.5531,58.1151

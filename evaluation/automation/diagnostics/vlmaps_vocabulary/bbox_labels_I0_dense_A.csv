@@ -1,0 +1,9 @@
+scene,instance,query,bbox_voxels,vocab_query_wins,vocab_top_labels,query_rank_median,twoclass_positive_in_bbox,twoclass_positive_map,vocab_query_positive_map,map_top_labels
+boxes_I0,BottomShelfPinkCrates,large stack of pink plastic crates on the bottom shelf,1994,,other 58%; wall 22%; box 19%; shelving 0%,,0,0,,wall 43%; other 34%; floor 20%; shelving 1%
+cargo_vehicle_I0,Forklift,yellow forklift,11283,,other 75%; floor 13%; wall 12%,,0,0,,wall 42%; other 35%; floor 20%; shelving 1%
+cargo_vehicle_I0,Forklift_01,yellow forklift,9427,,other 86%; wall 13%; floor 1%; shelving 0%,,0,0,,wall 42%; other 35%; floor 20%; shelving 1%
+computer_I0,SM_Computer_02b,office computer monitor screen,312,,wall 64%; tv_monitor 19%; other 9%; floor 6%,,0,0,,wall 43%; other 31%; floor 21%; door 1%
+computer_I0,SM_Computer_02b_01,office computer monitor screen,330,,tv_monitor 39%; wall 38%; other 14%; door 5%,,0,0,,wall 43%; other 31%; floor 21%; door 1%
+door_I0,SM_DoorA_Door,wood door,1066,,wall 50%; door 42%; cabinet 4%; other 3%,,456,3443,,wall 43%; other 31%; floor 22%; door 1%
+door_I0,SM_DoorA_Door_01,wood door,1062,,wall 51%; door 15%; other 9%; chair 8%,,101,3443,,wall 43%; other 31%; floor 22%; door 1%
+drinks_machine_I0,SM_DrinksMachine_01,vending machine fridge,4069,,wall 50%; tv_monitor 19%; shelving 10%; chair 9%,,233,276,,wall 43%; other 31%; floor 21%; door 1%

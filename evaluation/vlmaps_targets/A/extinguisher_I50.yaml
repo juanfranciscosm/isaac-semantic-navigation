@@ -1,0 +1,27 @@
+scenario: extinguisher_I50
+query: extinguisher
+frame: odom
+positive_voxels: 0
+component_count: 0
+instance_count: 0
+instance_merge_distance_m: 2.0
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 80165
+episodes: {}
+instances: {}
+timings_s:
+  map_load_s: 0.247
+  clip_init_s: 3.067
+  index_map_s: 0.609
+  total_s: 3.923
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize.py (fork functions of tools/localize_vlmaps_target.py,
+    unchanged)
+  protocol: A
+  query: extinguisher
+  query_same_as_protocol_a: true
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/frames/extinguisher_I50_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-11-26T21:36:55'

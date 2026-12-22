@@ -1,0 +1,31 @@
+object,scene,frame,gt_px,gt_median_depth_m,query_A,query_B,lseg_A_recall_pct,lseg_A_image_pct,lseg_A_precision_pct,lseg_B_recall_pct,lseg_B_image_pct,lseg_B_precision_pct,lseg_vocab_recall_pct,lseg_vocab_image_pct,lseg_vocab_precision_pct,lseg_vocab_top_in_gt
+boxes,boxes_I0,550,125512,0.793,large stack of pink plastic crates on the bottom shelf,box,0.0,0.0,,0.0,4.6,0.0,0.0,1.9,0.0,other 76 %; board_panel 10 %; ceiling 6 %
+boxes,boxes_I0,604,12673,1.199,large stack of pink plastic crates on the bottom shelf,box,0.0,0.0,,16.6,12.3,1.9,16.7,12.3,1.9,other 83 %; box 17 %
+boxes,boxes_I0,465,261419,1.796,large stack of pink plastic crates on the bottom shelf,box,0.0,0.0,,0.0,0.0,,0.0,0.0,,other 100 %; wall 0 %
+cargo_vehicle,cargo_vehicle_I0,219,554337,0.898,yellow forklift,forklift,0.0,0.0,,0.0,0.0,,0.0,0.0,,other 100 %; wall 0 %; box 0 %
+cargo_vehicle,cargo_vehicle_I0,251,357641,1.075,yellow forklift,forklift,0.0,0.0,,0.0,0.0,,0.0,0.0,,other 100 %
+cargo_vehicle,cargo_vehicle_I0,250,502340,1.229,yellow forklift,forklift,0.0,0.0,,0.0,0.0,,0.0,0.0,,other 100 %
+chair,chair_I0,456,133497,1.326,chair,chair,96.3,18.8,74.1,96.3,18.8,74.1,93.8,17.6,77.3,chair 94 %; floor 3 %; table 2 %
+chair,chair_I0,540,151012,1.39,chair,chair,96.2,20.4,77.5,96.2,20.4,77.5,94.8,19.2,80.7,chair 95 %; floor 2 %; other 2 %
+chair,chair_I0,503,83213,1.963,chair,chair,95.0,12.4,69.3,95.0,12.4,69.3,92.1,11.8,70.5,chair 92 %; floor 6 %; wall 2 %
+computer,computer_I0,498,58917,1.49,office computer monitor screen,computer monitor,0.0,0.0,,0.0,0.0,,0.0,0.0,,other 53 %; wall 28 %; tv_monitor 19 %
+computer,computer_I0,540,97612,1.498,office computer monitor screen,computer monitor,0.0,0.0,,18.0,1.9,100.0,0.0,0.0,,tv_monitor 85 %; table 6 %; other 6 %
+computer,computer_I0,499,69714,1.712,office computer monitor screen,computer monitor,0.0,0.0,,0.0,0.0,,0.0,0.0,,other 54 %; tv_monitor 25 %; wall 21 %
+cylindrical_container,cylindrical_container_I0,387,14852,3.605,cylindrical container,cylindrical container,0.0,0.0,,0.0,0.0,,0.0,0.0,,other 79 %; wall 21 %
+cylindrical_container,cylindrical_container_I0,429,13214,3.62,cylindrical container,cylindrical container,0.0,0.0,,0.0,0.0,,0.0,0.0,,wall 57 %; other 43 %
+cylindrical_container,cylindrical_container_I0,339,8111,3.636,cylindrical container,cylindrical container,0.0,0.0,,0.0,0.0,,0.0,0.0,,wall 72 %; other 28 %
+door,door_I0,373,16976,1.469,wood door,door,0.0,0.0,,0.0,0.5,0.0,0.0,0.2,0.0,wall 95 %; other 4 %; box 1 %
+door,door_I0,540,134971,1.988,wood door,door,94.3,13.9,99.4,99.9,16.3,89.7,99.9,15.0,97.3,door 100 %; wall 0 %; other 0 %
+door,door_I0,641,13292,2.0,wood door,door,0.0,0.0,,0.0,1.5,0.0,0.0,0.5,0.0,wall 76 %; other 24 %
+drinks_machine,drinks_machine_I0,498,427488,1.562,vending machine fridge,vending machine,0.0,0.0,,0.0,0.0,,0.0,0.0,,tv_monitor 59 %; wall 29 %; shelving 10 %
+drinks_machine,drinks_machine_I0,456,86546,1.907,vending machine fridge,vending machine,0.0,0.0,,0.0,0.0,,0.0,0.0,,wall 99 %; floor 1 %; other 0 %
+drinks_machine,drinks_machine_I0,457,249391,2.465,vending machine fridge,vending machine,0.0,0.0,,0.0,0.0,,0.0,0.0,,wall 49 %; shelving 34 %; other 11 %
+electrical_panel,electrical_panel_I0,655,55200,0.903,electrical panel,electrical panel,0.0,0.0,,0.0,0.0,,0.0,0.0,,wall 90 %; other 10 %; floor 0 %
+electrical_panel,electrical_panel_I0,662,42665,1.0,electrical panel,electrical panel,0.0,0.0,,0.0,0.0,,0.0,0.0,,other 65 %; wall 35 %
+electrical_panel,electrical_panel_I0,648,18437,2.612,electrical panel,electrical panel,0.0,0.0,,0.0,0.0,,0.0,0.0,,wall 94 %; other 6 %
+extinguisher,extinguisher_I0,116,5866,3.399,extinguisher,extinguisher,0.0,0.0,,0.0,0.0,,0.0,0.0,,other 100 %
+extinguisher,extinguisher_I0,177,5381,3.586,extinguisher,extinguisher,0.0,0.0,,0.0,0.0,,0.0,0.0,,other 97 %; wall 3 %
+extinguisher,extinguisher_I0,55,2085,4.267,extinguisher,extinguisher,0.0,0.0,,0.0,0.0,,0.0,0.0,,wall 87 %; other 13 %
+medical_bag,medical_bag_I0,374,106099,0.595,medical bag,medical bag,0.0,0.0,,0.0,0.0,,0.0,0.0,,box 72 %; other 27 %; wall 1 %
+medical_bag,medical_bag_I0,373,85912,0.656,medical bag,medical bag,1.5,0.1,100.0,1.5,0.1,100.0,0.0,0.0,,box 93 %; other 6 %; wall 1 %
+medical_bag,medical_bag_I0,641,49781,1.308,medical bag,medical bag,28.7,1.5,100.0,28.7,1.5,100.0,18.4,1.0,100.0,box 71 %; medical bag 18 %; other 10 %

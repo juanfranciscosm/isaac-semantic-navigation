@@ -1,0 +1,17 @@
+scene,instance,query,bbox_voxels,vocab_query_wins,vocab_top_labels,query_rank_median,twoclass_positive_in_bbox,twoclass_positive_map,vocab_query_positive_map,map_top_labels
+boxes_I0,BottomShelfPinkCrates,box,1994,382,other 58%; wall 22%; box 19%; shelving 0%,2.0,382,2014,1995,wall 43%; other 34%; floor 20%; shelving 1%
+cargo_vehicle_I0,Forklift,forklift,11283,0,other 75%; floor 13%; wall 12%,18.0,0,107,107,wall 42%; other 35%; floor 20%; shelving 1%
+cargo_vehicle_I0,Forklift_01,forklift,9427,0,other 86%; wall 13%; floor 1%; shelving 0%,16.0,0,107,107,wall 42%; other 35%; floor 20%; shelving 1%
+chair_I0,SM_Chair,chair,410,285,chair 70%; wall 21%; tv_monitor 3%; other 3%,0.0,288,3730,3531,wall 43%; other 31%; floor 21%; door 1%
+chair_I0,SM_Chair_01,chair,490,402,chair 82%; wall 11%; other 4%; door 2%,0.0,409,3730,3531,wall 43%; other 31%; floor 21%; door 1%
+computer_I0,SM_Computer_02b,computer monitor,312,0,wall 64%; tv_monitor 19%; other 9%; floor 6%,35.0,2,140,1,wall 43%; other 31%; floor 21%; door 1%
+computer_I0,SM_Computer_02b_01,computer monitor,330,0,tv_monitor 39%; wall 38%; other 14%; door 5%,16.5,10,140,1,wall 43%; other 31%; floor 21%; door 1%
+cylindrical_container_I0,SM_BarelPlastic_A_01,cylindrical container,489,0,wall 40%; shelving 39%; other 15%; ceiling 7%,30.0,0,0,0,wall 44%; other 34%; floor 19%; shelving 1%
+cylindrical_container_I0,SM_BarelPlastic_A_03,cylindrical container,487,0,wall 49%; shelving 36%; ceiling 10%; other 5%,31.0,0,0,0,wall 44%; other 34%; floor 19%; shelving 1%
+door_I0,SM_DoorA_Door,door,1066,443,wall 50%; door 42%; cabinet 4%; other 3%,1.0,572,7117,5784,wall 43%; other 31%; floor 22%; door 1%
+door_I0,SM_DoorA_Door_01,door,1062,158,wall 51%; door 15%; other 9%; chair 8%,4.0,207,7117,5784,wall 43%; other 31%; floor 22%; door 1%
+drinks_machine_I0,SM_DrinksMachine_01,vending machine,4069,0,wall 50%; tv_monitor 19%; shelving 10%; chair 9%,36.0,29,60,20,wall 43%; other 31%; floor 21%; door 1%
+electrical_panel_I0,SM_FuseBox_24,electrical panel,751,0,wall 100%; other 0%,25.0,0,0,0,wall 41%; other 36%; floor 21%; shelving 1%
+extinguisher_I0,SM_FireExtinguisher_24,extinguisher,116,0,other 73%; wall 27%,46.0,0,0,0,wall 43%; other 34%; floor 20%; shelving 1%
+medical_bag_I0,SM_MedicalBag_01a,medical bag,700,24,floor 37%; wall 28%; other 15%; box 13%,33.0,35,667,586,wall 43%; other 31%; floor 21%; door 1%
+medical_bag_I0,SM_MedicalBag_01a_01,medical bag,718,299,medical bag 42%; floor 16%; box 15%; other 14%,1.0,327,667,586,wall 43%; other 31%; floor 21%; door 1%

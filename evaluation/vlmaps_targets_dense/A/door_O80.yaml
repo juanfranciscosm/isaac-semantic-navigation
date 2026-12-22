@@ -1,0 +1,167 @@
+scenario: door_O80
+query: wood door
+frame: odom
+positive_voxels: 1991
+component_count: 163
+instance_count: 7
+instance_merge_distance_m: 2.0
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 441840
+indexing: with_init_cat=False ([query, other])
+episodes:
+  P1:
+    start:
+      x: 2.793818816737486
+      y: -7.611027644914393
+    selected_instance: 5
+    target:
+      x: 8.794843766913527
+      y: -6.463047978742537
+      z: 0.2864758703545622
+    distance_to_target_m: 6.10984105902759
+    goal:
+      x: 8.00909174591007
+      y: -6.613360192115179
+      yaw: 0.189013714476997
+      qz: 0.09436623799240523
+      qw: 0.9955375498328332
+    nearest_point:
+      x: 8.495
+      y: -6.163
+    distance_to_nearest_point_m: 5.882197798852302
+    goal_nearest:
+      x: 7.7196189090241205
+      y: -6.359936953762
+      yaw: 0.2487278858510612
+      qz: 0.12404361386252749
+      qw: 0.9922767667641544
+  P2:
+    start:
+      x: 6.250770829049381
+      y: -9.313885308286292
+    selected_instance: 5
+    target:
+      x: 8.794843766913527
+      y: -6.463047978742537
+      z: 0.2864758703545622
+    distance_to_target_m: 3.820939752559947
+    goal:
+      x: 8.262184661538274
+      y: -7.05993513513044
+      yaw: 0.8421988142762202
+      qz: 0.40876406292685197
+      qw: 0.9126400938264396
+    nearest_point:
+      x: 8.795
+      y: -6.613
+    distance_to_nearest_point_m: 3.7105098737010263
+    goal_nearest:
+      x: 8.246454542356382
+      y: -7.1953211149344956
+      yaw: 0.8152563450694226
+      qz: 0.3964329564664607
+      qw: 0.9180636748217748
+  P3:
+    start:
+      x: -0.02623574989273081
+      y: 2.8671702967386636e-06
+    selected_instance: 2
+    target:
+      x: 1.3448437669135256
+      y: -1.5630479787425386
+      z: -0.06352412964543785
+    distance_to_target_m: 2.0791794026284767
+    goal:
+      x: 0.8172973646846646
+      y: -0.9616373091536256
+      yaw: -0.8507320386744833
+      qz: -0.4126542119098773
+      qw: 0.9108877545521392
+    nearest_point:
+      x: 1.345
+      y: -1.563
+    distance_to_nearest_point_m: 2.0792463645673274
+    goal_nearest:
+      x: 0.817410475926234
+      y: -0.9616271588376999
+      yaw: -0.8506603352557033
+      qz: -0.4126215547616196
+      qw: 0.9109025483256175
+  P4:
+    start:
+      x: -0.30075093584628565
+      y: -5.3537978456769615
+    selected_instance: 2
+    target:
+      x: 1.3448437669135256
+      y: -1.5630479787425386
+      z: -0.06352412964543785
+    distance_to_target_m: 4.132525436027526
+    goal:
+      x: 1.0262793000790909
+      y: -2.296884936431706
+      yaw: 1.1612365150732151
+      qz: 0.5485409813573442
+      qw: 0.8361236701418766
+    nearest_point:
+      x: 1.345
+      y: -1.563
+    distance_to_nearest_point_m: 4.132631661499488
+    goal_nearest:
+      x: 1.0264134777742782
+      y: -2.296827382874283
+      yaw: 1.1612064599840835
+      qz: 0.5485284164096914
+      qw: 0.8361319132715102
+instances:
+  2:
+    center:
+    - 1.3448437669135256
+    - -1.5630479787425386
+    - -0.06352412964543785
+    voxels: 1
+    cells_xy: 1
+    points_xy:
+    - - 1.345
+      - -1.563
+  5:
+    center:
+    - 8.794843766913527
+    - -6.463047978742537
+    - 0.2864758703545622
+    voxels: 9
+    cells_xy: 8
+    points_xy:
+    - - 8.495
+      - -6.163
+    - - 8.645
+      - -6.213
+    - - 8.595
+      - -6.013
+    - - 8.745
+      - -6.163
+    - - 8.795
+      - -6.613
+    - - 8.795
+      - -6.463
+    - - 8.895
+      - -6.563
+    - - 8.895
+      - -6.513
+timings_s:
+  map_load_s: 0.605
+  clip_init_s: 3.082
+  index_map_s: 0.64
+  clustering_s: 0.076
+  total_s: 4.41
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize.py (fork functions of tools/localize_vlmaps_target.py,
+    unchanged)
+  protocol: A
+  query: wood door
+  query_same_as_protocol_a: true
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/dense/frames/door_O80_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-11-30T02:17:10'

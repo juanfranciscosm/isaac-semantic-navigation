@@ -1,0 +1,5 @@
+position_id,base_world_x,base_world_y,base_world_yaw_deg,base_odom_x,base_odom_y,base_odom_yaw_deg,world_odom_x,world_odom_y,world_odom_yaw_deg
+P1,1.289,6.19,4.93,-0.003,0.0,0.0,1.292,6.19,4.93
+P2,3.33,2.921,42.8,1.75,-3.434,38.62,1.333,6.218,4.19
+P3,2.904,14.144,-31.8,2.293,7.786,-36.76,1.292,6.19,4.96
+P4,-0.151,9.739,0.05,-1.134,3.659,-4.49,1.269,6.181,4.55

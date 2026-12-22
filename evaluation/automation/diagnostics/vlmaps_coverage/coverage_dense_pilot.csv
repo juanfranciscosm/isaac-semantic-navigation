@@ -1,0 +1,3 @@
+scene,instance,positions,frames_seen,frames_seen_any,pixels,sampled_expected,min_range_m,median_range_m,alpha_median,map_voxels,map_weight_median,map_feat_norm_median
+boxes_I0,BottomShelfPinkCrates,"P1,P2,P3,P4",58,128,2366763,23667.6,0.72,3.91,2.91e-06,1994,3.01e-02,1.38e+01
+electrical_panel_I0,SM_FuseBox_24,"P1,P2,P3,P4",38,106,1570876,15708.8,0.92,3.0,5.55e-04,751,3.05e-03,1.43e+01

@@ -1,0 +1,5 @@
+wall_time,sim_time_s,scenario,query,position_id,status,goal_mode,instance,world_odom_eval_x,world_odom_eval_y,world_odom_eval_yaw_deg,world_odom_map_x,world_odom_map_y,world_odom_map_yaw_deg,robot_odom_x,robot_odom_y,robot_odom_yaw_deg,target_odom_x,target_odom_y,target_odom_z,approach_odom_x,approach_odom_y,robot_to_approach_m,goal_odom_x,goal_odom_y,goal_odom_yaw_deg
+2026-11-26T13:30:59,10.9,cargo_vehicle_I25,yellow forklift,P1,NO_TARGET,nearest_point,,,,,-1.891,2.9498,-44.6484,,,,,,,,,,,,
+2026-11-26T13:32:06,54.3,cargo_vehicle_I25,yellow forklift,P2,NO_TARGET,nearest_point,,,,,-1.891,2.9498,-44.6484,,,,,,,,,,,,
+2026-11-26T13:33:14,97.7,cargo_vehicle_I25,yellow forklift,P3,NO_TARGET,nearest_point,,,,,-1.891,2.9498,-44.6484,,,,,,,,,,,,
+2026-11-26T13:34:22,141.1,cargo_vehicle_I25,yellow forklift,P4,NO_TARGET,nearest_point,,,,,-1.891,2.9498,-44.6484,,,,,,,,,,,,

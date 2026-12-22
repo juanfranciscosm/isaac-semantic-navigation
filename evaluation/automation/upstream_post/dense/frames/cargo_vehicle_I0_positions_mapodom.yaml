@@ -1,0 +1,52 @@
+object: cargo_vehicle
+frame: odom (mapping session)
+source_file: ~/indoor/evaluation/config/cargo_vehicle_positions.yaml
+world_from_odom_mapping:
+  x: 1.9050674848920437
+  y: 11.269986152648926
+  z: 0.06349974870681763
+  yaw: -1.804382528159483
+note: P1-P4 of <object>_positions.yaml (Isaac World) expressed in the mapping odom
+  frame of the VLMap, so that localize_vlmaps_target.py selects the nearest instance
+  and orients the goal in the same frame as the map.
+positions:
+  P1:
+    x: -1.2525156714147148
+    y: -0.0005049690266072382
+    z: 2.2351741790771484e-08
+    qx: 0.0
+    qy: 0.0
+    qz: -6.736051542890106e-05
+    qw: 0.9999999977312805
+    world_x: 2.194493293762207
+    world_y: 12.488603591918945
+  P2:
+    x: 1.9712645257253971
+    y: 5.542678409273834
+    z: -5.662441253662109e-07
+    qx: 0.0
+    qy: 0.0
+    qz: -0.21344309730921307
+    qw: 0.9769554975591518
+    world_x: 6.840936660766602
+    world_y: 8.069304466247559
+  P3:
+    x: 24.13599377854062
+    y: -5.780563862491523
+    z: 1.341104507446289e-06
+    qx: 0.0
+    qy: 0.0
+    qz: 0.9746783759568555
+    qw: 0.22361141169919468
+    world_x: -9.305216789245605
+    world_y: -10.87252140045166
+  P4:
+    x: 7.8465668880467065
+    y: -8.006118896161237
+    z: 1.1175870895385742e-06
+    qx: 0.0
+    qy: 0.0
+    qz: 0.3753933471393006
+    qw: 0.9268655970115368
+    world_x: -7.699853420257568
+    world_y: 5.489670753479004

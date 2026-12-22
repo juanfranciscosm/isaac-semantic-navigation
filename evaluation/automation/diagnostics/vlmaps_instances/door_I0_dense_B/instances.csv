@@ -1,0 +1,7 @@
+instance,voxels,selected_by,world_center,world_min,world_max,in_gt_SM_DoorA_Door,in_gt_SM_DoorA_Door_01,root_prims_hit,best_frame,best_frame_visible_voxels,image
+0,606,,"[-10.13, 14.79, 1.05]","[-10.36, 12.53, -0.0]","[-8.84, 16.06, 3.25]",0,0,,609,530,instance_0_frame_000609.png
+1,29,,"[-9.07, -2.77, 1.5]","[-9.24, -3.82, 0.15]","[-8.95, 0.94, 2.75]",0,0,,2,22,instance_1_frame_000002.png
+2,1337,,"[-10.13, -8.94, 0.85]","[-10.36, -12.23, -0.0]","[-8.79, -7.1, 3.25]",0,0,,75,984,instance_2_frame_000075.png
+3,3600,"P1,P2,P3,P4","[9.13, 6.63, 1.25]","[4.83, 1.31, -0.0]","[9.45, 16.38, 3.4]",572,207,/World/SM_DoorA_Door 531; /World/SM_DrinksMachine_01/SM_DrinksMachine/Section1 205; /World/SM_DoorA_Door_01 197; /World/SM_MedicalBag_01a_01 54; /World/SM_Computer_02b_01/SM_Computer_02b 36,474,2614,instance_3_frame_000474.png
+4,1554,,"[9.23, -8.84, 1.2]","[7.08, -12.23, -0.0]","[9.45, -0.9, 3.25]",0,0,,132,1211,instance_4_frame_000132.png
+5,1,,"[2.05, -11.17, -0.0]","[2.05, -11.17, -0.0]","[2.05, -11.17, -0.0]",0,0,,6,1,instance_5_frame_000006.png

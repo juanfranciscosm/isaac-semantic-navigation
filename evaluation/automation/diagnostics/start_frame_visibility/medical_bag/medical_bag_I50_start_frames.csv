@@ -1,0 +1,5 @@
+object,condition,position_id,expected_instance,seg_stamp_s,image_px,px_SM_MedicalBag_01a,px_SM_MedicalBag_01a_01,px_expected,px_any
+medical_bag,I50,P1,SM_MedicalBag_01a,3.0,921600,0,0,0,0
+medical_bag,I50,P2,SM_MedicalBag_01a,6.05,921600,0,0,0,0
+medical_bag,I50,P3,SM_MedicalBag_01a_01,9.117,921600,0,0,0,0
+medical_bag,I50,P4,SM_MedicalBag_01a_01,12.167,921600,0,0,0,0

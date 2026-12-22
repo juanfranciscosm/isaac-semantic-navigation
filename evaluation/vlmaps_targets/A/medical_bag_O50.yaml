@@ -1,0 +1,157 @@
+scenario: medical_bag_O50
+query: medical bag
+frame: odom
+positive_voxels: 53
+component_count: 4
+instance_count: 2
+instance_merge_distance_m: 2.0
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 79955
+indexing: with_init_cat=False ([query, other])
+episodes:
+  P1:
+    start:
+      x: 2.793818744606965
+      y: -7.611027632432285
+    selected_instance: 0
+    target:
+      x: 3.8719667844383157
+      y: 1.449081940016498
+      z: 0.18649763760699883
+    distance_to_target_m: 9.124033574059792
+    goal:
+      x: 3.777434204646273
+      y: 0.6546868296602844
+      yaw: 1.4523538655911208
+      qz: 0.6640159166992712
+      qw: 0.7477184378962622
+    nearest_point:
+      x: 3.872
+      y: 1.399
+    distance_to_nearest_point_m: 9.074308389991726
+    goal_nearest:
+      x: 3.7769464744590615
+      y: 0.6046670551448604
+      yaw: 1.4516980633239969
+      qz: 0.6637707032830791
+      qw: 0.747936129267123
+  P2:
+    start:
+      x: 6.2507706877644855
+      y: -9.313885436193686
+    selected_instance: 0
+    target:
+      x: 3.8719667844383157
+      y: 1.449081940016498
+      z: 0.18649763760699883
+    distance_to_target_m: 11.022711769426095
+    goal:
+      x: 4.0446142383923815
+      y: 0.6679335183684872
+      yaw: 1.788316929655504
+      qz: 0.7796824088828035
+      qw: 0.6261751682067158
+    nearest_point:
+      x: 3.872
+      y: 1.399
+    distance_to_nearest_point_m: 10.97380810630377
+    goal_nearest:
+      x: 4.045414418383936
+      y: 0.6180214858931384
+      yaw: 1.7892988784980568
+      qz: 0.7799897508877663
+      qw: 0.6257922886310123
+  P3:
+    start:
+      x: -0.026235512933391547
+      y: 2.994177005888332e-06
+    selected_instance: 0
+    target:
+      x: 3.8719667844383157
+      y: 1.449081940016498
+      z: 0.18649763760699883
+    distance_to_target_m: 4.158823264158907
+    goal:
+      x: 3.122100382378532
+      y: 1.1703340627834782
+      yaw: 0.3559007898510507
+      qz: 0.17701270777160366
+      qw: 0.9842085659489888
+    nearest_point:
+      x: 3.722
+      y: 1.449
+    distance_to_nearest_point_m: 4.018564642170018
+    goal_nearest:
+      x: 2.9758160568875454
+      y: 1.160539390832735
+      yaw: 0.36888510619764214
+      qz: 0.18339857020902878
+      qw: 0.9830386383277536
+  P4:
+    start:
+      x: -0.30075091630894946
+      y: -5.353797707521975
+    selected_instance: 0
+    target:
+      x: 3.8719667844383157
+      y: 1.449081940016498
+      z: 0.18649763760699883
+    distance_to_target_m: 7.98064812587441
+    goal:
+      x: 3.453683192937148
+      y: 0.7671443790324413
+      yaw: 1.0206001206994157
+      qz: 0.48843910092433235
+      qw: 0.8725979857232252
+    nearest_point:
+      x: 3.722
+      y: 1.449
+    distance_to_nearest_point_m: 7.903200717692214
+    goal_nearest:
+      x: 3.3147977982587675
+      y: 0.7603880868754213
+      yaw: 1.0367704939750095
+      qz: 0.49547817702874636
+      qw: 0.8686203866409482
+instances:
+  0:
+    center:
+    - 3.8719667844383157
+    - 1.449081940016498
+    - 0.18649763760699883
+    voxels: 9
+    cells_xy: 8
+    points_xy:
+    - - 3.722
+      - 1.449
+    - - 3.872
+      - 1.449
+    - - 3.872
+      - 1.399
+    - - 3.822
+      - 1.449
+    - - 3.872
+      - 1.549
+    - - 3.872
+      - 1.499
+    - - 3.922
+      - 1.499
+    - - 4.022
+      - 1.549
+timings_s:
+  map_load_s: 0.222
+  clip_init_s: 3.081
+  index_map_s: 0.578
+  clustering_s: 0.001
+  total_s: 3.89
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize.py (fork functions of tools/localize_vlmaps_target.py,
+    unchanged)
+  protocol: A
+  query: medical bag
+  query_same_as_protocol_a: true
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/frames/medical_bag_O50_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-11-27T17:25:15'

@@ -1,0 +1,2 @@
+instance,voxels,selected_by,world_center,world_min,world_max,in_gt_SM_DoorA_Door,in_gt_SM_DoorA_Door_01,root_prims_hit,best_frame,best_frame_visible_voxels,image
+0,2489,"P1,P2,P3,P4","[9.21, 4.83, 0.95]","[4.04, 2.56, -0.0]","[9.45, 14.33, 3.05]",449,31,/World/SM_MedicalBag_01a 242; /World/SM_DoorA_Door 187; /World/SM_DoorA_Door_01 36; /World/SM_MedicalBag_01a_01 20; /World/SM_Computer_02b/SM_Computer_02b 16,6,1824,instance_0_frame_000006.png

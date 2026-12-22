@@ -1,0 +1,29 @@
+{
+ "src": "~/indoor/evaluation/benchmark_clipseg_results/chair/I0/scene/warehouse_chair_I0.usd",
+ "dst": "~/indoor/evaluation/automation/runtime_usd/labels/chair_I0/warehouse_chair_I0.usd",
+ "changes": [
+  {
+   "prim": "/World/SM_Chair",
+   "label": "chair"
+  },
+  {
+   "prim": "/World/SM_Chair_01",
+   "label": "chair"
+  }
+ ],
+ "dst_vs_src_differences": [
+  "/World/SM_Chair",
+  "/World/SM_Chair.semantics:labels:class",
+  "/World/SM_Chair_01",
+  "/World/SM_Chair_01.semantics:labels:class"
+ ],
+ "unexpected_differences": [],
+ "readback_ok": true,
+ "relative_assets_src": [
+  "./rover/graphs_diff_drive.usd"
+ ],
+ "relative_assets_dst": [
+  "./rover/graphs_diff_drive.usd"
+ ],
+ "ok": true
+}

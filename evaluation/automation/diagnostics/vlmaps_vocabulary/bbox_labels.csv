@@ -1,0 +1,42 @@
+scene,instance,query,bbox_voxels,vocab_query_wins,vocab_top_labels,query_rank_median,twoclass_positive_in_bbox,twoclass_positive_map,vocab_query_positive_map,map_top_labels
+boxes_I0,BottomShelfPinkCrates,box,697,275,box 39%; other 29%; wall 28%; shelving 3%,1.0,275,849,834,wall 44%; other 37%; floor 15%; shelving 3%
+boxes_I25,BottomShelfPinkCrates,box,639,224,box 35%; other 32%; wall 27%; shelving 6%,1.0,226,738,694,wall 44%; other 38%; floor 14%; shelving 4%
+boxes_I50,BottomShelfPinkCrates,box,682,155,other 45%; wall 29%; box 23%; shelving 3%,1.0,160,554,447,wall 44%; other 38%; floor 14%; shelving 4%
+boxes_O20,BottomShelfPinkCrates,box,704,284,box 40%; wall 32%; other 20%; shelving 7%,1.0,303,1107,1004,wall 44%; other 37%; floor 15%; shelving 4%
+boxes_O50,BottomShelfPinkCrates,box,711,6,other 54%; wall 33%; shelving 12%; box 1%,2.0,6,317,309,wall 42%; other 39%; floor 14%; shelving 4%
+boxes_O80,BottomShelfPinkCrates,box,699,0,other 56%; wall 34%; shelving 10%,2.0,0,92,92,wall 43%; other 39%; floor 14%; shelving 3%
+cargo_vehicle_I0,Forklift,forklift,306,0,wall 75%; other 25%,46.0,0,0,0,wall 44%; other 37%; floor 15%; shelving 3%
+cargo_vehicle_I0,Forklift_01,forklift,2545,0,other 60%; wall 39%; floor 1%,35.0,0,0,0,wall 44%; other 37%; floor 15%; shelving 3%
+cargo_vehicle_I25,Forklift,forklift,288,0,wall 76%; other 24%,46.0,0,0,0,wall 44%; other 36%; floor 15%; shelving 4%
+cargo_vehicle_I25,Forklift_01,forklift,2565,0,other 60%; wall 39%; floor 1%,34.0,0,0,0,wall 44%; other 36%; floor 15%; shelving 4%
+cargo_vehicle_I50,Forklift,forklift,300,0,wall 77%; other 23%,46.0,0,0,0,wall 44%; other 37%; floor 15%; shelving 3%
+cargo_vehicle_I50,Forklift_01,forklift,2574,0,other 60%; wall 39%; floor 1%,34.0,0,0,0,wall 44%; other 37%; floor 15%; shelving 3%
+cargo_vehicle_O20,Forklift,forklift,302,0,wall 94%; other 6%,46.0,0,0,0,wall 45%; other 38%; floor 12%; shelving 4%
+cargo_vehicle_O20,Forklift_01,forklift,2072,0,wall 52%; other 48%; floor 0%,42.0,0,0,0,wall 45%; other 38%; floor 12%; shelving 4%
+cargo_vehicle_O50,Forklift,forklift,292,0,wall 99%; other 1%; floor 0%,46.0,0,0,0,wall 48%; other 33%; floor 14%; shelving 4%
+cargo_vehicle_O50,Forklift_01,forklift,1509,0,wall 97%; other 2%; shelving 1%; floor 0%,46.0,0,0,0,wall 48%; other 33%; floor 14%; shelving 4%
+cargo_vehicle_O80,Forklift,forklift,382,0,wall 98%; floor 2%,46.0,0,0,0,wall 47%; other 33%; floor 15%; shelving 4%
+cargo_vehicle_O80,Forklift_01,forklift,1496,0,wall 98%; floor 2%; other 0%,46.0,0,0,0,wall 47%; other 33%; floor 15%; shelving 4%
+cylindrical_container_I0,SM_BarelPlastic_A_01,cylindrical container,198,0,shelving 66%; wall 30%; other 4%,33.5,0,0,0,wall 43%; other 37%; floor 15%; shelving 3%
+cylindrical_container_I0,SM_BarelPlastic_A_03,cylindrical container,254,0,shelving 56%; wall 31%; table 8%; other 4%,33.0,0,0,0,wall 43%; other 37%; floor 15%; shelving 3%
+cylindrical_container_I25,SM_BarelPlastic_A_01,cylindrical container,202,0,shelving 65%; wall 35%,34.0,0,0,0,wall 44%; other 37%; floor 15%; shelving 4%
+cylindrical_container_I25,SM_BarelPlastic_A_03,cylindrical container,261,0,shelving 56%; wall 39%; other 4%; table 2%,33.0,0,0,0,wall 44%; other 37%; floor 15%; shelving 4%
+cylindrical_container_I50,SM_BarelPlastic_A_01,cylindrical container,236,0,shelving 70%; wall 30%,34.0,0,0,0,wall 44%; other 37%; floor 14%; shelving 4%
+cylindrical_container_I50,SM_BarelPlastic_A_03,cylindrical container,248,0,wall 50%; shelving 48%; other 1%; table 0%,33.0,0,0,0,wall 44%; other 37%; floor 14%; shelving 4%
+cylindrical_container_O20,SM_BarelPlastic_A_01,cylindrical container,219,0,shelving 71%; wall 21%; other 4%; table 3%,34.0,0,0,0,wall 44%; other 37%; floor 15%; shelving 3%
+cylindrical_container_O20,SM_BarelPlastic_A_03,cylindrical container,267,0,shelving 61%; wall 27%; table 10%; other 2%,33.0,0,0,0,wall 44%; other 37%; floor 15%; shelving 3%
+cylindrical_container_O50,SM_BarelPlastic_A_01,cylindrical container,218,0,shelving 67%; wall 30%; table 2%; other 1%,34.0,0,0,0,wall 44%; other 37%; floor 15%; shelving 3%
+cylindrical_container_O50,SM_BarelPlastic_A_03,cylindrical container,239,0,shelving 56%; wall 33%; table 8%; other 3%,33.0,0,0,0,wall 44%; other 37%; floor 15%; shelving 3%
+cylindrical_container_O80,SM_BarelPlastic_A_01,cylindrical container,225,0,shelving 64%; wall 28%; table 6%; other 3%,33.0,0,0,0,wall 43%; other 37%; floor 15%; shelving 3%
+cylindrical_container_O80,SM_BarelPlastic_A_03,cylindrical container,262,0,shelving 60%; wall 27%; table 12%; other 2%,33.0,0,0,0,wall 43%; other 37%; floor 15%; shelving 3%
+electrical_panel_I0,SM_FuseBox_24,electrical panel,402,0,wall 100%,20.0,0,0,0,wall 45%; other 37%; floor 15%; shelving 3%
+electrical_panel_I25,SM_FuseBox_24,electrical panel,389,0,wall 100%,21.0,0,0,0,wall 46%; other 36%; floor 14%; shelving 3%
+electrical_panel_I50,SM_FuseBox_24,electrical panel,426,0,wall 100%,20.0,0,0,0,wall 44%; other 37%; floor 14%; shelving 4%
+electrical_panel_O20,SM_FuseBox_24,electrical panel,394,0,wall 100%,20.0,0,0,0,wall 45%; other 36%; floor 15%; shelving 3%
+electrical_panel_O50,SM_FuseBox_24,electrical panel,411,0,wall 100%,20.0,0,0,0,wall 45%; other 36%; floor 15%; shelving 3%
+electrical_panel_O80,SM_FuseBox_24,electrical panel,433,0,wall 94%; other 6%,19.0,0,0,0,wall 44%; other 34%; floor 18%; shelving 3%
+extinguisher_I0,SM_FireExtinguisher_24,extinguisher,78,0,wall 62%; other 38%,34.0,0,0,0,wall 43%; other 37%; floor 16%; shelving 3%
+extinguisher_I25,SM_FireExtinguisher_24,extinguisher,74,0,wall 68%; other 32%,34.0,0,0,0,wall 44%; other 37%; floor 15%; shelving 3%
+extinguisher_I50,SM_FireExtinguisher_24,extinguisher,74,0,wall 68%; other 32%,34.0,0,0,0,wall 44%; other 37%; floor 14%; shelving 4%
+extinguisher_O50,SM_FireExtinguisher_24,extinguisher,81,0,wall 68%; other 32%,34.0,0,0,0,wall 44%; other 36%; floor 16%; shelving 3%
+extinguisher_O80,SM_FireExtinguisher_24,extinguisher,94,0,wall 59%; other 41%,34.0,0,0,0,wall 44%; other 37%; floor 15%; shelving 3%

@@ -1,0 +1,27 @@
+{
+ "scene": "extinguisher_O20",
+ "method": "vlmaps",
+ "protocol": "A",
+ "run_tag": "o20_as_provided",
+ "label": "extinguisher_O20_vlmaps_A_upstream_post",
+ "stamp": "20261210_204748",
+ "mapping_protocol": "sparse24",
+ "postprocess": "upstream_post",
+ "prompt": "extinguisher",
+ "threshold": null,
+ "max_rate_hz": null,
+ "usd": "~/indoor/src/isaac_indoor/isaac_description/isaac_description/warehouse_extinguisher_O20.usd",
+ "usd_md5": "61547ee35bb23dbcc516231fc0de33d1",
+ "usd_runtime_kind": null,
+ "usd_original": "~/indoor/src/isaac_indoor/isaac_description/isaac_description/warehouse_extinguisher_O20.usd",
+ "usd_original_md5": "61547ee35bb23dbcc516231fc0de33d1",
+ "git_commit": "134ff61f6dc96b0af9b9037146bb45f7a481c640",
+ "git_dirty_files": [
+  "M tools/orchestrator/night_queue.py",
+  " M tools/orchestrator/steps.py"
+ ],
+ "nvidia_driver": "580.196.07",
+ "isaac_sim": "5.1.0-rc.19+release.26219.9c81211b.gl",
+ "overlay_dir": null,
+ "runner_csv": "~/indoor/evaluation/vlmaps_results_upstream_post_o20_as_provided/A/extinguisher/O20/csv/extinguisher_O20_vlmaps_A_upstream_post_20261210_114819.csv"
+}

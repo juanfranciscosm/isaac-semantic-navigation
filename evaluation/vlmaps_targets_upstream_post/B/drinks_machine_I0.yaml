@@ -1,0 +1,54 @@
+scenario: drinks_machine_I0
+query: vending machine
+frame: odom
+postprocess: upstream_post
+positive_voxels: 19
+component_count: 1
+instance_count: 0
+instance_merge_distance_m: null
+standoff_distance_m: 0.8
+map_cell_size_m: 0.05
+map_voxels: 79757
+indexing: init_categories([query]) + index_map(with_init_cat=True) = [query, other]
+upstream:
+  obstacle_map: generate_obstacle_map() defaults (0-1.5 m)
+  crop_cells:
+  - 0
+  - 465
+  - 0
+  - 624
+  area_thres_cells: 10
+  islands:
+  - index: 0
+    kept: false
+    bbox_cells:
+    - 348
+    - 350
+    - 464
+    - 467
+    bbox_area_cells: 6
+    region_cells: 8
+    positive_voxels: 3
+    center:
+    - 5.923066343754861
+    - -4.62558787339616
+    - -0.0635025431853844
+episodes: {}
+instances: {}
+timings_s:
+  map_load_s: 0.3
+  clip_init_s: 3.022
+  index_map_s: 0.581
+  get_pos_s: 0.107
+  total_s: 4.017
+generated_by:
+  tool: tools/orchestrator/vlmaps_localize_upstream.py (fork get_pos / get_nearest_pos,
+    unchanged)
+  postprocess: upstream_post
+  protocol: B
+  query: vending machine
+  query_same_as_protocol_a: false
+  protocols_file: evaluation/config/vlmaps_protocols.yaml
+  positions_file: ~/indoor/evaluation/automation/upstream_post/sparse24/frames/drinks_machine_I0_positions_mapodom.yaml
+  positions_frame: odom (mapping session)
+  generated_at: '2026-12-02T10:52:17'

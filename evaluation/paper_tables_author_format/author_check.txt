@@ -1,0 +1,35 @@
+Agregado de evaluation/benchmark_clipseg_results/benchmark_clipseg_results.csv (240 episodios) frente a los valores del paper:
+  T6 Episodes: paper 240 | CSV 240 OK
+  T6 Successful detections: paper 200 / 240 (83.3%) | CSV 200 / 240 (83.3%) OK
+  T6 Semantically correct targets: paper 159 / 240 (66.3%) | CSV 159 / 240 (66.3%) OK
+  T6 Strict E2E success: paper 128 / 240 (53.3%) | CSV 128 / 240 (53.3%) OK
+  T7 I0 Detection: paper 95.0% | CSV 95.0% OK
+  T7 I0 Semantic correct: paper 85.0% | CSV 85.0% OK
+  T7 I0 E2E: paper 70.0% | CSV 70.0% OK
+  T7 I0 3D error: paper 0.450 m | CSV 0.450 m OK
+  T7 I25 Detection: paper 95.0% | CSV 95.0% OK
+  T7 I25 Semantic correct: paper 87.5% | CSV 87.5% OK
+  T7 I25 E2E: paper 72.5% | CSV 72.5% OK
+  T7 I25 3D error: paper 0.438 m | CSV 0.438 m OK
+  T7 I50 Detection: paper 92.5% | CSV 92.5% OK
+  T7 I50 Semantic correct: paper 77.5% | CSV 77.5% OK
+  T7 I50 E2E: paper 62.5% | CSV 62.5% OK
+  T7 I50 3D error: paper 0.479 m | CSV 0.479 m OK
+  T7 O20 Detection: paper 90.0% | CSV 90.0% OK
+  T7 O20 Semantic correct: paper 77.5% | CSV 77.5% OK
+  T7 O20 E2E: paper 60.0% | CSV 60.0% OK
+  T7 O20 3D error: paper 0.444 m | CSV 0.444 m OK
+  T7 O50 Detection: paper 72.5% | CSV 72.5% OK
+  T7 O50 Semantic correct: paper 45.0% | CSV 45.0% OK
+  T7 O50 E2E: paper 37.5% | CSV 37.5% OK
+  T7 O50 3D error: paper 0.573 m | CSV 0.573 m OK
+  T7 O80 Detection: paper 55.0% | CSV 55.0% OK
+  T7 O80 Semantic correct: paper 25.0% | CSV 25.0% OK
+  T7 O80 E2E: paper 17.5% | CSV 17.5% OK
+  T7 O80 3D error: paper 0.713 m | CSV 0.713 m OK
+  T8 Wrong target instance: paper 41 (36.6%) | CSV 41 (36.6%) OK
+  T8 No detection: paper 40 (35.7%) | CSV 40 (35.7%) OK
+  T8 Outside goal region: paper 28 (25.0%) | CSV 28 (25.0%) OK
+  T8 Timeout: paper 3 (2.7%) | CSV 3 (2.7%) OK
+Fallos totales en el CSV del autor: 112.
+Diferencias: 0.
